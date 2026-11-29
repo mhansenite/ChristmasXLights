@@ -1,0 +1,176 @@
+{
+  "voice": "Lucian - Conversational & Easygoing",
+  "voice_id": "049413e41c334753984c294d694afb5c",
+  "model": "server-selected, not returned",
+  "language": "en",
+  "spoken_text": "Welcome to Hansenites Lights! You can choose the music! Just scan the QR code on our sign to request a song, and we’ll add it to the lineup. Enjoy the show!",
+  "source": "https://resource2.heygen.ai/text_to_speech/a394447b9e0a40f195186273df3e4bfd/049413e41c334753984c294d694afb5c/id=694f3136fa4f4863a2311b5e7aeec36b.wav",
+  "source_duration": 8.565215419501135,
+  "source_word_timings": [
+    {
+      "text": "Welcome",
+      "start_time": 0.256,
+      "end_time": 0.64
+    },
+    {
+      "text": "to",
+      "start_time": 0.683,
+      "end_time": 0.768
+    },
+    {
+      "text": "Hansenites",
+      "start_time": 0.811,
+      "end_time": 1.152
+    },
+    {
+      "text": "Lights",
+      "start_time": 1.28,
+      "end_time": 1.493
+    },
+    {
+      "text": "You",
+      "start_time": 1.792,
+      "end_time": 1.92
+    },
+    {
+      "text": "can",
+      "start_time": 1.963,
+      "end_time": 2.0907
+    },
+    {
+      "text": "choose",
+      "start_time": 2.133,
+      "end_time": 2.261
+    },
+    {
+      "text": "the",
+      "start_time": 2.347,
+      "end_time": 2.432
+    },
+    {
+      "text": "music",
+      "start_time": 2.475,
+      "end_time": 2.603
+    },
+    {
+      "text": "Just",
+      "start_time": 3.2,
+      "end_time": 3.3707
+    },
+    {
+      "text": "scan",
+      "start_time": 3.456,
+      "end_time": 3.669
+    },
+    {
+      "text": "the",
+      "start_time": 3.712,
+      "end_time": 3.797
+    },
+    {
+      "text": "QR",
+      "start_time": 3.84,
+      "end_time": 4.096
+    },
+    {
+      "text": "code",
+      "start_time": 4.181,
+      "end_time": 4.3947
+    },
+    {
+      "text": "on",
+      "start_time": 4.48,
+      "end_time": 4.5227
+    },
+    {
+      "text": "our",
+      "start_time": 4.565,
+      "end_time": 4.6507
+    },
+    {
+      "text": "sign",
+      "start_time": 4.693,
+      "end_time": 4.9067
+    },
+    {
+      "text": "to",
+      "start_time": 5.035,
+      "end_time": 5.12
+    },
+    {
+      "text": "request",
+      "start_time": 5.163,
+      "end_time": 5.4187
+    },
+    {
+      "text": "a",
+      "start_time": 5.504,
+      "end_time": 5.5467
+    },
+    {
+      "text": "song",
+      "start_time": 5.589,
+      "end_time": 5.803
+    },
+    {
+      "text": "and",
+      "start_time": 6.059,
+      "end_time": 6.272
+    },
+    {
+      "text": "we’ll",
+      "start_time": 6.315,
+      "end_time": 6.4427
+    },
+    {
+      "text": "add",
+      "start_time": 6.485,
+      "end_time": 6.613
+    },
+    {
+      "text": "it",
+      "start_time": 6.656,
+      "end_time": 6.699
+    },
+    {
+      "text": "to",
+      "start_time": 6.741,
+      "end_time": 6.784
+    },
+    {
+      "text": "the",
+      "start_time": 6.827,
+      "end_time": 6.869
+    },
+    {
+      "text": "lineup",
+      "start_time": 6.912,
+      "end_time": 7.211
+    },
+    {
+      "text": "Enjoy",
+      "start_time": 7.509,
+      "end_time": 7.893
+    },
+    {
+      "text": "the",
+      "start_time": 7.936,
+      "end_time": 8.021
+    },
+    {
+      "text": "show",
+      "start_time": 8.064,
+      "end_time": 8.192
+    }
+  ],
+  "edits": {
+    "added_leading_silence_seconds": 0.75,
+    "slowed_source_region_seconds": [
+      0.79,
+      1.65
+    ],
+    "region_speed": 0.8,
+    "pitch": "unchanged"
+  },
+  "review": "Format, duration, and opening silence checked. Provider word timings used for phrase edit; pronunciation and listening review pending."
+}

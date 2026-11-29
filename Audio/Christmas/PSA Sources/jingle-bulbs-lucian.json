@@ -1,0 +1,180 @@
+{
+  "voice": "Lucian - Conversational & Easygoing",
+  "voice_id": "049413e41c334753984c294d694afb5c",
+  "model": "server-selected, not returned",
+  "spoken_text": "Welcome to The Jingle Bulbs! You can choose the music! Just scan the QR code on our sign to request a song, and we’ll add it to the lineup. Enjoy the show!",
+  "source": "https://resource2.heygen.ai/text_to_speech/a394447b9e0a40f195186273df3e4bfd/049413e41c334753984c294d694afb5c/id=edc39333dbca4a14aeac4521019789a3.wav",
+  "source_duration": 8.40267573696145,
+  "source_word_timings": [
+    {
+      "text": "Welcome",
+      "start_time": 0.213,
+      "end_time": 0.64
+    },
+    {
+      "text": "to",
+      "start_time": 0.683,
+      "end_time": 0.768
+    },
+    {
+      "text": "The",
+      "start_time": 0.811,
+      "end_time": 0.896
+    },
+    {
+      "text": "Jingle",
+      "start_time": 0.939,
+      "end_time": 1.152
+    },
+    {
+      "text": "Bulbs",
+      "start_time": 1.195,
+      "end_time": 1.408
+    },
+    {
+      "text": "You",
+      "start_time": 1.749,
+      "end_time": 1.8347
+    },
+    {
+      "text": "can",
+      "start_time": 1.877,
+      "end_time": 2.005
+    },
+    {
+      "text": "choose",
+      "start_time": 2.048,
+      "end_time": 2.133
+    },
+    {
+      "text": "the",
+      "start_time": 2.219,
+      "end_time": 2.304
+    },
+    {
+      "text": "music",
+      "start_time": 2.347,
+      "end_time": 2.475
+    },
+    {
+      "text": "Just",
+      "start_time": 3.157,
+      "end_time": 3.285
+    },
+    {
+      "text": "scan",
+      "start_time": 3.371,
+      "end_time": 3.584
+    },
+    {
+      "text": "the",
+      "start_time": 3.627,
+      "end_time": 3.712
+    },
+    {
+      "text": "QR",
+      "start_time": 3.755,
+      "end_time": 4.0107
+    },
+    {
+      "text": "code",
+      "start_time": 4.053,
+      "end_time": 4.2667
+    },
+    {
+      "text": "on",
+      "start_time": 4.352,
+      "end_time": 4.437
+    },
+    {
+      "text": "our",
+      "start_time": 4.48,
+      "end_time": 4.565
+    },
+    {
+      "text": "sign",
+      "start_time": 4.608,
+      "end_time": 4.821
+    },
+    {
+      "text": "to",
+      "start_time": 4.949,
+      "end_time": 5.077
+    },
+    {
+      "text": "request",
+      "start_time": 5.12,
+      "end_time": 5.333
+    },
+    {
+      "text": "a",
+      "start_time": 5.461,
+      "end_time": 5.504
+    },
+    {
+      "text": "song",
+      "start_time": 5.547,
+      "end_time": 5.76
+    },
+    {
+      "text": "and",
+      "start_time": 6.059,
+      "end_time": 6.272
+    },
+    {
+      "text": "we’ll",
+      "start_time": 6.315,
+      "end_time": 6.4427
+    },
+    {
+      "text": "add",
+      "start_time": 6.485,
+      "end_time": 6.571
+    },
+    {
+      "text": "it",
+      "start_time": 6.613,
+      "end_time": 6.656
+    },
+    {
+      "text": "to",
+      "start_time": 6.699,
+      "end_time": 6.741
+    },
+    {
+      "text": "the",
+      "start_time": 6.784,
+      "end_time": 6.8267
+    },
+    {
+      "text": "lineup",
+      "start_time": 6.869,
+      "end_time": 7.168
+    },
+    {
+      "text": "Enjoy",
+      "start_time": 7.595,
+      "end_time": 7.808
+    },
+    {
+      "text": "the",
+      "start_time": 7.851,
+      "end_time": 7.936
+    },
+    {
+      "text": "show",
+      "start_time": 7.979,
+      "end_time": 8.107
+    }
+  ],
+  "edits": {
+    "leading_silence_added": 0.75,
+    "slowed_source_interval": [
+      0.79,
+      1.57
+    ],
+    "speed": 0.8,
+    "pitch": "unchanged"
+  },
+  "review": "Format, duration and opening silence verified. Phrase boundaries based on provider timings; listening review pending."
+}

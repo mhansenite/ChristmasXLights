@@ -1,0 +1,208 @@
+{
+  "voice": "Lucian - Conversational & Easygoing",
+  "voice_id": "049413e41c334753984c294d694afb5c",
+  "model": "Server-selected; not returned",
+  "language": "en",
+  "spoken_text": "Welcome to Hansenites Lights! You can choose the music! Just scan the QR code on our sign to request a song, and we’ll add it to the lineup. Keep your radio tuned to 89.9 FM, and enjoy the show!",
+  "source": "https://resource2.heygen.ai/text_to_speech/a394447b9e0a40f195186273df3e4bfd/049413e41c334753984c294d694afb5c/id=0304e1b065254641b91602ca5d5ae187.mp3",
+  "duration": 11.711609977324265,
+  "word_timings": [
+    {
+      "text": "Welcome",
+      "start_time": 0.213,
+      "end_time": 0.5547
+    },
+    {
+      "text": "to",
+      "start_time": 0.597,
+      "end_time": 0.6827
+    },
+    {
+      "text": "Hansenites",
+      "start_time": 0.725,
+      "end_time": 1.0667
+    },
+    {
+      "text": "Lights",
+      "start_time": 1.152,
+      "end_time": 1.365
+    },
+    {
+      "text": "You",
+      "start_time": 1.749,
+      "end_time": 1.8347
+    },
+    {
+      "text": "can",
+      "start_time": 1.877,
+      "end_time": 2.005
+    },
+    {
+      "text": "choose",
+      "start_time": 2.048,
+      "end_time": 2.176
+    },
+    {
+      "text": "the",
+      "start_time": 2.219,
+      "end_time": 2.304
+    },
+    {
+      "text": "music",
+      "start_time": 2.347,
+      "end_time": 2.475
+    },
+    {
+      "text": "Just",
+      "start_time": 3.115,
+      "end_time": 3.2427
+    },
+    {
+      "text": "scan",
+      "start_time": 3.328,
+      "end_time": 3.584
+    },
+    {
+      "text": "the",
+      "start_time": 3.627,
+      "end_time": 3.712
+    },
+    {
+      "text": "QR",
+      "start_time": 3.755,
+      "end_time": 4.0107
+    },
+    {
+      "text": "code",
+      "start_time": 4.053,
+      "end_time": 4.2667
+    },
+    {
+      "text": "on",
+      "start_time": 4.352,
+      "end_time": 4.437
+    },
+    {
+      "text": "our",
+      "start_time": 4.48,
+      "end_time": 4.565
+    },
+    {
+      "text": "sign",
+      "start_time": 4.608,
+      "end_time": 4.821
+    },
+    {
+      "text": "to",
+      "start_time": 4.949,
+      "end_time": 5.077
+    },
+    {
+      "text": "request",
+      "start_time": 5.12,
+      "end_time": 5.333
+    },
+    {
+      "text": "a",
+      "start_time": 5.419,
+      "end_time": 5.504
+    },
+    {
+      "text": "song",
+      "start_time": 5.547,
+      "end_time": 5.717
+    },
+    {
+      "text": "and",
+      "start_time": 6.059,
+      "end_time": 6.229
+    },
+    {
+      "text": "we’ll",
+      "start_time": 6.272,
+      "end_time": 6.4
+    },
+    {
+      "text": "add",
+      "start_time": 6.443,
+      "end_time": 6.571
+    },
+    {
+      "text": "it",
+      "start_time": 6.613,
+      "end_time": 6.656
+    },
+    {
+      "text": "to",
+      "start_time": 6.699,
+      "end_time": 6.784
+    },
+    {
+      "text": "the",
+      "start_time": 6.827,
+      "end_time": 6.869
+    },
+    {
+      "text": "lineup",
+      "start_time": 6.912,
+      "end_time": 7.168
+    },
+    {
+      "text": "Keep",
+      "start_time": 7.723,
+      "end_time": 7.8507
+    },
+    {
+      "text": "your",
+      "start_time": 7.936,
+      "end_time": 8.021
+    },
+    {
+      "text": "radio",
+      "start_time": 8.064,
+      "end_time": 8.277
+    },
+    {
+      "text": "tuned",
+      "start_time": 8.363,
+      "end_time": 8.661
+    },
+    {
+      "text": "to",
+      "start_time": 8.789,
+      "end_time": 8.917
+    },
+    {
+      "text": "89.9",
+      "start_time": 8.96,
+      "end_time": 9.8987
+    },
+    {
+      "text": "FM",
+      "start_time": 10.027,
+      "end_time": 10.283
+    },
+    {
+      "text": "and",
+      "start_time": 10.496,
+      "end_time": 10.7947
+    },
+    {
+      "text": "enjoy",
+      "start_time": 10.88,
+      "end_time": 11.0507
+    },
+    {
+      "text": "the",
+      "start_time": 11.093,
+      "end_time": 11.1787
+    },
+    {
+      "text": "show",
+      "start_time": 11.221,
+      "end_time": 11.349
+    }
+  ],
+  "processing": "Original audio, unchanged speed and pitch",
+  "review": "File format and duration checked; listening and pronunciation review pending."
+}
