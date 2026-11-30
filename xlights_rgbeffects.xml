@@ -319,7 +319,9 @@
     </model>
   </models>
   <modelGroups type="rgb_effects">
-    <modelGroup name="All-Pixles" DisplayAs="ModelGroup" DefaultCamera="2D" GridSize="397" layout="minimalGrid" LayoutGroup="Default" models="Arch-All,Frames-All,PPD Wreath-All,RoofLines-All,Snowflakes-All" xlId="46e1983e-05f8-43f4-8d8b-c7192b7269d7">
+    <modelGroup name="All-Pixles" DisplayAs="ModelGroup" DefaultCamera="2D" GridSize="397" layout="minimalGrid" LayoutGroup="Default" models="Arch-All,Frames-All,RoofLines-All,Snowflakes-All" xlId="46e1983e-05f8-43f4-8d8b-c7192b7269d7">
+    </modelGroup>
+    <modelGroup name="All-Pixles-No-Wreath" DisplayAs="ModelGroup" DefaultCamera="2D" GridSize="397" layout="minimalGrid" LayoutGroup="Default" models="Arch-All,Frames-All,RoofLines-All,Snowflakes-All" xlId="5dfac10b-d814-4320-9644-2d3f4e8865f0">
     </modelGroup>
     <modelGroup name="Arch-1" DisplayAs="ModelGroup" DefaultCamera="2D" GridSize="400" layout="minimalGrid" LayoutGroup="Default" models="Arch-1-1-large,Arch-1-2-medium,Arch-1-3-small" xlId="5647d6da-ed40-4da5-80b4-1a95b2a18abc">
     </modelGroup>
@@ -385,8 +387,6 @@
     </modelGroup>
     <modelGroup name="PPD Wreath Star Offset" DisplayAs="ModelGroup" DefaultCamera="2D" GridSize="400" layout="minimalGrid" LayoutGroup="Default" models="PPD Wreath/StarOffset1,PPD Wreath/StarOffset2,PPD Wreath/StarOffset3" xlId="431b9dc8-aa88-4879-8006-5ee14dd5fa64">
     </modelGroup>
-    <modelGroup name="PPD Wreath-All" DisplayAs="ModelGroup" DefaultCamera="2D" GridSize="400" layout="minimalGrid" LayoutGroup="Default" models="PPD Wreath Center Piece,PPD Wreath Center Rings,PPD Wreath DiamondArms,PPD Wreath Outer Diamonds,PPD Wreath Petals,PPD Wreath Rings,PPD Wreath Spiral All,PPD Wreath Spiral CClockwise,PPD Wreath Spiral Clockwise,PPD Wreath Star,PPD Wreath Star Offset" xlId="cf470e6b-d700-4287-be6b-dfb3b7204c4c">
-    </modelGroup>
     <modelGroup name="RoofLines-All" DisplayAs="ModelGroup" DefaultCamera="2D" GridSize="394" layout="minimalGrid" LayoutGroup="Default" models="Roof-BottomLeft,Roof-BottomRight,Roof-TopLeft,Roof-TopRight" xlId="1fd45712-eed2-4922-b557-53c2b32ff781">
     </modelGroup>
     <modelGroup name="RoofLines-Bottom" DisplayAs="ModelGroup" DefaultCamera="2D" GridSize="400" layout="minimalGrid" LayoutGroup="Default" models="Roof-BottomLeft,Roof-BottomRight" xlId="0a2278ca-9084-424b-83ed-58ae201d7013">
@@ -433,10 +433,10 @@
   <modelSets>
   </modelSets>
   <views>
-    <view name="Wreath Groups" models="PPD Wreath,PPD Wreath Center Piece,PPD Wreath Center Rings,PPD Wreath DiamondArms,PPD Wreath Outer Diamonds,PPD Wreath Petals,PPD Wreath Rings,PPD Wreath Spiral All,PPD Wreath Spiral CClockwise,PPD Wreath Spiral Clockwise,PPD Wreath Star,PPD Wreath Star Offset,PPD Wreath-All" xlId="1611f7e5-ccac-4b75-880f-d3a6c49e6036"/>
-    <view name="Denise Fav" models="All-Pixles,Arch-All,Arch-Small,Arch-medium,Arch-Large,Frames-All,Frames-All-Bottom,Frames-All-Top,Frames-Edge-All-Top,Frames-Edge-All-Right,Frames-Edge-All-Bottom,Frames-Edge-All-Left,RoofLines-All,RoofLines-Top,RoofLines-Bottom,Snowflakes-All,SnowFlakes-Left,SnowFlakes-Right,PPD Wreath Center Piece,PPD Wreath Center Rings,PPD Wreath DiamondArms,PPD Wreath Outer Diamonds,PPD Wreath Petals,PPD Wreath Rings,PPD Wreath Spiral All,PPD Wreath Spiral CClockwise,PPD Wreath Spiral Clockwise,PPD Wreath Star,PPD Wreath Star Offset,PPD Wreath-All" xlId="b582974f-70e3-4828-accd-746e9f92b82b"/>
-    <view name="Arches plain" models="Arch-1-1-large,Arch-1-2-medium,Arch-1-3-small,Arch-2-1-large,Arch-2-2-medium,Arch-2-3-small,Arch-3-1-large,Arch-3-2-medium,Arch-3-3-small,Arch-4-1-large,Arch-4-2-medium,Arch-4-3-small,Arch-5-1-large,Arch-5-2-medium,Arch-5-3-small,Arch-6-1-large,Arch-6-2-medium,Arch-6-3-small" xlId="58004970-0a5c-4661-a42a-2e7f85b8b426"/>
-    <view name="Props only" models="Arch-1-1-large,Arch-1-2-medium,Arch-1-3-small,Arch-2-1-large,Arch-2-2-medium,Arch-2-3-small,Arch-3-1-large,Arch-3-2-medium,Arch-3-3-small,Arch-4-1-large,Arch-4-2-medium,Arch-4-3-small,Arch-5-1-large,Arch-5-2-medium,Arch-5-3-small,Arch-6-1-large,Arch-6-2-medium,Arch-6-3-small,Frame-Garage-Door,Frame-House-Door,Frame-Window-Bottom-1,Frame-Window-Bottom-2,Frame-Window-Bottom-3,Frame-Window-Bottom-4,Frame-Window-Top-1,Frame-Window-Top-2,Frame-Window-Top-3,PPD Wreath,Roof-BottomLeft,Roof-BottomRight,Roof-TopLeft,Roof-TopRight,SnowFlake-L1-Diamond,SnowFlake-L2- 3 prong,SnowFlake-L3-Arrow,SnowFlake-L4-2 prong,SnowFlake-R1-Diamond,SnowFlake-R2-3 prong,SnowFlake-R3-Arrow,SnowFlake-R4-2 prong" xlId="474ff838-0867-4302-b2a8-661803858ba5"/>
+    <view name="Wreath Groups" models="" xlId="1611f7e5-ccac-4b75-880f-d3a6c49e6036"/>
+    <view name="Denise Fav" models="All-Pixles,Arch-1,Arch-1-1-large,Arch-1-2-medium,Arch-1-3-small,Arch-2,Arch-2-1-large,Arch-2-2-medium,Arch-2-3-small,Arch-3,Arch-3-1-large,Arch-3-2-medium,Arch-3-3-small,Arch-4,Arch-4-1-large,Arch-4-2-medium,Arch-4-3-small,Arch-5,Arch-5-1-large,Arch-5-2-medium,Arch-5-3-small,Arch-6,Arch-6-1-large,Arch-6-2-medium,Arch-6-3-small,Arch-All,Arch-Large,Arch-Small,Arch-medium,Frame-Garage-Door,Frame-House-Door,Frame-Window-Bottom-1,Frame-Window-Bottom-2,Frame-Window-Bottom-3,Frame-Window-Bottom-4,Frame-Window-Top-1,Frame-Window-Top-2,Frame-Window-Top-3,Frames-All,Frames-All-Bottom,Frames-All-Top,Frames-Edge-All-Bottom,Frames-Edge-All-Left,Frames-Edge-All-Right,Frames-Edge-All-Top,Frames-Windows,PPD Wreath,PPD Wreath Center Piece,PPD Wreath Center Rings,PPD Wreath DiamondArms,PPD Wreath Outer Diamonds,PPD Wreath Petals,PPD Wreath Rings,PPD Wreath Spiral All,PPD Wreath Spiral CClockwise,PPD Wreath Spiral Clockwise,PPD Wreath Star,PPD Wreath Star Offset,Roof-BottomLeft,Roof-BottomRight,Roof-TopLeft,Roof-TopRight,RoofLines-All,RoofLines-Bottom,RoofLines-Top,SnowFlake-L1-Diamond,SnowFlake-L2- 3 prong,SnowFlake-L3-Arrow,SnowFlake-L4-2 prong,SnowFlake-R1-Diamond,SnowFlake-R2-3 prong,SnowFlake-R3-Arrow,SnowFlake-R4-2 prong,SnowFlakes-Left,SnowFlakes-Right,Snowflakes-All" xlId="b582974f-70e3-4828-accd-746e9f92b82b"/>
+    <view name="Arches plain" models="" xlId="58004970-0a5c-4661-a42a-2e7f85b8b426"/>
+    <view name="Props only" models="" xlId="474ff838-0867-4302-b2a8-661803858ba5"/>
   </views>
   <colors version="1">
     <DisabledEffect Red="200" Green="200" Blue="0"/>
@@ -479,4 +479,7 @@
   <Viewpoints>
     <DefaultCamera3D name="DEFAULT3D" posX="0" posY="0" posZ="0" angleX="357" angleY="18" angleZ="0" distance="-2000" zoom="0.564284" panx="122.416" pany="-162.8" panz="60.7994" zoom_corrx="0" zoom_corry="0" is_3d="1"/>
   </Viewpoints>
+  <renames>
+    <rename type="model" from="All-Pixles-2" to="All-Pixles-No-Wreath" time="1796001465" xlId="5dfac10b-d814-4320-9644-2d3f4e8865f0"/>
+  </renames>
 </xrgb>

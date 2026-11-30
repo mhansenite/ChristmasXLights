@@ -1,31 +1,47 @@
 <?xml version="1.0"?>
 <xsequence BaseChannel="0" ChanCtrlBasic="0" ChanCtrlColor="0" FixedPointTiming="1" ModelBlending="true">
   <head>
-    <version>2026.20</version>
-    <author />
-    <author-email />
-    <author-website />
+    <version>2026.21</version>
+    <author></author>
+    <author-email></author-email>
+    <author-website></author-website>
     <song>Jingle Bell Rock</song>
     <artist>DCappella</artist>
     <album>Rockin&amp;apos; Holiday</album>
-    <MusicURL />
-    <comment />
+    <MusicURL></MusicURL>
+    <comment></comment>
     <sequenceTiming>25 ms</sequenceTiming>
     <sequenceType>Media</sequenceType>
-    <mediaFile>Audio/Christmas/Jingle Bell Rock (DCappella).mp3</mediaFile>
+    <mediaFile>/Users/mike/git/personal/ChristmasXLights/Audio/Christmas/Jingle Bell Rock (DCappella).mp3</mediaFile>
     <sequenceDuration>102.997</sequenceDuration>
-    <imageDir />
+    <imageDir></imageDir>
   </head>
-  <ColorPalettes />
-  <EffectDB />
+  <ColorPalettes>
+    <ColorPalette>C_BUTTON_Palette1=#ffffff,C_BUTTON_Palette2=#a775d2,C_BUTTON_Palette3=#00ff00,C_BUTTON_Palette4=#ffff00,C_BUTTON_Palette5=#ff00ff,C_BUTTON_Palette6=#0be2ee,C_BUTTON_Palette7=#c3a61e,C_BUTTON_Palette8=#000000,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=0,C_CHECKBOX_Palette2=1,C_CHECKBOX_Palette3=1,C_CHECKBOX_Palette4=0,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=1,C_CHECKBOX_Palette7=0,C_CHECKBOX_Palette8=0,C_SLIDER_SparkleFrequency=0</ColorPalette>
+    <ColorPalette>C_BUTTON_Palette1=#ffffff,C_BUTTON_Palette2=#a775d2,C_BUTTON_Palette3=#00ff00,C_BUTTON_Palette4=#ffff00,C_BUTTON_Palette5=#ff00ff,C_BUTTON_Palette6=#0be2ee,C_BUTTON_Palette7=#c3a61e,C_BUTTON_Palette8=#000000,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=0,C_CHECKBOX_Palette2=0,C_CHECKBOX_Palette3=0,C_CHECKBOX_Palette4=0,C_CHECKBOX_Palette5=1,C_CHECKBOX_Palette6=1,C_CHECKBOX_Palette7=0,C_CHECKBOX_Palette8=0,C_SLIDER_SparkleFrequency=0</ColorPalette>
+    <ColorPalette>C_BUTTON_Palette1=#ffffff,C_BUTTON_Palette2=#a775d2,C_BUTTON_Palette3=#00ff00,C_BUTTON_Palette4=#ffff00,C_BUTTON_Palette5=#ff00ff,C_BUTTON_Palette6=#0be2ee,C_BUTTON_Palette7=#c3a61e,C_BUTTON_Palette8=#000000,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=0,C_CHECKBOX_Palette2=1,C_CHECKBOX_Palette3=0,C_CHECKBOX_Palette4=0,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=0,C_CHECKBOX_Palette7=0,C_CHECKBOX_Palette8=0,C_SLIDER_SparkleFrequency=0</ColorPalette>
+  </ColorPalettes>
+  <EffectDB>
+    <Effect>E_CHECKBOX_Bars_3D=1,E_CHECKBOX_Bars_Gradient=1,E_CHECKBOX_Bars_Highlight=0,E_CHECKBOX_Bars_UseFirstColorForHighlight=1,E_CHOICE_Bars_Direction=Custom,E_SLIDER_Bars_Angle=-100,E_SLIDER_Bars_BarCount=1,E_TEXTCTRL_Bars_Cycles=1.0,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+    <Effect>B_CHOICE_BufferStyle=Per Model Default,E_CHECKBOX_Regex=0,E_CHOICE_VUMeter_AudioTrack=Main,E_CHOICE_VUMeter_TimingTrack=QM Beats,E_CHOICE_VUMeter_Type=Timing Event Alternate Timed Sweep,E_SLIDER_VUMeter_Bars=5,E_TEXTCTRL_Filter=,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+    <Effect>B_CHOICE_BufferStyle=Vertical Per Model,E_CHECKBOX_Chase_Group_All=0,E_CHOICE_Chase_Type1=Bounce from Left,E_CHOICE_Fade_Type=From Tail,E_CHOICE_SingleStrand_Colors=Palette,E_CHOICE_SingleStrand_FX=Drip,E_CHOICE_SingleStrand_FX_Palette=* Colors 1&amp;amp;2,E_CHOICE_SingleStrand_TimingTrack=QM Beats,E_CHOICE_Skips_Direction=Left,E_NOTEBOOK_SSEFFECT_TYPE=FX,E_SLIDER_Color_Mix1=17,E_SLIDER_FX_Intensity=128,E_SLIDER_FX_Speed=125,E_SLIDER_Number_Chases=1,E_SLIDER_Skips_Advance=0,E_SLIDER_Skips_BandSize=1,E_SLIDER_Skips_SkipSize=1,E_SLIDER_Skips_StartPos=1,E_TEXTCTRL_Chase_Offset=0.0,E_TEXTCTRL_Chase_Rotations=1.0,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+    <Effect>B_CHOICE_BufferStyle=Per Model Vertical Per Strand,E_CHECKBOX_Regex=0,E_CHOICE_VUMeter_AudioTrack=Main,E_CHOICE_VUMeter_TimingTrack=QM Beats,E_CHOICE_VUMeter_Type=Timing Event Alternate Timed Sweep 2,E_SLIDER_VUMeter_Bars=5,E_TEXTCTRL_Filter=,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+  </EffectDB>
   <SequenceMedia />
   <DataLayers>
-    <DataLayer lor_params="0" channel_offset="0" num_channels="0" num_frames="0" data="&lt;rendered: erase-mode&gt;" source="&lt;auto-generated&gt;" name="Nutcracker" />
+    <DataLayer lor_params="0" channel_offset="0" num_channels="0" num_frames="0" data="&lt;rendered: erase-mode>" source="&lt;auto-generated>" name="Nutcracker" />
   </DataLayers>
   <DisplayElements>
     <Element collapsed="false" type="timing" name="Beats - audio detected" visible="true" views="Master View,Wreath Groups,Denise Fav,Arches plain,Props only" active="false" />
-    <Element collapsed="false" type="timing" name="Lyrics - word starts" visible="true" views="Master View,Wreath Groups,Denise Fav,Arches plain,Props only" active="true" />
+    <Element collapsed="false" type="timing" name="Lyrics - word starts" visible="true" views="Master View,Wreath Groups,Denise Fav,Arches plain,Props only" active="false" />
     <Element collapsed="false" type="timing" name="New Timing" visible="false" views="Master View,Wreath Groups,Denise Fav,Arches plain,Props only" active="false" />
+    <Element collapsed="false" type="timing" name="QM Beats" visible="true" views="Denise Fav" active="true" />
+    <Element collapsed="false" type="timing" name="QM Bars" visible="true" views="Denise Fav" active="false" />
+    <Element collapsed="false" type="timing" name="UA Note Onsets" visible="true" views="Denise Fav" active="false" />
+    <Element collapsed="false" type="timing" name="Segmentino Sections - review" visible="true" views="Denise Fav" active="false" />
+    <Element collapsed="false" type="timing" name="BeatRoot Beats - comparison" visible="true" views="Denise Fav" active="false" />
+    <Element collapsed="false" type="timing" name="Bass - stem attacks" visible="true" views="Denise Fav" active="false" />
+    <Element collapsed="false" type="timing" name="Drums - stem hits" visible="true" views="Denise Fav" active="false" />
     <Element collapsed="false" type="model" name="All-Pixles" visible="true" />
     <Element collapsed="false" type="model" name="Arch-All" visible="true" />
     <Element collapsed="false" type="model" name="Arch-Small" visible="true" />
@@ -44,6 +60,64 @@
     <Element collapsed="false" type="model" name="Snowflakes-All" visible="true" />
     <Element collapsed="false" type="model" name="SnowFlakes-Left" visible="true" />
     <Element collapsed="false" type="model" name="SnowFlakes-Right" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-1" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-1-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-1-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-1-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-2" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-2-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-2-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-2-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-3" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-3-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-3-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-3-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-4" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-4-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-4-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-4-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-5" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-5-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-5-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-5-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-6" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-6-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-6-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-6-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Garage-Door" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-House-Door" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Bottom-1" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Bottom-2" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Bottom-3" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Bottom-4" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Top-1" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Top-2" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Top-3" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-Windows" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Center Piece" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Center Rings" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath DiamondArms" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Outer Diamonds" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Petals" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Rings" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Spiral All" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Spiral CClockwise" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Spiral Clockwise" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Star" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Star Offset" visible="true" />
+    <Element collapsed="false" type="model" name="Roof-BottomLeft" visible="true" />
+    <Element collapsed="false" type="model" name="Roof-BottomRight" visible="true" />
+    <Element collapsed="false" type="model" name="Roof-TopLeft" visible="true" />
+    <Element collapsed="false" type="model" name="Roof-TopRight" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-L1-Diamond" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-L2- 3 prong" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-L3-Arrow" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-L4-2 prong" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-R1-Diamond" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-R2-3 prong" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-R3-Arrow" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-R4-2 prong" visible="true" />
   </DisplayElements>
   <ElementEffects>
     <Element type="timing" name="Beats - audio detected">
@@ -287,7 +361,7 @@
         <Effect label="a" startTime="33675" endTime="33725" />
         <Effect label="bright" startTime="33725" endTime="34300" />
         <Effect label="time," startTime="34300" endTime="34875" />
-        <Effect label="it's" startTime="34875" endTime="35050" />
+        <Effect label="it&amp;apos;s" startTime="34875" endTime="35050" />
         <Effect label="the" startTime="35050" endTime="35175" />
         <Effect label="right" startTime="35175" endTime="35725" />
         <Effect label="time" startTime="35725" endTime="36400" />
@@ -328,7 +402,7 @@
         <Effect label="the" startTime="51875" endTime="51950" />
         <Effect label="jingling" startTime="51950" endTime="52200" />
         <Effect label="feet" startTime="52200" endTime="53250" />
-        <Effect label="That's" startTime="53250" endTime="53775" />
+        <Effect label="That&amp;apos;s" startTime="53250" endTime="53775" />
         <Effect label="the" startTime="53775" endTime="53975" />
         <Effect label="jingle" startTime="53975" endTime="54525" />
         <Effect label="bell" startTime="54525" endTime="54725" />
@@ -344,7 +418,7 @@
         <Effect label="a" startTime="67150" endTime="67200" />
         <Effect label="bright" startTime="67200" endTime="67825" />
         <Effect label="time," startTime="67825" endTime="68275" />
-        <Effect label="it's" startTime="68275" endTime="68525" />
+        <Effect label="it&amp;apos;s" startTime="68275" endTime="68525" />
         <Effect label="the" startTime="68525" endTime="68625" />
         <Effect label="right" startTime="68625" endTime="69200" />
         <Effect label="time" startTime="69200" endTime="69875" />
@@ -385,15 +459,15 @@
         <Effect label="the" startTime="85225" endTime="85400" />
         <Effect label="jingling" startTime="85400" endTime="85900" />
         <Effect label="feet" startTime="85900" endTime="86950" />
-        <Effect label="That's" startTime="86950" endTime="87275" />
+        <Effect label="That&amp;apos;s" startTime="86950" endTime="87275" />
         <Effect label="the" startTime="87275" endTime="87450" />
         <Effect label="jingle" startTime="87450" endTime="87800" />
         <Effect label="bell" startTime="87800" endTime="88350" />
-        <Effect label="That's" startTime="88350" endTime="88675" />
+        <Effect label="That&amp;apos;s" startTime="88350" endTime="88675" />
         <Effect label="the" startTime="88675" endTime="88825" />
         <Effect label="jingle" startTime="88825" endTime="89200" />
         <Effect label="bell" startTime="89200" endTime="89800" />
-        <Effect label="That's" startTime="89800" endTime="90125" />
+        <Effect label="That&amp;apos;s" startTime="89800" endTime="90125" />
         <Effect label="the" startTime="90125" endTime="90275" />
         <Effect label="jingle" startTime="90275" endTime="90675" />
         <Effect label="bell" startTime="90675" endTime="91125" />
@@ -404,11 +478,1596 @@
     <Element type="timing" name="New Timing">
       <EffectLayer />
     </Element>
+    <Element type="timing" name="QM Beats">
+      <EffectLayer>
+        <Effect label="1" startTime="250" endTime="775" />
+        <Effect label="2" startTime="775" endTime="1375" />
+        <Effect label="3" startTime="1375" endTime="2025" />
+        <Effect label="4" startTime="2025" endTime="2700" />
+        <Effect label="1" startTime="2700" endTime="3400" />
+        <Effect label="2" startTime="3400" endTime="4075" />
+        <Effect label="3" startTime="4075" endTime="4800" />
+        <Effect label="4" startTime="4800" endTime="5500" />
+        <Effect label="1" startTime="5500" endTime="6200" />
+        <Effect label="2" startTime="6200" endTime="6900" />
+        <Effect label="3" startTime="6900" endTime="7600" />
+        <Effect label="4" startTime="7600" endTime="8300" />
+        <Effect label="1" startTime="8300" endTime="8975" />
+        <Effect label="2" startTime="8975" endTime="9675" />
+        <Effect label="3" startTime="9675" endTime="10375" />
+        <Effect label="4" startTime="10375" endTime="11075" />
+        <Effect label="1" startTime="11075" endTime="11775" />
+        <Effect label="2" startTime="11775" endTime="12475" />
+        <Effect label="3" startTime="12475" endTime="13175" />
+        <Effect label="4" startTime="13175" endTime="13875" />
+        <Effect label="1" startTime="13875" endTime="14575" />
+        <Effect label="2" startTime="14575" endTime="15275" />
+        <Effect label="3" startTime="15275" endTime="15950" />
+        <Effect label="4" startTime="15950" endTime="16650" />
+        <Effect label="1" startTime="16650" endTime="17325" />
+        <Effect label="2" startTime="17325" endTime="18050" />
+        <Effect label="3" startTime="18050" endTime="18750" />
+        <Effect label="4" startTime="18750" endTime="19450" />
+        <Effect label="1" startTime="19450" endTime="20150" />
+        <Effect label="2" startTime="20150" endTime="20850" />
+        <Effect label="3" startTime="20850" endTime="21575" />
+        <Effect label="4" startTime="21575" endTime="22250" />
+        <Effect label="1" startTime="22250" endTime="22950" />
+        <Effect label="2" startTime="22950" endTime="23650" />
+        <Effect label="3" startTime="23650" endTime="24325" />
+        <Effect label="4" startTime="24325" endTime="25050" />
+        <Effect label="1" startTime="25050" endTime="25725" />
+        <Effect label="2" startTime="25725" endTime="26425" />
+        <Effect label="3" startTime="26425" endTime="27125" />
+        <Effect label="4" startTime="27125" endTime="27825" />
+        <Effect label="1" startTime="27825" endTime="28525" />
+        <Effect label="2" startTime="28525" endTime="29225" />
+        <Effect label="3" startTime="29225" endTime="29925" />
+        <Effect label="4" startTime="29925" endTime="30600" />
+        <Effect label="1" startTime="30600" endTime="31300" />
+        <Effect label="2" startTime="31300" endTime="32025" />
+        <Effect label="3" startTime="32025" endTime="32700" />
+        <Effect label="4" startTime="32700" endTime="33400" />
+        <Effect label="1" startTime="33400" endTime="34075" />
+        <Effect label="2" startTime="34075" endTime="34800" />
+        <Effect label="3" startTime="34800" endTime="35475" />
+        <Effect label="4" startTime="35475" endTime="36175" />
+        <Effect label="1" startTime="36175" endTime="36875" />
+        <Effect label="2" startTime="36875" endTime="37575" />
+        <Effect label="3" startTime="37575" endTime="38250" />
+        <Effect label="4" startTime="38250" endTime="38950" />
+        <Effect label="1" startTime="38950" endTime="39650" />
+        <Effect label="2" startTime="39650" endTime="40350" />
+        <Effect label="3" startTime="40350" endTime="41050" />
+        <Effect label="4" startTime="41050" endTime="41775" />
+        <Effect label="1" startTime="41775" endTime="42475" />
+        <Effect label="2" startTime="42475" endTime="43150" />
+        <Effect label="3" startTime="43150" endTime="43850" />
+        <Effect label="4" startTime="43850" endTime="44550" />
+        <Effect label="1" startTime="44550" endTime="45250" />
+        <Effect label="2" startTime="45250" endTime="45950" />
+        <Effect label="3" startTime="45950" endTime="46650" />
+        <Effect label="4" startTime="46650" endTime="47375" />
+        <Effect label="1" startTime="47375" endTime="48050" />
+        <Effect label="2" startTime="48050" endTime="48750" />
+        <Effect label="3" startTime="48750" endTime="49450" />
+        <Effect label="4" startTime="49450" endTime="50150" />
+        <Effect label="1" startTime="50150" endTime="50825" />
+        <Effect label="2" startTime="50825" endTime="51550" />
+        <Effect label="3" startTime="51550" endTime="52250" />
+        <Effect label="4" startTime="52250" endTime="52950" />
+        <Effect label="1" startTime="52950" endTime="53625" />
+        <Effect label="2" startTime="53625" endTime="54325" />
+        <Effect label="3" startTime="54325" endTime="55025" />
+        <Effect label="4" startTime="55025" endTime="55725" />
+        <Effect label="1" startTime="55725" endTime="56400" />
+        <Effect label="2" startTime="56400" endTime="57100" />
+        <Effect label="3" startTime="57100" endTime="57800" />
+        <Effect label="4" startTime="57800" endTime="58500" />
+        <Effect label="1" startTime="58500" endTime="59200" />
+        <Effect label="2" startTime="59200" endTime="59900" />
+        <Effect label="3" startTime="59900" endTime="60600" />
+        <Effect label="4" startTime="60600" endTime="61300" />
+        <Effect label="1" startTime="61300" endTime="62000" />
+        <Effect label="2" startTime="62000" endTime="62675" />
+        <Effect label="3" startTime="62675" endTime="63375" />
+        <Effect label="4" startTime="63375" endTime="64075" />
+        <Effect label="1" startTime="64075" endTime="64775" />
+        <Effect label="2" startTime="64775" endTime="65475" />
+        <Effect label="3" startTime="65475" endTime="66175" />
+        <Effect label="4" startTime="66175" endTime="66875" />
+        <Effect label="1" startTime="66875" endTime="67550" />
+        <Effect label="2" startTime="67550" endTime="68275" />
+        <Effect label="3" startTime="68275" endTime="68975" />
+        <Effect label="4" startTime="68975" endTime="69650" />
+        <Effect label="1" startTime="69650" endTime="70350" />
+        <Effect label="2" startTime="70350" endTime="71075" />
+        <Effect label="3" startTime="71075" endTime="71750" />
+        <Effect label="4" startTime="71750" endTime="72450" />
+        <Effect label="1" startTime="72450" endTime="73150" />
+        <Effect label="2" startTime="73150" endTime="73850" />
+        <Effect label="3" startTime="73850" endTime="74550" />
+        <Effect label="4" startTime="74550" endTime="75250" />
+        <Effect label="1" startTime="75250" endTime="75950" />
+        <Effect label="2" startTime="75950" endTime="76650" />
+        <Effect label="3" startTime="76650" endTime="77350" />
+        <Effect label="4" startTime="77350" endTime="78050" />
+        <Effect label="1" startTime="78050" endTime="78750" />
+        <Effect label="2" startTime="78750" endTime="79450" />
+        <Effect label="3" startTime="79450" endTime="80125" />
+        <Effect label="4" startTime="80125" endTime="80650" />
+        <Effect label="1" startTime="80650" endTime="81175" />
+        <Effect label="2" startTime="81175" endTime="81725" />
+        <Effect label="3" startTime="81725" endTime="82250" />
+        <Effect label="4" startTime="82250" endTime="82750" />
+        <Effect label="1" startTime="82750" endTime="83275" />
+        <Effect label="2" startTime="83275" endTime="83800" />
+        <Effect label="3" startTime="83800" endTime="84300" />
+        <Effect label="4" startTime="84300" endTime="84675" />
+        <Effect label="1" startTime="84675" endTime="85000" />
+        <Effect label="2" startTime="85000" endTime="85350" />
+        <Effect label="3" startTime="85350" endTime="85700" />
+        <Effect label="4" startTime="85700" endTime="86050" />
+        <Effect label="1" startTime="86050" endTime="86400" />
+        <Effect label="2" startTime="86400" endTime="86750" />
+        <Effect label="3" startTime="86750" endTime="87100" />
+        <Effect label="4" startTime="87100" endTime="87450" />
+        <Effect label="1" startTime="87450" endTime="87800" />
+        <Effect label="2" startTime="87800" endTime="88150" />
+        <Effect label="3" startTime="88150" endTime="88500" />
+        <Effect label="4" startTime="88500" endTime="88850" />
+        <Effect label="1" startTime="88850" endTime="89225" />
+        <Effect label="2" startTime="89225" endTime="89600" />
+        <Effect label="3" startTime="89600" endTime="89950" />
+        <Effect label="4" startTime="89950" endTime="90325" />
+        <Effect label="1" startTime="90325" endTime="90700" />
+        <Effect label="2" startTime="90700" endTime="91075" />
+        <Effect label="3" startTime="91075" endTime="91450" />
+        <Effect label="4" startTime="91450" endTime="91825" />
+        <Effect label="1" startTime="91825" endTime="92175" />
+        <Effect label="2" startTime="92175" endTime="92550" />
+        <Effect label="3" startTime="92550" endTime="92925" />
+        <Effect label="4" startTime="92925" endTime="93275" />
+        <Effect label="1" startTime="93275" endTime="93675" />
+        <Effect label="2" startTime="93675" endTime="94050" />
+        <Effect label="3" startTime="94050" endTime="94425" />
+        <Effect label="4" startTime="94425" endTime="94825" />
+        <Effect label="1" startTime="94825" endTime="95225" />
+        <Effect label="2" startTime="95225" endTime="95650" />
+        <Effect label="3" startTime="95650" endTime="96050" />
+        <Effect label="4" startTime="96050" endTime="96500" />
+        <Effect label="1" startTime="96500" endTime="97050" />
+        <Effect label="2" startTime="97050" endTime="97600" />
+        <Effect label="3" startTime="97600" endTime="98125" />
+        <Effect label="4" startTime="98125" endTime="98675" />
+        <Effect label="1" startTime="98675" endTime="99225" />
+        <Effect label="2" startTime="99225" endTime="99775" />
+        <Effect label="3" startTime="99775" endTime="100325" />
+        <Effect label="4" startTime="100325" endTime="100875" />
+        <Effect label="1" startTime="100875" endTime="101400" />
+        <Effect label="2" startTime="101400" endTime="101950" />
+        <Effect label="3" startTime="101950" endTime="102500" />
+        <Effect label="4" startTime="102500" endTime="103000" />
+      </EffectLayer>
+    </Element>
+    <Element type="timing" name="QM Bars">
+      <EffectLayer>
+        <Effect label="1" startTime="250" endTime="2700" />
+        <Effect label="2" startTime="2700" endTime="5500" />
+        <Effect label="3" startTime="5500" endTime="8300" />
+        <Effect label="4" startTime="8300" endTime="11075" />
+        <Effect label="5" startTime="11075" endTime="13875" />
+        <Effect label="6" startTime="13875" endTime="16650" />
+        <Effect label="7" startTime="16650" endTime="19450" />
+        <Effect label="8" startTime="19450" endTime="22250" />
+        <Effect label="9" startTime="22250" endTime="25050" />
+        <Effect label="10" startTime="25050" endTime="27825" />
+        <Effect label="11" startTime="27825" endTime="30600" />
+        <Effect label="12" startTime="30600" endTime="33400" />
+        <Effect label="13" startTime="33400" endTime="36175" />
+        <Effect label="14" startTime="36175" endTime="38950" />
+        <Effect label="15" startTime="38950" endTime="41775" />
+        <Effect label="16" startTime="41775" endTime="44550" />
+        <Effect label="17" startTime="44550" endTime="47375" />
+        <Effect label="18" startTime="47375" endTime="50150" />
+        <Effect label="19" startTime="50150" endTime="52950" />
+        <Effect label="20" startTime="52950" endTime="55725" />
+        <Effect label="21" startTime="55725" endTime="58500" />
+        <Effect label="22" startTime="58500" endTime="61300" />
+        <Effect label="23" startTime="61300" endTime="64075" />
+        <Effect label="24" startTime="64075" endTime="66875" />
+        <Effect label="25" startTime="66875" endTime="69650" />
+        <Effect label="26" startTime="69650" endTime="72450" />
+        <Effect label="27" startTime="72450" endTime="75250" />
+        <Effect label="28" startTime="75250" endTime="78050" />
+        <Effect label="29" startTime="78050" endTime="80650" />
+        <Effect label="30" startTime="80650" endTime="82750" />
+        <Effect label="31" startTime="82750" endTime="84675" />
+        <Effect label="32" startTime="84675" endTime="86050" />
+        <Effect label="33" startTime="86050" endTime="87450" />
+        <Effect label="34" startTime="87450" endTime="88850" />
+        <Effect label="35" startTime="88850" endTime="90325" />
+        <Effect label="36" startTime="90325" endTime="91825" />
+        <Effect label="37" startTime="91825" endTime="93275" />
+        <Effect label="38" startTime="93275" endTime="94825" />
+        <Effect label="39" startTime="94825" endTime="96500" />
+        <Effect label="40" startTime="96500" endTime="98675" />
+        <Effect label="41" startTime="98675" endTime="100875" />
+        <Effect label="42" startTime="100875" endTime="103000" />
+      </EffectLayer>
+    </Element>
+    <Element type="timing" name="UA Note Onsets">
+      <EffectLayer>
+        <Effect label="Onset" startTime="275" endTime="375" />
+        <Effect label="Onset" startTime="375" endTime="600" />
+        <Effect label="Onset" startTime="600" endTime="800" />
+        <Effect label="Onset" startTime="800" endTime="975" />
+        <Effect label="Onset" startTime="975" endTime="1350" />
+        <Effect label="Onset" startTime="1350" endTime="1675" />
+        <Effect label="Onset" startTime="1675" endTime="2175" />
+        <Effect label="Onset" startTime="2175" endTime="2375" />
+        <Effect label="Onset" startTime="2375" endTime="2700" />
+        <Effect label="Onset" startTime="2700" endTime="2975" />
+        <Effect label="Onset" startTime="2975" endTime="3075" />
+        <Effect label="Onset" startTime="3075" endTime="3250" />
+        <Effect label="Onset" startTime="3250" endTime="3425" />
+        <Effect label="Onset" startTime="3425" endTime="3575" />
+        <Effect label="Onset" startTime="3575" endTime="3750" />
+        <Effect label="Onset" startTime="3750" endTime="3950" />
+        <Effect label="Onset" startTime="3950" endTime="4125" />
+        <Effect label="Onset" startTime="4125" endTime="4275" />
+        <Effect label="Onset" startTime="4275" endTime="4450" />
+        <Effect label="Onset" startTime="4450" endTime="4650" />
+        <Effect label="Onset" startTime="4650" endTime="4825" />
+        <Effect label="Onset" startTime="4825" endTime="5025" />
+        <Effect label="Onset" startTime="5025" endTime="5200" />
+        <Effect label="Onset" startTime="5200" endTime="5350" />
+        <Effect label="Onset" startTime="5350" endTime="5525" />
+        <Effect label="Onset" startTime="5525" endTime="5675" />
+        <Effect label="Onset" startTime="5675" endTime="5850" />
+        <Effect label="Onset" startTime="5850" endTime="6025" />
+        <Effect label="Onset" startTime="6025" endTime="6225" />
+        <Effect label="Onset" startTime="6225" endTime="6350" />
+        <Effect label="Onset" startTime="6350" endTime="6600" />
+        <Effect label="Onset" startTime="6600" endTime="6725" />
+        <Effect label="Onset" startTime="6725" endTime="6825" />
+        <Effect label="Onset" startTime="6825" endTime="6925" />
+        <Effect label="Onset" startTime="6925" endTime="7100" />
+        <Effect label="Onset" startTime="7100" endTime="7250" />
+        <Effect label="Onset" startTime="7250" endTime="7625" />
+        <Effect label="Onset" startTime="7625" endTime="7750" />
+        <Effect label="Onset" startTime="7750" endTime="7950" />
+        <Effect label="Onset" startTime="7950" endTime="8125" />
+        <Effect label="Onset" startTime="8125" endTime="8300" />
+        <Effect label="Onset" startTime="8300" endTime="8500" />
+        <Effect label="Onset" startTime="8500" endTime="8625" />
+        <Effect label="Onset" startTime="8625" endTime="9000" />
+        <Effect label="Onset" startTime="9000" endTime="9200" />
+        <Effect label="Onset" startTime="9200" endTime="9375" />
+        <Effect label="Onset" startTime="9375" endTime="9525" />
+        <Effect label="Onset" startTime="9525" endTime="9700" />
+        <Effect label="Onset" startTime="9700" endTime="9900" />
+        <Effect label="Onset" startTime="9900" endTime="10025" />
+        <Effect label="Onset" startTime="10025" endTime="10225" />
+        <Effect label="Onset" startTime="10225" endTime="10400" />
+        <Effect label="Onset" startTime="10400" endTime="10575" />
+        <Effect label="Onset" startTime="10575" endTime="10775" />
+        <Effect label="Onset" startTime="10775" endTime="10900" />
+        <Effect label="Onset" startTime="10900" endTime="11100" />
+        <Effect label="Onset" startTime="11100" endTime="11275" />
+        <Effect label="Onset" startTime="11275" endTime="11375" />
+        <Effect label="Onset" startTime="11375" endTime="11800" />
+        <Effect label="Onset" startTime="11800" endTime="11975" />
+        <Effect label="Onset" startTime="11975" endTime="12125" />
+        <Effect label="Onset" startTime="12125" endTime="12300" />
+        <Effect label="Onset" startTime="12300" endTime="12500" />
+        <Effect label="Onset" startTime="12500" endTime="12675" />
+        <Effect label="Onset" startTime="12675" endTime="12825" />
+        <Effect label="Onset" startTime="12825" endTime="13000" />
+        <Effect label="Onset" startTime="13000" endTime="13200" />
+        <Effect label="Onset" startTime="13200" endTime="13375" />
+        <Effect label="Onset" startTime="13375" endTime="13550" />
+        <Effect label="Onset" startTime="13550" endTime="13700" />
+        <Effect label="Onset" startTime="13700" endTime="13875" />
+        <Effect label="Onset" startTime="13875" endTime="14075" />
+        <Effect label="Onset" startTime="14075" endTime="14200" />
+        <Effect label="Onset" startTime="14200" endTime="14400" />
+        <Effect label="Onset" startTime="14400" endTime="14575" />
+        <Effect label="Onset" startTime="14575" endTime="14775" />
+        <Effect label="Onset" startTime="14775" endTime="14950" />
+        <Effect label="Onset" startTime="14950" endTime="15100" />
+        <Effect label="Onset" startTime="15100" endTime="15275" />
+        <Effect label="Onset" startTime="15275" endTime="15475" />
+        <Effect label="Onset" startTime="15475" endTime="15600" />
+        <Effect label="Onset" startTime="15600" endTime="15800" />
+        <Effect label="Onset" startTime="15800" endTime="15975" />
+        <Effect label="Onset" startTime="15975" endTime="16150" />
+        <Effect label="Onset" startTime="16150" endTime="16400" />
+        <Effect label="Onset" startTime="16400" endTime="16475" />
+        <Effect label="Onset" startTime="16475" endTime="16675" />
+        <Effect label="Onset" startTime="16675" endTime="16850" />
+        <Effect label="Onset" startTime="16850" endTime="17000" />
+        <Effect label="Onset" startTime="17000" endTime="17125" />
+        <Effect label="Onset" startTime="17125" endTime="17275" />
+        <Effect label="Onset" startTime="17275" endTime="17375" />
+        <Effect label="Onset" startTime="17375" endTime="17550" />
+        <Effect label="Onset" startTime="17550" endTime="17750" />
+        <Effect label="Onset" startTime="17750" endTime="17875" />
+        <Effect label="Onset" startTime="17875" endTime="18075" />
+        <Effect label="Onset" startTime="18075" endTime="18250" />
+        <Effect label="Onset" startTime="18250" endTime="18425" />
+        <Effect label="Onset" startTime="18425" endTime="18575" />
+        <Effect label="Onset" startTime="18575" endTime="18750" />
+        <Effect label="Onset" startTime="18750" endTime="18950" />
+        <Effect label="Onset" startTime="18950" endTime="19125" />
+        <Effect label="Onset" startTime="19125" endTime="19325" />
+        <Effect label="Onset" startTime="19325" endTime="19450" />
+        <Effect label="Onset" startTime="19450" endTime="19650" />
+        <Effect label="Onset" startTime="19650" endTime="19825" />
+        <Effect label="Onset" startTime="19825" endTime="20025" />
+        <Effect label="Onset" startTime="20025" endTime="20150" />
+        <Effect label="Onset" startTime="20150" endTime="20350" />
+        <Effect label="Onset" startTime="20350" endTime="20525" />
+        <Effect label="Onset" startTime="20525" endTime="20700" />
+        <Effect label="Onset" startTime="20700" endTime="20850" />
+        <Effect label="Onset" startTime="20850" endTime="21025" />
+        <Effect label="Onset" startTime="21025" endTime="21225" />
+        <Effect label="Onset" startTime="21225" endTime="21500" />
+        <Effect label="Onset" startTime="21500" endTime="21650" />
+        <Effect label="Onset" startTime="21650" endTime="21775" />
+        <Effect label="Onset" startTime="21775" endTime="21925" />
+        <Effect label="Onset" startTime="21925" endTime="22000" />
+        <Effect label="Onset" startTime="22000" endTime="22300" />
+        <Effect label="Onset" startTime="22300" endTime="22625" />
+        <Effect label="Onset" startTime="22625" endTime="22800" />
+        <Effect label="Onset" startTime="22800" endTime="22950" />
+        <Effect label="Onset" startTime="22950" endTime="23125" />
+        <Effect label="Onset" startTime="23125" endTime="23300" />
+        <Effect label="Onset" startTime="23300" endTime="23500" />
+        <Effect label="Onset" startTime="23500" endTime="23625" />
+        <Effect label="Onset" startTime="23625" endTime="23825" />
+        <Effect label="Onset" startTime="23825" endTime="24000" />
+        <Effect label="Onset" startTime="24000" endTime="24200" />
+        <Effect label="Onset" startTime="24200" endTime="24325" />
+        <Effect label="Onset" startTime="24325" endTime="24525" />
+        <Effect label="Onset" startTime="24525" endTime="24700" />
+        <Effect label="Onset" startTime="24700" endTime="24900" />
+        <Effect label="Onset" startTime="24900" endTime="25025" />
+        <Effect label="Onset" startTime="25025" endTime="25225" />
+        <Effect label="Onset" startTime="25225" endTime="25400" />
+        <Effect label="Onset" startTime="25400" endTime="25500" />
+        <Effect label="Onset" startTime="25500" endTime="25575" />
+        <Effect label="Onset" startTime="25575" endTime="25725" />
+        <Effect label="Onset" startTime="25725" endTime="25900" />
+        <Effect label="Onset" startTime="25900" endTime="26100" />
+        <Effect label="Onset" startTime="26100" endTime="26275" />
+        <Effect label="Onset" startTime="26275" endTime="26425" />
+        <Effect label="Onset" startTime="26425" endTime="26600" />
+        <Effect label="Onset" startTime="26600" endTime="26800" />
+        <Effect label="Onset" startTime="26800" endTime="26975" />
+        <Effect label="Onset" startTime="26975" endTime="27125" />
+        <Effect label="Onset" startTime="27125" endTime="27300" />
+        <Effect label="Onset" startTime="27300" endTime="27500" />
+        <Effect label="Onset" startTime="27500" endTime="27675" />
+        <Effect label="Onset" startTime="27675" endTime="27825" />
+        <Effect label="Onset" startTime="27825" endTime="28000" />
+        <Effect label="Onset" startTime="28000" endTime="28175" />
+        <Effect label="Onset" startTime="28175" endTime="28500" />
+        <Effect label="Onset" startTime="28500" endTime="28700" />
+        <Effect label="Onset" startTime="28700" endTime="28925" />
+        <Effect label="Onset" startTime="28925" endTime="29075" />
+        <Effect label="Onset" startTime="29075" endTime="29200" />
+        <Effect label="Onset" startTime="29200" endTime="29400" />
+        <Effect label="Onset" startTime="29400" endTime="29575" />
+        <Effect label="Onset" startTime="29575" endTime="29775" />
+        <Effect label="Onset" startTime="29775" endTime="29950" />
+        <Effect label="Onset" startTime="29950" endTime="30100" />
+        <Effect label="Onset" startTime="30100" endTime="30275" />
+        <Effect label="Onset" startTime="30275" endTime="30475" />
+        <Effect label="Onset" startTime="30475" endTime="30600" />
+        <Effect label="Onset" startTime="30600" endTime="30800" />
+        <Effect label="Onset" startTime="30800" endTime="30975" />
+        <Effect label="Onset" startTime="30975" endTime="31150" />
+        <Effect label="Onset" startTime="31150" endTime="31350" />
+        <Effect label="Onset" startTime="31350" endTime="31475" />
+        <Effect label="Onset" startTime="31475" endTime="31675" />
+        <Effect label="Onset" startTime="31675" endTime="31850" />
+        <Effect label="Onset" startTime="31850" endTime="32050" />
+        <Effect label="Onset" startTime="32050" endTime="32175" />
+        <Effect label="Onset" startTime="32175" endTime="32375" />
+        <Effect label="Onset" startTime="32375" endTime="32700" />
+        <Effect label="Onset" startTime="32700" endTime="32875" />
+        <Effect label="Onset" startTime="32875" endTime="33075" />
+        <Effect label="Onset" startTime="33075" endTime="33250" />
+        <Effect label="Onset" startTime="33250" endTime="33425" />
+        <Effect label="Onset" startTime="33425" endTime="33575" />
+        <Effect label="Onset" startTime="33575" endTime="33750" />
+        <Effect label="Onset" startTime="33750" endTime="34075" />
+        <Effect label="Onset" startTime="34075" endTime="34275" />
+        <Effect label="Onset" startTime="34275" endTime="34375" />
+        <Effect label="Onset" startTime="34375" endTime="34450" />
+        <Effect label="Onset" startTime="34450" endTime="34550" />
+        <Effect label="Onset" startTime="34550" endTime="34825" />
+        <Effect label="Onset" startTime="34825" endTime="34975" />
+        <Effect label="Onset" startTime="34975" endTime="35050" />
+        <Effect label="Onset" startTime="35050" endTime="35150" />
+        <Effect label="Onset" startTime="35150" endTime="35525" />
+        <Effect label="Onset" startTime="35525" endTime="35700" />
+        <Effect label="Onset" startTime="35700" endTime="36175" />
+        <Effect label="Onset" startTime="36175" endTime="36450" />
+        <Effect label="Onset" startTime="36450" endTime="36600" />
+        <Effect label="Onset" startTime="36600" endTime="36775" />
+        <Effect label="Onset" startTime="36775" endTime="36925" />
+        <Effect label="Onset" startTime="36925" endTime="37150" />
+        <Effect label="Onset" startTime="37150" endTime="37250" />
+        <Effect label="Onset" startTime="37250" endTime="37475" />
+        <Effect label="Onset" startTime="37475" endTime="37625" />
+        <Effect label="Onset" startTime="37625" endTime="37850" />
+        <Effect label="Onset" startTime="37850" endTime="37950" />
+        <Effect label="Onset" startTime="37950" endTime="38175" />
+        <Effect label="Onset" startTime="38175" endTime="38300" />
+        <Effect label="Onset" startTime="38300" endTime="38550" />
+        <Effect label="Onset" startTime="38550" endTime="38625" />
+        <Effect label="Onset" startTime="38625" endTime="38875" />
+        <Effect label="Onset" startTime="38875" endTime="38950" />
+        <Effect label="Onset" startTime="38950" endTime="39250" />
+        <Effect label="Onset" startTime="39250" endTime="39375" />
+        <Effect label="Onset" startTime="39375" endTime="39600" />
+        <Effect label="Onset" startTime="39600" endTime="39700" />
+        <Effect label="Onset" startTime="39700" endTime="39900" />
+        <Effect label="Onset" startTime="39900" endTime="39975" />
+        <Effect label="Onset" startTime="39975" endTime="40075" />
+        <Effect label="Onset" startTime="40075" endTime="40400" />
+        <Effect label="Onset" startTime="40400" endTime="40625" />
+        <Effect label="Onset" startTime="40625" endTime="40825" />
+        <Effect label="Onset" startTime="40825" endTime="41000" />
+        <Effect label="Onset" startTime="41000" endTime="41100" />
+        <Effect label="Onset" startTime="41100" endTime="41325" />
+        <Effect label="Onset" startTime="41325" endTime="41425" />
+        <Effect label="Onset" startTime="41425" endTime="41800" />
+        <Effect label="Onset" startTime="41800" endTime="41925" />
+        <Effect label="Onset" startTime="41925" endTime="42025" />
+        <Effect label="Onset" startTime="42025" endTime="42125" />
+        <Effect label="Onset" startTime="42125" endTime="42300" />
+        <Effect label="Onset" startTime="42300" endTime="42400" />
+        <Effect label="Onset" startTime="42400" endTime="42525" />
+        <Effect label="Onset" startTime="42525" endTime="42675" />
+        <Effect label="Onset" startTime="42675" endTime="42850" />
+        <Effect label="Onset" startTime="42850" endTime="43100" />
+        <Effect label="Onset" startTime="43100" endTime="43175" />
+        <Effect label="Onset" startTime="43175" endTime="43375" />
+        <Effect label="Onset" startTime="43375" endTime="43500" />
+        <Effect label="Onset" startTime="43500" endTime="43700" />
+        <Effect label="Onset" startTime="43700" endTime="43800" />
+        <Effect label="Onset" startTime="43800" endTime="43875" />
+        <Effect label="Onset" startTime="43875" endTime="44025" />
+        <Effect label="Onset" startTime="44025" endTime="44125" />
+        <Effect label="Onset" startTime="44125" endTime="44200" />
+        <Effect label="Onset" startTime="44200" endTime="44300" />
+        <Effect label="Onset" startTime="44300" endTime="44475" />
+        <Effect label="Onset" startTime="44475" endTime="44675" />
+        <Effect label="Onset" startTime="44675" endTime="44775" />
+        <Effect label="Onset" startTime="44775" endTime="44950" />
+        <Effect label="Onset" startTime="44950" endTime="45100" />
+        <Effect label="Onset" startTime="45100" endTime="45275" />
+        <Effect label="Onset" startTime="45275" endTime="45450" />
+        <Effect label="Onset" startTime="45450" endTime="45650" />
+        <Effect label="Onset" startTime="45650" endTime="45775" />
+        <Effect label="Onset" startTime="45775" endTime="45975" />
+        <Effect label="Onset" startTime="45975" endTime="46150" />
+        <Effect label="Onset" startTime="46150" endTime="46350" />
+        <Effect label="Onset" startTime="46350" endTime="46525" />
+        <Effect label="Onset" startTime="46525" endTime="46675" />
+        <Effect label="Onset" startTime="46675" endTime="46850" />
+        <Effect label="Onset" startTime="46850" endTime="47050" />
+        <Effect label="Onset" startTime="47050" endTime="47225" />
+        <Effect label="Onset" startTime="47225" endTime="47375" />
+        <Effect label="Onset" startTime="47375" endTime="47550" />
+        <Effect label="Onset" startTime="47550" endTime="47700" />
+        <Effect label="Onset" startTime="47700" endTime="47825" />
+        <Effect label="Onset" startTime="47825" endTime="47925" />
+        <Effect label="Onset" startTime="47925" endTime="48050" />
+        <Effect label="Onset" startTime="48050" endTime="48250" />
+        <Effect label="Onset" startTime="48250" endTime="48425" />
+        <Effect label="Onset" startTime="48425" endTime="48575" />
+        <Effect label="Onset" startTime="48575" endTime="48750" />
+        <Effect label="Onset" startTime="48750" endTime="48950" />
+        <Effect label="Onset" startTime="48950" endTime="49125" />
+        <Effect label="Onset" startTime="49125" endTime="49450" />
+        <Effect label="Onset" startTime="49450" endTime="49650" />
+        <Effect label="Onset" startTime="49650" endTime="49825" />
+        <Effect label="Onset" startTime="49825" endTime="50025" />
+        <Effect label="Onset" startTime="50025" endTime="50150" />
+        <Effect label="Onset" startTime="50150" endTime="50350" />
+        <Effect label="Onset" startTime="50350" endTime="50525" />
+        <Effect label="Onset" startTime="50525" endTime="50700" />
+        <Effect label="Onset" startTime="50700" endTime="50900" />
+        <Effect label="Onset" startTime="50900" endTime="51025" />
+        <Effect label="Onset" startTime="51025" endTime="51225" />
+        <Effect label="Onset" startTime="51225" endTime="51400" />
+        <Effect label="Onset" startTime="51400" endTime="51550" />
+        <Effect label="Onset" startTime="51550" endTime="51725" />
+        <Effect label="Onset" startTime="51725" endTime="51925" />
+        <Effect label="Onset" startTime="51925" endTime="52100" />
+        <Effect label="Onset" startTime="52100" endTime="52250" />
+        <Effect label="Onset" startTime="52250" endTime="52425" />
+        <Effect label="Onset" startTime="52425" endTime="52800" />
+        <Effect label="Onset" startTime="52800" endTime="52950" />
+        <Effect label="Onset" startTime="52950" endTime="53125" />
+        <Effect label="Onset" startTime="53125" endTime="53300" />
+        <Effect label="Onset" startTime="53300" endTime="53500" />
+        <Effect label="Onset" startTime="53500" endTime="53625" />
+        <Effect label="Onset" startTime="53625" endTime="53825" />
+        <Effect label="Onset" startTime="53825" endTime="54000" />
+        <Effect label="Onset" startTime="54000" endTime="54200" />
+        <Effect label="Onset" startTime="54200" endTime="54325" />
+        <Effect label="Onset" startTime="54325" endTime="54525" />
+        <Effect label="Onset" startTime="54525" endTime="54700" />
+        <Effect label="Onset" startTime="54700" endTime="54800" />
+        <Effect label="Onset" startTime="54800" endTime="55025" />
+        <Effect label="Onset" startTime="55025" endTime="55225" />
+        <Effect label="Onset" startTime="55225" endTime="55400" />
+        <Effect label="Onset" startTime="55400" endTime="55625" />
+        <Effect label="Onset" startTime="55625" endTime="55725" />
+        <Effect label="Onset" startTime="55725" endTime="55875" />
+        <Effect label="Onset" startTime="55875" endTime="56100" />
+        <Effect label="Onset" startTime="56100" endTime="56600" />
+        <Effect label="Onset" startTime="56600" endTime="56800" />
+        <Effect label="Onset" startTime="56800" endTime="57175" />
+        <Effect label="Onset" startTime="57175" endTime="57300" />
+        <Effect label="Onset" startTime="57300" endTime="57500" />
+        <Effect label="Onset" startTime="57500" endTime="58000" />
+        <Effect label="Onset" startTime="58000" endTime="58175" />
+        <Effect label="Onset" startTime="58175" endTime="58550" />
+        <Effect label="Onset" startTime="58550" endTime="58700" />
+        <Effect label="Onset" startTime="58700" endTime="58875" />
+        <Effect label="Onset" startTime="58875" endTime="59075" />
+        <Effect label="Onset" startTime="59075" endTime="59150" />
+        <Effect label="Onset" startTime="59150" endTime="59250" />
+        <Effect label="Onset" startTime="59250" endTime="59400" />
+        <Effect label="Onset" startTime="59400" endTime="59575" />
+        <Effect label="Onset" startTime="59575" endTime="59675" />
+        <Effect label="Onset" startTime="59675" endTime="59775" />
+        <Effect label="Onset" startTime="59775" endTime="59950" />
+        <Effect label="Onset" startTime="59950" endTime="60100" />
+        <Effect label="Onset" startTime="60100" endTime="60275" />
+        <Effect label="Onset" startTime="60275" endTime="60450" />
+        <Effect label="Onset" startTime="60450" endTime="60650" />
+        <Effect label="Onset" startTime="60650" endTime="60775" />
+        <Effect label="Onset" startTime="60775" endTime="60975" />
+        <Effect label="Onset" startTime="60975" endTime="61150" />
+        <Effect label="Onset" startTime="61150" endTime="61350" />
+        <Effect label="Onset" startTime="61350" endTime="61475" />
+        <Effect label="Onset" startTime="61475" endTime="61675" />
+        <Effect label="Onset" startTime="61675" endTime="61850" />
+        <Effect label="Onset" startTime="61850" endTime="62175" />
+        <Effect label="Onset" startTime="62175" endTime="62375" />
+        <Effect label="Onset" startTime="62375" endTime="62550" />
+        <Effect label="Onset" startTime="62550" endTime="62725" />
+        <Effect label="Onset" startTime="62725" endTime="62875" />
+        <Effect label="Onset" startTime="62875" endTime="63050" />
+        <Effect label="Onset" startTime="63050" endTime="63250" />
+        <Effect label="Onset" startTime="63250" endTime="63350" />
+        <Effect label="Onset" startTime="63350" endTime="63425" />
+        <Effect label="Onset" startTime="63425" endTime="63575" />
+        <Effect label="Onset" startTime="63575" endTime="63750" />
+        <Effect label="Onset" startTime="63750" endTime="63850" />
+        <Effect label="Onset" startTime="63850" endTime="64125" />
+        <Effect label="Onset" startTime="64125" endTime="64275" />
+        <Effect label="Onset" startTime="64275" endTime="64450" />
+        <Effect label="Onset" startTime="64450" endTime="64650" />
+        <Effect label="Onset" startTime="64650" endTime="64825" />
+        <Effect label="Onset" startTime="64825" endTime="64975" />
+        <Effect label="Onset" startTime="64975" endTime="65150" />
+        <Effect label="Onset" startTime="65150" endTime="65325" />
+        <Effect label="Onset" startTime="65325" endTime="65525" />
+        <Effect label="Onset" startTime="65525" endTime="65650" />
+        <Effect label="Onset" startTime="65650" endTime="65850" />
+        <Effect label="Onset" startTime="65850" endTime="66025" />
+        <Effect label="Onset" startTime="66025" endTime="66225" />
+        <Effect label="Onset" startTime="66225" endTime="66350" />
+        <Effect label="Onset" startTime="66350" endTime="66550" />
+        <Effect label="Onset" startTime="66550" endTime="66825" />
+        <Effect label="Onset" startTime="66825" endTime="66925" />
+        <Effect label="Onset" startTime="66925" endTime="67050" />
+        <Effect label="Onset" startTime="67050" endTime="67250" />
+        <Effect label="Onset" startTime="67250" endTime="67475" />
+        <Effect label="Onset" startTime="67475" endTime="67625" />
+        <Effect label="Onset" startTime="67625" endTime="67750" />
+        <Effect label="Onset" startTime="67750" endTime="67850" />
+        <Effect label="Onset" startTime="67850" endTime="67950" />
+        <Effect label="Onset" startTime="67950" endTime="68300" />
+        <Effect label="Onset" startTime="68300" endTime="68450" />
+        <Effect label="Onset" startTime="68450" endTime="68550" />
+        <Effect label="Onset" startTime="68550" endTime="68625" />
+        <Effect label="Onset" startTime="68625" endTime="69000" />
+        <Effect label="Onset" startTime="69000" endTime="69150" />
+        <Effect label="Onset" startTime="69150" endTime="69250" />
+        <Effect label="Onset" startTime="69250" endTime="69325" />
+        <Effect label="Onset" startTime="69325" endTime="69425" />
+        <Effect label="Onset" startTime="69425" endTime="69700" />
+        <Effect label="Onset" startTime="69700" endTime="69900" />
+        <Effect label="Onset" startTime="69900" endTime="70075" />
+        <Effect label="Onset" startTime="70075" endTime="70300" />
+        <Effect label="Onset" startTime="70300" endTime="70400" />
+        <Effect label="Onset" startTime="70400" endTime="70625" />
+        <Effect label="Onset" startTime="70625" endTime="70775" />
+        <Effect label="Onset" startTime="70775" endTime="71100" />
+        <Effect label="Onset" startTime="71100" endTime="71325" />
+        <Effect label="Onset" startTime="71325" endTime="71425" />
+        <Effect label="Onset" startTime="71425" endTime="71650" />
+        <Effect label="Onset" startTime="71650" endTime="71800" />
+        <Effect label="Onset" startTime="71800" endTime="72025" />
+        <Effect label="Onset" startTime="72025" endTime="72125" />
+        <Effect label="Onset" startTime="72125" endTime="72350" />
+        <Effect label="Onset" startTime="72350" endTime="72500" />
+        <Effect label="Onset" startTime="72500" endTime="72725" />
+        <Effect label="Onset" startTime="72725" endTime="72850" />
+        <Effect label="Onset" startTime="72850" endTime="73100" />
+        <Effect label="Onset" startTime="73100" endTime="73175" />
+        <Effect label="Onset" startTime="73175" endTime="73375" />
+        <Effect label="Onset" startTime="73375" endTime="73500" />
+        <Effect label="Onset" startTime="73500" endTime="73875" />
+        <Effect label="Onset" startTime="73875" endTime="74125" />
+        <Effect label="Onset" startTime="74125" endTime="74300" />
+        <Effect label="Onset" startTime="74300" endTime="74475" />
+        <Effect label="Onset" startTime="74475" endTime="74575" />
+        <Effect label="Onset" startTime="74575" endTime="74800" />
+        <Effect label="Onset" startTime="74800" endTime="74950" />
+        <Effect label="Onset" startTime="74950" endTime="75125" />
+        <Effect label="Onset" startTime="75125" endTime="75275" />
+        <Effect label="Onset" startTime="75275" endTime="75500" />
+        <Effect label="Onset" startTime="75500" endTime="75650" />
+        <Effect label="Onset" startTime="75650" endTime="75825" />
+        <Effect label="Onset" startTime="75825" endTime="76025" />
+        <Effect label="Onset" startTime="76025" endTime="76350" />
+        <Effect label="Onset" startTime="76350" endTime="76575" />
+        <Effect label="Onset" startTime="76575" endTime="76675" />
+        <Effect label="Onset" startTime="76675" endTime="77050" />
+        <Effect label="Onset" startTime="77050" endTime="77275" />
+        <Effect label="Onset" startTime="77275" endTime="77375" />
+        <Effect label="Onset" startTime="77375" endTime="77500" />
+        <Effect label="Onset" startTime="77500" endTime="77650" />
+        <Effect label="Onset" startTime="77650" endTime="77775" />
+        <Effect label="Onset" startTime="77775" endTime="78050" />
+        <Effect label="Onset" startTime="78050" endTime="78200" />
+        <Effect label="Onset" startTime="78200" endTime="78425" />
+        <Effect label="Onset" startTime="78425" endTime="78750" />
+        <Effect label="Onset" startTime="78750" endTime="78950" />
+        <Effect label="Onset" startTime="78950" endTime="79125" />
+        <Effect label="Onset" startTime="79125" endTime="79325" />
+        <Effect label="Onset" startTime="79325" endTime="79450" />
+        <Effect label="Onset" startTime="79450" endTime="79650" />
+        <Effect label="Onset" startTime="79650" endTime="79825" />
+        <Effect label="Onset" startTime="79825" endTime="80000" />
+        <Effect label="Onset" startTime="80000" endTime="80150" />
+        <Effect label="Onset" startTime="80150" endTime="80325" />
+        <Effect label="Onset" startTime="80325" endTime="80525" />
+        <Effect label="Onset" startTime="80525" endTime="80650" />
+        <Effect label="Onset" startTime="80650" endTime="80850" />
+        <Effect label="Onset" startTime="80850" endTime="81025" />
+        <Effect label="Onset" startTime="81025" endTime="81225" />
+        <Effect label="Onset" startTime="81225" endTime="81300" />
+        <Effect label="Onset" startTime="81300" endTime="81400" />
+        <Effect label="Onset" startTime="81400" endTime="81550" />
+        <Effect label="Onset" startTime="81550" endTime="81725" />
+        <Effect label="Onset" startTime="81725" endTime="81925" />
+        <Effect label="Onset" startTime="81925" endTime="82100" />
+        <Effect label="Onset" startTime="82100" endTime="82250" />
+        <Effect label="Onset" startTime="82250" endTime="82425" />
+        <Effect label="Onset" startTime="82425" endTime="82600" />
+        <Effect label="Onset" startTime="82600" endTime="82925" />
+        <Effect label="Onset" startTime="82925" endTime="83125" />
+        <Effect label="Onset" startTime="83125" endTime="83300" />
+        <Effect label="Onset" startTime="83300" endTime="83400" />
+        <Effect label="Onset" startTime="83400" endTime="83500" />
+        <Effect label="Onset" startTime="83500" endTime="83625" />
+        <Effect label="Onset" startTime="83625" endTime="83825" />
+        <Effect label="Onset" startTime="83825" endTime="84000" />
+        <Effect label="Onset" startTime="84000" endTime="84200" />
+        <Effect label="Onset" startTime="84200" endTime="84375" />
+        <Effect label="Onset" startTime="84375" endTime="84525" />
+        <Effect label="Onset" startTime="84525" endTime="84700" />
+        <Effect label="Onset" startTime="84700" endTime="84875" />
+        <Effect label="Onset" startTime="84875" endTime="85075" />
+        <Effect label="Onset" startTime="85075" endTime="85200" />
+        <Effect label="Onset" startTime="85200" endTime="85400" />
+        <Effect label="Onset" startTime="85400" endTime="85500" />
+        <Effect label="Onset" startTime="85500" endTime="85625" />
+        <Effect label="Onset" startTime="85625" endTime="85775" />
+        <Effect label="Onset" startTime="85775" endTime="85900" />
+        <Effect label="Onset" startTime="85900" endTime="86100" />
+        <Effect label="Onset" startTime="86100" endTime="86275" />
+        <Effect label="Onset" startTime="86275" endTime="86425" />
+        <Effect label="Onset" startTime="86425" endTime="86600" />
+        <Effect label="Onset" startTime="86600" endTime="86800" />
+        <Effect label="Onset" startTime="86800" endTime="86975" />
+        <Effect label="Onset" startTime="86975" endTime="87125" />
+        <Effect label="Onset" startTime="87125" endTime="87300" />
+        <Effect label="Onset" startTime="87300" endTime="87500" />
+        <Effect label="Onset" startTime="87500" endTime="87675" />
+        <Effect label="Onset" startTime="87675" endTime="87850" />
+        <Effect label="Onset" startTime="87850" endTime="88000" />
+        <Effect label="Onset" startTime="88000" endTime="88175" />
+        <Effect label="Onset" startTime="88175" endTime="88425" />
+        <Effect label="Onset" startTime="88425" endTime="88650" />
+        <Effect label="Onset" startTime="88650" endTime="88750" />
+        <Effect label="Onset" startTime="88750" endTime="88875" />
+        <Effect label="Onset" startTime="88875" endTime="89125" />
+        <Effect label="Onset" startTime="89125" endTime="89250" />
+        <Effect label="Onset" startTime="89250" endTime="89450" />
+        <Effect label="Onset" startTime="89450" endTime="89575" />
+        <Effect label="Onset" startTime="89575" endTime="89850" />
+        <Effect label="Onset" startTime="89850" endTime="89950" />
+        <Effect label="Onset" startTime="89950" endTime="90125" />
+        <Effect label="Onset" startTime="90125" endTime="90325" />
+        <Effect label="Onset" startTime="90325" endTime="90550" />
+        <Effect label="Onset" startTime="90550" endTime="90750" />
+        <Effect label="Onset" startTime="90750" endTime="90875" />
+        <Effect label="Onset" startTime="90875" endTime="90975" />
+        <Effect label="Onset" startTime="90975" endTime="91100" />
+        <Effect label="Onset" startTime="91100" endTime="91300" />
+        <Effect label="Onset" startTime="91300" endTime="91475" />
+        <Effect label="Onset" startTime="91475" endTime="91675" />
+        <Effect label="Onset" startTime="91675" endTime="92075" />
+        <Effect label="Onset" startTime="92075" endTime="92175" />
+        <Effect label="Onset" startTime="92175" endTime="92375" />
+        <Effect label="Onset" startTime="92375" endTime="93050" />
+        <Effect label="Onset" startTime="93050" endTime="93375" />
+        <Effect label="Onset" startTime="93375" endTime="93525" />
+        <Effect label="Onset" startTime="93525" endTime="93700" />
+        <Effect label="Onset" startTime="93700" endTime="93850" />
+        <Effect label="Onset" startTime="93850" endTime="94075" />
+        <Effect label="Onset" startTime="94075" endTime="94275" />
+        <Effect label="Onset" startTime="94275" endTime="94450" />
+        <Effect label="Onset" startTime="94450" endTime="94650" />
+        <Effect label="Onset" startTime="94650" endTime="94825" />
+        <Effect label="Onset" startTime="94825" endTime="95000" />
+        <Effect label="Onset" startTime="95000" endTime="95200" />
+        <Effect label="Onset" startTime="95200" endTime="95325" />
+        <Effect label="Onset" startTime="95325" endTime="95575" />
+        <Effect label="Onset" startTime="95575" endTime="95650" />
+        <Effect label="Onset" startTime="95650" endTime="95850" />
+        <Effect label="Onset" startTime="95850" endTime="96025" />
+        <Effect label="Onset" startTime="96025" endTime="96275" />
+        <Effect label="Onset" startTime="96275" endTime="96550" />
+        <Effect label="Onset" startTime="96550" endTime="103000" />
+      </EffectLayer>
+    </Element>
+    <Element type="timing" name="Segmentino Sections - review">
+      <EffectLayer>
+        <Effect label="N1" startTime="0" endTime="11400" />
+        <Effect label="B" startTime="11400" endTime="22575" />
+        <Effect label="B" startTime="22575" endTime="33725" />
+        <Effect label="A" startTime="33725" endTime="56050" />
+        <Effect label="N4" startTime="56050" endTime="67200" />
+        <Effect label="A" startTime="67200" endTime="89725" />
+        <Effect label="N5" startTime="89725" endTime="102450" />
+      </EffectLayer>
+    </Element>
+    <Element type="timing" name="BeatRoot Beats - comparison">
+      <EffectLayer>
+        <Effect label="1" startTime="275" endTime="650" />
+        <Effect label="2" startTime="650" endTime="1000" />
+        <Effect label="3" startTime="1000" endTime="1350" />
+        <Effect label="4" startTime="1350" endTime="1700" />
+        <Effect label="5" startTime="1700" endTime="2050" />
+        <Effect label="6" startTime="2050" endTime="2400" />
+        <Effect label="7" startTime="2400" endTime="2725" />
+        <Effect label="8" startTime="2725" endTime="3075" />
+        <Effect label="9" startTime="3075" endTime="3425" />
+        <Effect label="10" startTime="3425" endTime="3775" />
+        <Effect label="11" startTime="3775" endTime="4125" />
+        <Effect label="12" startTime="4125" endTime="4475" />
+        <Effect label="13" startTime="4475" endTime="4825" />
+        <Effect label="14" startTime="4825" endTime="5175" />
+        <Effect label="15" startTime="5175" endTime="5525" />
+        <Effect label="16" startTime="5525" endTime="5875" />
+        <Effect label="17" startTime="5875" endTime="6225" />
+        <Effect label="18" startTime="6225" endTime="6575" />
+        <Effect label="19" startTime="6575" endTime="6925" />
+        <Effect label="20" startTime="6925" endTime="7275" />
+        <Effect label="21" startTime="7275" endTime="7625" />
+        <Effect label="22" startTime="7625" endTime="7975" />
+        <Effect label="23" startTime="7975" endTime="8325" />
+        <Effect label="24" startTime="8325" endTime="8675" />
+        <Effect label="25" startTime="8675" endTime="9025" />
+        <Effect label="26" startTime="9025" endTime="9350" />
+        <Effect label="27" startTime="9350" endTime="9700" />
+        <Effect label="28" startTime="9700" endTime="10050" />
+        <Effect label="29" startTime="10050" endTime="10400" />
+        <Effect label="30" startTime="10400" endTime="10750" />
+        <Effect label="31" startTime="10750" endTime="11100" />
+        <Effect label="32" startTime="11100" endTime="11425" />
+        <Effect label="33" startTime="11425" endTime="11775" />
+        <Effect label="34" startTime="11775" endTime="12125" />
+        <Effect label="35" startTime="12125" endTime="12475" />
+        <Effect label="36" startTime="12475" endTime="12825" />
+        <Effect label="37" startTime="12825" endTime="13175" />
+        <Effect label="38" startTime="13175" endTime="13525" />
+        <Effect label="39" startTime="13525" endTime="13875" />
+        <Effect label="40" startTime="13875" endTime="14225" />
+        <Effect label="41" startTime="14225" endTime="14575" />
+        <Effect label="42" startTime="14575" endTime="14925" />
+        <Effect label="43" startTime="14925" endTime="15250" />
+        <Effect label="44" startTime="15250" endTime="15600" />
+        <Effect label="45" startTime="15600" endTime="15950" />
+        <Effect label="46" startTime="15950" endTime="16300" />
+        <Effect label="47" startTime="16300" endTime="16650" />
+        <Effect label="48" startTime="16650" endTime="17000" />
+        <Effect label="49" startTime="17000" endTime="17350" />
+        <Effect label="50" startTime="17350" endTime="17725" />
+        <Effect label="51" startTime="17725" endTime="18050" />
+        <Effect label="52" startTime="18050" endTime="18425" />
+        <Effect label="53" startTime="18425" endTime="18750" />
+        <Effect label="54" startTime="18750" endTime="19125" />
+        <Effect label="55" startTime="19125" endTime="19475" />
+        <Effect label="56" startTime="19475" endTime="19825" />
+        <Effect label="57" startTime="19825" endTime="20175" />
+        <Effect label="58" startTime="20175" endTime="20525" />
+        <Effect label="59" startTime="20525" endTime="20875" />
+        <Effect label="60" startTime="20875" endTime="21225" />
+        <Effect label="61" startTime="21225" endTime="21575" />
+        <Effect label="62" startTime="21575" endTime="21925" />
+        <Effect label="63" startTime="21925" endTime="22275" />
+        <Effect label="64" startTime="22275" endTime="22625" />
+        <Effect label="65" startTime="22625" endTime="22950" />
+        <Effect label="66" startTime="22950" endTime="23300" />
+        <Effect label="67" startTime="23300" endTime="23650" />
+        <Effect label="68" startTime="23650" endTime="24000" />
+        <Effect label="69" startTime="24000" endTime="24350" />
+        <Effect label="70" startTime="24350" endTime="24700" />
+        <Effect label="71" startTime="24700" endTime="25050" />
+        <Effect label="72" startTime="25050" endTime="25400" />
+        <Effect label="73" startTime="25400" endTime="25750" />
+        <Effect label="74" startTime="25750" endTime="26100" />
+        <Effect label="75" startTime="26100" endTime="26450" />
+        <Effect label="76" startTime="26450" endTime="26775" />
+        <Effect label="77" startTime="26775" endTime="27125" />
+        <Effect label="78" startTime="27125" endTime="27500" />
+        <Effect label="79" startTime="27500" endTime="27850" />
+        <Effect label="80" startTime="27850" endTime="28200" />
+        <Effect label="81" startTime="28200" endTime="28550" />
+        <Effect label="82" startTime="28550" endTime="28900" />
+        <Effect label="83" startTime="28900" endTime="29225" />
+        <Effect label="84" startTime="29225" endTime="29575" />
+        <Effect label="85" startTime="29575" endTime="29950" />
+        <Effect label="86" startTime="29950" endTime="30300" />
+        <Effect label="87" startTime="30300" endTime="30650" />
+        <Effect label="88" startTime="30650" endTime="31000" />
+        <Effect label="89" startTime="31000" endTime="31325" />
+        <Effect label="90" startTime="31325" endTime="31675" />
+        <Effect label="91" startTime="31675" endTime="32025" />
+        <Effect label="92" startTime="32025" endTime="32375" />
+        <Effect label="93" startTime="32375" endTime="32725" />
+        <Effect label="94" startTime="32725" endTime="33075" />
+        <Effect label="95" startTime="33075" endTime="33425" />
+        <Effect label="96" startTime="33425" endTime="33775" />
+        <Effect label="97" startTime="33775" endTime="34125" />
+        <Effect label="98" startTime="34125" endTime="34475" />
+        <Effect label="99" startTime="34475" endTime="34825" />
+        <Effect label="100" startTime="34825" endTime="35175" />
+        <Effect label="101" startTime="35175" endTime="35525" />
+        <Effect label="102" startTime="35525" endTime="35875" />
+        <Effect label="103" startTime="35875" endTime="36225" />
+        <Effect label="104" startTime="36225" endTime="36575" />
+        <Effect label="105" startTime="36575" endTime="36925" />
+        <Effect label="106" startTime="36925" endTime="37275" />
+        <Effect label="107" startTime="37275" endTime="37625" />
+        <Effect label="108" startTime="37625" endTime="37975" />
+        <Effect label="109" startTime="37975" endTime="38300" />
+        <Effect label="110" startTime="38300" endTime="38650" />
+        <Effect label="111" startTime="38650" endTime="39000" />
+        <Effect label="112" startTime="39000" endTime="39350" />
+        <Effect label="113" startTime="39350" endTime="39700" />
+        <Effect label="114" startTime="39700" endTime="40050" />
+        <Effect label="115" startTime="40050" endTime="40400" />
+        <Effect label="116" startTime="40400" endTime="40750" />
+        <Effect label="117" startTime="40750" endTime="41100" />
+        <Effect label="118" startTime="41100" endTime="41450" />
+        <Effect label="119" startTime="41450" endTime="41800" />
+        <Effect label="120" startTime="41800" endTime="42150" />
+        <Effect label="121" startTime="42150" endTime="42500" />
+        <Effect label="122" startTime="42500" endTime="42850" />
+        <Effect label="123" startTime="42850" endTime="43200" />
+        <Effect label="124" startTime="43200" endTime="43550" />
+        <Effect label="125" startTime="43550" endTime="43900" />
+        <Effect label="126" startTime="43900" endTime="44250" />
+        <Effect label="127" startTime="44250" endTime="44600" />
+        <Effect label="128" startTime="44600" endTime="44950" />
+        <Effect label="129" startTime="44950" endTime="45275" />
+        <Effect label="130" startTime="45275" endTime="45625" />
+        <Effect label="131" startTime="45625" endTime="45975" />
+        <Effect label="132" startTime="45975" endTime="46325" />
+        <Effect label="133" startTime="46325" endTime="46675" />
+        <Effect label="134" startTime="46675" endTime="47025" />
+        <Effect label="135" startTime="47025" endTime="47375" />
+        <Effect label="136" startTime="47375" endTime="47725" />
+        <Effect label="137" startTime="47725" endTime="48075" />
+        <Effect label="138" startTime="48075" endTime="48425" />
+        <Effect label="139" startTime="48425" endTime="48775" />
+        <Effect label="140" startTime="48775" endTime="49125" />
+        <Effect label="141" startTime="49125" endTime="49475" />
+        <Effect label="142" startTime="49475" endTime="49825" />
+        <Effect label="143" startTime="49825" endTime="50175" />
+        <Effect label="144" startTime="50175" endTime="50525" />
+        <Effect label="145" startTime="50525" endTime="50875" />
+        <Effect label="146" startTime="50875" endTime="51225" />
+        <Effect label="147" startTime="51225" endTime="51575" />
+        <Effect label="148" startTime="51575" endTime="51925" />
+        <Effect label="149" startTime="51925" endTime="52250" />
+        <Effect label="150" startTime="52250" endTime="52600" />
+        <Effect label="151" startTime="52600" endTime="52950" />
+        <Effect label="152" startTime="52950" endTime="53300" />
+        <Effect label="153" startTime="53300" endTime="53650" />
+        <Effect label="154" startTime="53650" endTime="54025" />
+        <Effect label="155" startTime="54025" endTime="54375" />
+        <Effect label="156" startTime="54375" endTime="54700" />
+        <Effect label="157" startTime="54700" endTime="55050" />
+        <Effect label="158" startTime="55050" endTime="55400" />
+        <Effect label="159" startTime="55400" endTime="55750" />
+        <Effect label="160" startTime="55750" endTime="56100" />
+        <Effect label="161" startTime="56100" endTime="56450" />
+        <Effect label="162" startTime="56450" endTime="56800" />
+        <Effect label="163" startTime="56800" endTime="57150" />
+        <Effect label="164" startTime="57150" endTime="57500" />
+        <Effect label="165" startTime="57500" endTime="57850" />
+        <Effect label="166" startTime="57850" endTime="58200" />
+        <Effect label="167" startTime="58200" endTime="58550" />
+        <Effect label="168" startTime="58550" endTime="58900" />
+        <Effect label="169" startTime="58900" endTime="59250" />
+        <Effect label="170" startTime="59250" endTime="59600" />
+        <Effect label="171" startTime="59600" endTime="59950" />
+        <Effect label="172" startTime="59950" endTime="60275" />
+        <Effect label="173" startTime="60275" endTime="60625" />
+        <Effect label="174" startTime="60625" endTime="60975" />
+        <Effect label="175" startTime="60975" endTime="61325" />
+        <Effect label="176" startTime="61325" endTime="61675" />
+        <Effect label="177" startTime="61675" endTime="62025" />
+        <Effect label="178" startTime="62025" endTime="62375" />
+        <Effect label="179" startTime="62375" endTime="62725" />
+        <Effect label="180" startTime="62725" endTime="63075" />
+        <Effect label="181" startTime="63075" endTime="63425" />
+        <Effect label="182" startTime="63425" endTime="63775" />
+        <Effect label="183" startTime="63775" endTime="64125" />
+        <Effect label="184" startTime="64125" endTime="64475" />
+        <Effect label="185" startTime="64475" endTime="64825" />
+        <Effect label="186" startTime="64825" endTime="65175" />
+        <Effect label="187" startTime="65175" endTime="65525" />
+        <Effect label="188" startTime="65525" endTime="65875" />
+        <Effect label="189" startTime="65875" endTime="66200" />
+        <Effect label="190" startTime="66200" endTime="66575" />
+        <Effect label="191" startTime="66575" endTime="66900" />
+        <Effect label="192" startTime="66900" endTime="67250" />
+        <Effect label="193" startTime="67250" endTime="67600" />
+        <Effect label="194" startTime="67600" endTime="67950" />
+        <Effect label="195" startTime="67950" endTime="68300" />
+        <Effect label="196" startTime="68300" endTime="68650" />
+        <Effect label="197" startTime="68650" endTime="69000" />
+        <Effect label="198" startTime="69000" endTime="69350" />
+        <Effect label="199" startTime="69350" endTime="69700" />
+        <Effect label="200" startTime="69700" endTime="70050" />
+        <Effect label="201" startTime="70050" endTime="70400" />
+        <Effect label="202" startTime="70400" endTime="70750" />
+        <Effect label="203" startTime="70750" endTime="71100" />
+        <Effect label="204" startTime="71100" endTime="71450" />
+        <Effect label="205" startTime="71450" endTime="71800" />
+        <Effect label="206" startTime="71800" endTime="72150" />
+        <Effect label="207" startTime="72150" endTime="72500" />
+        <Effect label="208" startTime="72500" endTime="72850" />
+        <Effect label="209" startTime="72850" endTime="73175" />
+        <Effect label="210" startTime="73175" endTime="73550" />
+        <Effect label="211" startTime="73550" endTime="73900" />
+        <Effect label="212" startTime="73900" endTime="74250" />
+        <Effect label="213" startTime="74250" endTime="74600" />
+        <Effect label="214" startTime="74600" endTime="74950" />
+        <Effect label="215" startTime="74950" endTime="75300" />
+        <Effect label="216" startTime="75300" endTime="75650" />
+        <Effect label="217" startTime="75650" endTime="76000" />
+        <Effect label="218" startTime="76000" endTime="76350" />
+        <Effect label="219" startTime="76350" endTime="76675" />
+        <Effect label="220" startTime="76675" endTime="77025" />
+        <Effect label="221" startTime="77025" endTime="77375" />
+        <Effect label="222" startTime="77375" endTime="77725" />
+        <Effect label="223" startTime="77725" endTime="78075" />
+        <Effect label="224" startTime="78075" endTime="78425" />
+        <Effect label="225" startTime="78425" endTime="78775" />
+        <Effect label="226" startTime="78775" endTime="79125" />
+        <Effect label="227" startTime="79125" endTime="79475" />
+        <Effect label="228" startTime="79475" endTime="79825" />
+        <Effect label="229" startTime="79825" endTime="80175" />
+        <Effect label="230" startTime="80175" endTime="80525" />
+        <Effect label="231" startTime="80525" endTime="80850" />
+        <Effect label="232" startTime="80850" endTime="81200" />
+        <Effect label="233" startTime="81200" endTime="81550" />
+        <Effect label="234" startTime="81550" endTime="81900" />
+        <Effect label="235" startTime="81900" endTime="82275" />
+        <Effect label="236" startTime="82275" endTime="82625" />
+        <Effect label="237" startTime="82625" endTime="82950" />
+        <Effect label="238" startTime="82950" endTime="83300" />
+        <Effect label="239" startTime="83300" endTime="83650" />
+        <Effect label="240" startTime="83650" endTime="84000" />
+        <Effect label="241" startTime="84000" endTime="84375" />
+        <Effect label="242" startTime="84375" endTime="84725" />
+        <Effect label="243" startTime="84725" endTime="85075" />
+        <Effect label="244" startTime="85075" endTime="85425" />
+        <Effect label="245" startTime="85425" endTime="85750" />
+        <Effect label="246" startTime="85750" endTime="86100" />
+        <Effect label="247" startTime="86100" endTime="86450" />
+        <Effect label="248" startTime="86450" endTime="86800" />
+        <Effect label="249" startTime="86800" endTime="87150" />
+        <Effect label="250" startTime="87150" endTime="87500" />
+        <Effect label="251" startTime="87500" endTime="87850" />
+        <Effect label="252" startTime="87850" endTime="88200" />
+        <Effect label="253" startTime="88200" endTime="88550" />
+        <Effect label="254" startTime="88550" endTime="88875" />
+        <Effect label="255" startTime="88875" endTime="89250" />
+        <Effect label="256" startTime="89250" endTime="89600" />
+        <Effect label="257" startTime="89600" endTime="89975" />
+        <Effect label="258" startTime="89975" endTime="90350" />
+        <Effect label="259" startTime="90350" endTime="90725" />
+        <Effect label="260" startTime="90725" endTime="91075" />
+        <Effect label="261" startTime="91075" endTime="91425" />
+        <Effect label="262" startTime="91425" endTime="91750" />
+        <Effect label="263" startTime="91750" endTime="92050" />
+        <Effect label="264" startTime="92050" endTime="92400" />
+        <Effect label="265" startTime="92400" endTime="92725" />
+        <Effect label="266" startTime="92725" endTime="93050" />
+        <Effect label="267" startTime="93050" endTime="93375" />
+        <Effect label="268" startTime="93375" endTime="93725" />
+        <Effect label="269" startTime="93725" endTime="94075" />
+        <Effect label="270" startTime="94075" endTime="94450" />
+        <Effect label="271" startTime="94450" endTime="94850" />
+        <Effect label="272" startTime="94850" endTime="95200" />
+        <Effect label="273" startTime="95200" endTime="95550" />
+        <Effect label="274" startTime="95550" endTime="95875" />
+        <Effect label="275" startTime="95875" endTime="96200" />
+        <Effect label="276" startTime="96200" endTime="96525" />
+        <Effect label="277" startTime="96525" endTime="96875" />
+      </EffectLayer>
+    </Element>
+    <Element type="timing" name="Bass - stem attacks">
+      <EffectLayer>
+        <Effect label="Bass" startTime="3075" endTime="3600" />
+        <Effect label="Bass" startTime="3600" endTime="4450" />
+        <Effect label="Bass" startTime="4450" endTime="5000" />
+        <Effect label="Bass" startTime="5000" endTime="5175" />
+        <Effect label="Bass" startTime="5175" endTime="5825" />
+        <Effect label="Bass" startTime="5825" endTime="6375" />
+        <Effect label="Bass" startTime="6375" endTime="6575" />
+        <Effect label="Bass" startTime="6575" endTime="7275" />
+        <Effect label="Bass" startTime="7275" endTime="7775" />
+        <Effect label="Bass" startTime="7775" endTime="7950" />
+        <Effect label="Bass" startTime="7950" endTime="8675" />
+        <Effect label="Bass" startTime="8675" endTime="9175" />
+        <Effect label="Bass" startTime="9175" endTime="9325" />
+        <Effect label="Bass" startTime="9325" endTime="10025" />
+        <Effect label="Bass" startTime="10025" endTime="10600" />
+        <Effect label="Bass" startTime="10600" endTime="10750" />
+        <Effect label="Bass" startTime="10750" endTime="11425" />
+        <Effect label="Bass" startTime="11425" endTime="11975" />
+        <Effect label="Bass" startTime="11975" endTime="12850" />
+        <Effect label="Bass" startTime="12850" endTime="13375" />
+        <Effect label="Bass" startTime="13375" endTime="13550" />
+        <Effect label="Bass" startTime="13550" endTime="14225" />
+        <Effect label="Bass" startTime="14225" endTime="14725" />
+        <Effect label="Bass" startTime="14725" endTime="14900" />
+        <Effect label="Bass" startTime="14900" endTime="15600" />
+        <Effect label="Bass" startTime="15600" endTime="16150" />
+        <Effect label="Bass" startTime="16150" endTime="16325" />
+        <Effect label="Bass" startTime="16325" endTime="17000" />
+        <Effect label="Bass" startTime="17000" endTime="17525" />
+        <Effect label="Bass" startTime="17525" endTime="17725" />
+        <Effect label="Bass" startTime="17725" endTime="18400" />
+        <Effect label="Bass" startTime="18400" endTime="18925" />
+        <Effect label="Bass" startTime="18925" endTime="19125" />
+        <Effect label="Bass" startTime="19125" endTime="19800" />
+        <Effect label="Bass" startTime="19800" endTime="20325" />
+        <Effect label="Bass" startTime="20325" endTime="20500" />
+        <Effect label="Bass" startTime="20500" endTime="22575" />
+        <Effect label="Bass" startTime="22575" endTime="23100" />
+        <Effect label="Bass" startTime="23100" endTime="23300" />
+        <Effect label="Bass" startTime="23300" endTime="23975" />
+        <Effect label="Bass" startTime="23975" endTime="24500" />
+        <Effect label="Bass" startTime="24500" endTime="24700" />
+        <Effect label="Bass" startTime="24700" endTime="25375" />
+        <Effect label="Bass" startTime="25375" endTime="25900" />
+        <Effect label="Bass" startTime="25900" endTime="26100" />
+        <Effect label="Bass" startTime="26100" endTime="26750" />
+        <Effect label="Bass" startTime="26750" endTime="27300" />
+        <Effect label="Bass" startTime="27300" endTime="27500" />
+        <Effect label="Bass" startTime="27500" endTime="28175" />
+        <Effect label="Bass" startTime="28175" endTime="28700" />
+        <Effect label="Bass" startTime="28700" endTime="28900" />
+        <Effect label="Bass" startTime="28900" endTime="29575" />
+        <Effect label="Bass" startTime="29575" endTime="30075" />
+        <Effect label="Bass" startTime="30075" endTime="30275" />
+        <Effect label="Bass" startTime="30275" endTime="30950" />
+        <Effect label="Bass" startTime="30950" endTime="31475" />
+        <Effect label="Bass" startTime="31475" endTime="32350" />
+        <Effect label="Bass" startTime="32350" endTime="34825" />
+        <Effect label="Bass" startTime="34825" endTime="35150" />
+        <Effect label="Bass" startTime="35150" endTime="35500" />
+        <Effect label="Bass" startTime="35500" endTime="37250" />
+        <Effect label="Bass" startTime="37250" endTime="37925" />
+        <Effect label="Bass" startTime="37925" endTime="38625" />
+        <Effect label="Bass" startTime="38625" endTime="39925" />
+        <Effect label="Bass" startTime="39925" endTime="40050" />
+        <Effect label="Bass" startTime="40050" endTime="40625" />
+        <Effect label="Bass" startTime="40625" endTime="41300" />
+        <Effect label="Bass" startTime="41300" endTime="45425" />
+        <Effect label="Bass" startTime="45425" endTime="45625" />
+        <Effect label="Bass" startTime="45625" endTime="46300" />
+        <Effect label="Bass" startTime="46300" endTime="46850" />
+        <Effect label="Bass" startTime="46850" endTime="47025" />
+        <Effect label="Bass" startTime="47025" endTime="47700" />
+        <Effect label="Bass" startTime="47700" endTime="48225" />
+        <Effect label="Bass" startTime="48225" endTime="48425" />
+        <Effect label="Bass" startTime="48425" endTime="49100" />
+        <Effect label="Bass" startTime="49100" endTime="49625" />
+        <Effect label="Bass" startTime="49625" endTime="50475" />
+        <Effect label="Bass" startTime="50475" endTime="51000" />
+        <Effect label="Bass" startTime="51000" endTime="51200" />
+        <Effect label="Bass" startTime="51200" endTime="51900" />
+        <Effect label="Bass" startTime="51900" endTime="52425" />
+        <Effect label="Bass" startTime="52425" endTime="53275" />
+        <Effect label="Bass" startTime="53275" endTime="53800" />
+        <Effect label="Bass" startTime="53800" endTime="56600" />
+        <Effect label="Bass" startTime="56600" endTime="57450" />
+        <Effect label="Bass" startTime="57450" endTime="60250" />
+        <Effect label="Bass" startTime="60250" endTime="61675" />
+        <Effect label="Bass" startTime="61675" endTime="63100" />
+        <Effect label="Bass" startTime="63100" endTime="65025" />
+        <Effect label="Bass" startTime="65025" endTime="65850" />
+        <Effect label="Bass" startTime="65850" endTime="66350" />
+        <Effect label="Bass" startTime="66350" endTime="67250" />
+        <Effect label="Bass" startTime="67250" endTime="68275" />
+        <Effect label="Bass" startTime="68275" endTime="68625" />
+        <Effect label="Bass" startTime="68625" endTime="70400" />
+        <Effect label="Bass" startTime="70400" endTime="70725" />
+        <Effect label="Bass" startTime="70725" endTime="71075" />
+        <Effect label="Bass" startTime="71075" endTime="71425" />
+        <Effect label="Bass" startTime="71425" endTime="72125" />
+        <Effect label="Bass" startTime="72125" endTime="72475" />
+        <Effect label="Bass" startTime="72475" endTime="72825" />
+        <Effect label="Bass" startTime="72825" endTime="73400" />
+        <Effect label="Bass" startTime="73400" endTime="73525" />
+        <Effect label="Bass" startTime="73525" endTime="74100" />
+        <Effect label="Bass" startTime="74100" endTime="74800" />
+        <Effect label="Bass" startTime="74800" endTime="79125" />
+        <Effect label="Bass" startTime="79125" endTime="79800" />
+        <Effect label="Bass" startTime="79800" endTime="80500" />
+        <Effect label="Bass" startTime="80500" endTime="81225" />
+        <Effect label="Bass" startTime="81225" endTime="83125" />
+        <Effect label="Bass" startTime="83125" endTime="83975" />
+        <Effect label="Bass" startTime="83975" endTime="84500" />
+        <Effect label="Bass" startTime="84500" endTime="84675" />
+        <Effect label="Bass" startTime="84675" endTime="85375" />
+        <Effect label="Bass" startTime="85375" endTime="85900" />
+        <Effect label="Bass" startTime="85900" endTime="86100" />
+        <Effect label="Bass" startTime="86100" endTime="87300" />
+        <Effect label="Bass" startTime="87300" endTime="88175" />
+        <Effect label="Bass" startTime="88175" endTime="88750" />
+        <Effect label="Bass" startTime="88750" endTime="89425" />
+        <Effect label="Bass" startTime="89425" endTime="89575" />
+        <Effect label="Bass" startTime="89575" endTime="90150" />
+        <Effect label="Bass" startTime="90150" endTime="90300" />
+        <Effect label="Bass" startTime="90300" endTime="92150" />
+        <Effect label="Bass" startTime="92150" endTime="92250" />
+      </EffectLayer>
+    </Element>
+    <Element type="timing" name="Drums - stem hits">
+      <EffectLayer>
+        <Effect label="Drums" startTime="3075" endTime="3400" />
+        <Effect label="Drums" startTime="3400" endTime="3575" />
+        <Effect label="Drums" startTime="3575" endTime="3925" />
+        <Effect label="Drums" startTime="3925" endTime="4100" />
+        <Effect label="Drums" startTime="4100" endTime="4275" />
+        <Effect label="Drums" startTime="4275" endTime="4450" />
+        <Effect label="Drums" startTime="4450" endTime="4800" />
+        <Effect label="Drums" startTime="4800" endTime="4975" />
+        <Effect label="Drums" startTime="4975" endTime="5325" />
+        <Effect label="Drums" startTime="5325" endTime="5500" />
+        <Effect label="Drums" startTime="5500" endTime="5675" />
+        <Effect label="Drums" startTime="5675" endTime="5850" />
+        <Effect label="Drums" startTime="5850" endTime="6200" />
+        <Effect label="Drums" startTime="6200" endTime="6375" />
+        <Effect label="Drums" startTime="6375" endTime="6550" />
+        <Effect label="Drums" startTime="6550" endTime="6725" />
+        <Effect label="Drums" startTime="6725" endTime="6900" />
+        <Effect label="Drums" startTime="6900" endTime="7075" />
+        <Effect label="Drums" startTime="7075" endTime="7250" />
+        <Effect label="Drums" startTime="7250" endTime="7600" />
+        <Effect label="Drums" startTime="7600" endTime="7775" />
+        <Effect label="Drums" startTime="7775" endTime="7950" />
+        <Effect label="Drums" startTime="7950" endTime="8125" />
+        <Effect label="Drums" startTime="8125" endTime="8300" />
+        <Effect label="Drums" startTime="8300" endTime="8475" />
+        <Effect label="Drums" startTime="8475" endTime="8650" />
+        <Effect label="Drums" startTime="8650" endTime="9000" />
+        <Effect label="Drums" startTime="9000" endTime="9175" />
+        <Effect label="Drums" startTime="9175" endTime="9350" />
+        <Effect label="Drums" startTime="9350" endTime="9525" />
+        <Effect label="Drums" startTime="9525" endTime="9700" />
+        <Effect label="Drums" startTime="9700" endTime="9875" />
+        <Effect label="Drums" startTime="9875" endTime="10050" />
+        <Effect label="Drums" startTime="10050" endTime="10375" />
+        <Effect label="Drums" startTime="10375" endTime="10550" />
+        <Effect label="Drums" startTime="10550" endTime="10725" />
+        <Effect label="Drums" startTime="10725" endTime="10925" />
+        <Effect label="Drums" startTime="10925" endTime="11075" />
+        <Effect label="Drums" startTime="11075" endTime="11275" />
+        <Effect label="Drums" startTime="11275" endTime="11450" />
+        <Effect label="Drums" startTime="11450" endTime="11775" />
+        <Effect label="Drums" startTime="11775" endTime="11950" />
+        <Effect label="Drums" startTime="11950" endTime="12300" />
+        <Effect label="Drums" startTime="12300" endTime="12475" />
+        <Effect label="Drums" startTime="12475" endTime="12650" />
+        <Effect label="Drums" startTime="12650" endTime="12825" />
+        <Effect label="Drums" startTime="12825" endTime="13025" />
+        <Effect label="Drums" startTime="13025" endTime="13175" />
+        <Effect label="Drums" startTime="13175" endTime="13350" />
+        <Effect label="Drums" startTime="13350" endTime="13525" />
+        <Effect label="Drums" startTime="13525" endTime="13700" />
+        <Effect label="Drums" startTime="13700" endTime="13875" />
+        <Effect label="Drums" startTime="13875" endTime="14050" />
+        <Effect label="Drums" startTime="14050" endTime="14250" />
+        <Effect label="Drums" startTime="14250" endTime="14575" />
+        <Effect label="Drums" startTime="14575" endTime="14750" />
+        <Effect label="Drums" startTime="14750" endTime="15100" />
+        <Effect label="Drums" startTime="15100" endTime="15275" />
+        <Effect label="Drums" startTime="15275" endTime="15450" />
+        <Effect label="Drums" startTime="15450" endTime="15625" />
+        <Effect label="Drums" startTime="15625" endTime="15800" />
+        <Effect label="Drums" startTime="15800" endTime="15975" />
+        <Effect label="Drums" startTime="15975" endTime="16150" />
+        <Effect label="Drums" startTime="16150" endTime="16325" />
+        <Effect label="Drums" startTime="16325" endTime="16500" />
+        <Effect label="Drums" startTime="16500" endTime="16675" />
+        <Effect label="Drums" startTime="16675" endTime="16850" />
+        <Effect label="Drums" startTime="16850" endTime="17025" />
+        <Effect label="Drums" startTime="17025" endTime="17200" />
+        <Effect label="Drums" startTime="17200" endTime="17350" />
+        <Effect label="Drums" startTime="17350" endTime="17525" />
+        <Effect label="Drums" startTime="17525" endTime="17700" />
+        <Effect label="Drums" startTime="17700" endTime="17900" />
+        <Effect label="Drums" startTime="17900" endTime="18050" />
+        <Effect label="Drums" startTime="18050" endTime="18250" />
+        <Effect label="Drums" startTime="18250" endTime="18425" />
+        <Effect label="Drums" startTime="18425" endTime="18750" />
+        <Effect label="Drums" startTime="18750" endTime="18925" />
+        <Effect label="Drums" startTime="18925" endTime="19100" />
+        <Effect label="Drums" startTime="19100" endTime="19275" />
+        <Effect label="Drums" startTime="19275" endTime="19450" />
+        <Effect label="Drums" startTime="19450" endTime="19625" />
+        <Effect label="Drums" startTime="19625" endTime="19825" />
+        <Effect label="Drums" startTime="19825" endTime="20150" />
+        <Effect label="Drums" startTime="20150" endTime="20325" />
+        <Effect label="Drums" startTime="20325" endTime="20550" />
+        <Effect label="Drums" startTime="20550" endTime="20675" />
+        <Effect label="Drums" startTime="20675" endTime="20850" />
+        <Effect label="Drums" startTime="20850" endTime="21025" />
+        <Effect label="Drums" startTime="21025" endTime="21200" />
+        <Effect label="Drums" startTime="21200" endTime="21900" />
+        <Effect label="Drums" startTime="21900" endTime="22075" />
+        <Effect label="Drums" startTime="22075" endTime="22450" />
+        <Effect label="Drums" startTime="22450" endTime="22600" />
+        <Effect label="Drums" startTime="22600" endTime="22950" />
+        <Effect label="Drums" startTime="22950" endTime="23125" />
+        <Effect label="Drums" startTime="23125" endTime="23475" />
+        <Effect label="Drums" startTime="23475" endTime="23650" />
+        <Effect label="Drums" startTime="23650" endTime="23825" />
+        <Effect label="Drums" startTime="23825" endTime="24000" />
+        <Effect label="Drums" startTime="24000" endTime="24175" />
+        <Effect label="Drums" startTime="24175" endTime="24350" />
+        <Effect label="Drums" startTime="24350" endTime="24525" />
+        <Effect label="Drums" startTime="24525" endTime="24700" />
+        <Effect label="Drums" startTime="24700" endTime="24875" />
+        <Effect label="Drums" startTime="24875" endTime="25050" />
+        <Effect label="Drums" startTime="25050" endTime="25225" />
+        <Effect label="Drums" startTime="25225" endTime="25400" />
+        <Effect label="Drums" startTime="25400" endTime="25725" />
+        <Effect label="Drums" startTime="25725" endTime="25900" />
+        <Effect label="Drums" startTime="25900" endTime="26100" />
+        <Effect label="Drums" startTime="26100" endTime="26250" />
+        <Effect label="Drums" startTime="26250" endTime="26425" />
+        <Effect label="Drums" startTime="26425" endTime="26600" />
+        <Effect label="Drums" startTime="26600" endTime="26800" />
+        <Effect label="Drums" startTime="26800" endTime="26975" />
+        <Effect label="Drums" startTime="26975" endTime="27125" />
+        <Effect label="Drums" startTime="27125" endTime="27300" />
+        <Effect label="Drums" startTime="27300" endTime="27650" />
+        <Effect label="Drums" startTime="27650" endTime="27825" />
+        <Effect label="Drums" startTime="27825" endTime="28000" />
+        <Effect label="Drums" startTime="28000" endTime="28175" />
+        <Effect label="Drums" startTime="28175" endTime="28375" />
+        <Effect label="Drums" startTime="28375" endTime="28525" />
+        <Effect label="Drums" startTime="28525" endTime="28700" />
+        <Effect label="Drums" startTime="28700" endTime="29050" />
+        <Effect label="Drums" startTime="29050" endTime="29225" />
+        <Effect label="Drums" startTime="29225" endTime="29400" />
+        <Effect label="Drums" startTime="29400" endTime="29575" />
+        <Effect label="Drums" startTime="29575" endTime="29750" />
+        <Effect label="Drums" startTime="29750" endTime="29925" />
+        <Effect label="Drums" startTime="29925" endTime="30100" />
+        <Effect label="Drums" startTime="30100" endTime="30275" />
+        <Effect label="Drums" startTime="30275" endTime="30450" />
+        <Effect label="Drums" startTime="30450" endTime="30625" />
+        <Effect label="Drums" startTime="30625" endTime="30800" />
+        <Effect label="Drums" startTime="30800" endTime="30975" />
+        <Effect label="Drums" startTime="30975" endTime="31325" />
+        <Effect label="Drums" startTime="31325" endTime="31500" />
+        <Effect label="Drums" startTime="31500" endTime="31850" />
+        <Effect label="Drums" startTime="31850" endTime="32025" />
+        <Effect label="Drums" startTime="32025" endTime="32200" />
+        <Effect label="Drums" startTime="32200" endTime="32375" />
+        <Effect label="Drums" startTime="32375" endTime="32700" />
+        <Effect label="Drums" startTime="32700" endTime="32900" />
+        <Effect label="Drums" startTime="32900" endTime="33050" />
+        <Effect label="Drums" startTime="33050" endTime="33250" />
+        <Effect label="Drums" startTime="33250" endTime="33400" />
+        <Effect label="Drums" startTime="33400" endTime="33600" />
+        <Effect label="Drums" startTime="33600" endTime="34100" />
+        <Effect label="Drums" startTime="34100" endTime="34450" />
+        <Effect label="Drums" startTime="34450" endTime="34800" />
+        <Effect label="Drums" startTime="34800" endTime="35050" />
+        <Effect label="Drums" startTime="35050" endTime="35500" />
+        <Effect label="Drums" startTime="35500" endTime="35850" />
+        <Effect label="Drums" startTime="35850" endTime="36200" />
+        <Effect label="Drums" startTime="36200" endTime="36450" />
+        <Effect label="Drums" startTime="36450" endTime="36875" />
+        <Effect label="Drums" startTime="36875" endTime="37125" />
+        <Effect label="Drums" startTime="37125" endTime="37600" />
+        <Effect label="Drums" startTime="37600" endTime="37825" />
+        <Effect label="Drums" startTime="37825" endTime="37950" />
+        <Effect label="Drums" startTime="37950" endTime="38150" />
+        <Effect label="Drums" startTime="38150" endTime="38300" />
+        <Effect label="Drums" startTime="38300" endTime="38525" />
+        <Effect label="Drums" startTime="38525" endTime="38650" />
+        <Effect label="Drums" startTime="38650" endTime="38875" />
+        <Effect label="Drums" startTime="38875" endTime="38975" />
+        <Effect label="Drums" startTime="38975" endTime="39225" />
+        <Effect label="Drums" startTime="39225" endTime="39350" />
+        <Effect label="Drums" startTime="39350" endTime="39675" />
+        <Effect label="Drums" startTime="39675" endTime="40050" />
+        <Effect label="Drums" startTime="40050" endTime="40375" />
+        <Effect label="Drums" startTime="40375" endTime="40750" />
+        <Effect label="Drums" startTime="40750" endTime="41075" />
+        <Effect label="Drums" startTime="41075" endTime="41450" />
+        <Effect label="Drums" startTime="41450" endTime="41650" />
+        <Effect label="Drums" startTime="41650" endTime="41775" />
+        <Effect label="Drums" startTime="41775" endTime="41925" />
+        <Effect label="Drums" startTime="41925" endTime="42025" />
+        <Effect label="Drums" startTime="42025" endTime="42175" />
+        <Effect label="Drums" startTime="42175" endTime="43550" />
+        <Effect label="Drums" startTime="43550" endTime="43650" />
+        <Effect label="Drums" startTime="43650" endTime="43725" />
+        <Effect label="Drums" startTime="43725" endTime="43875" />
+        <Effect label="Drums" startTime="43875" endTime="44250" />
+        <Effect label="Drums" startTime="44250" endTime="44850" />
+        <Effect label="Drums" startTime="44850" endTime="44925" />
+        <Effect label="Drums" startTime="44925" endTime="45275" />
+        <Effect label="Drums" startTime="45275" endTime="45450" />
+        <Effect label="Drums" startTime="45450" endTime="45800" />
+        <Effect label="Drums" startTime="45800" endTime="45975" />
+        <Effect label="Drums" startTime="45975" endTime="46150" />
+        <Effect label="Drums" startTime="46150" endTime="46325" />
+        <Effect label="Drums" startTime="46325" endTime="46675" />
+        <Effect label="Drums" startTime="46675" endTime="47200" />
+        <Effect label="Drums" startTime="47200" endTime="47350" />
+        <Effect label="Drums" startTime="47350" endTime="47550" />
+        <Effect label="Drums" startTime="47550" endTime="47725" />
+        <Effect label="Drums" startTime="47725" endTime="48050" />
+        <Effect label="Drums" startTime="48050" endTime="48250" />
+        <Effect label="Drums" startTime="48250" endTime="48400" />
+        <Effect label="Drums" startTime="48400" endTime="48600" />
+        <Effect label="Drums" startTime="48600" endTime="48750" />
+        <Effect label="Drums" startTime="48750" endTime="48950" />
+        <Effect label="Drums" startTime="48950" endTime="49125" />
+        <Effect label="Drums" startTime="49125" endTime="49450" />
+        <Effect label="Drums" startTime="49450" endTime="49975" />
+        <Effect label="Drums" startTime="49975" endTime="50150" />
+        <Effect label="Drums" startTime="50150" endTime="50325" />
+        <Effect label="Drums" startTime="50325" endTime="50500" />
+        <Effect label="Drums" startTime="50500" endTime="50850" />
+        <Effect label="Drums" startTime="50850" endTime="51025" />
+        <Effect label="Drums" startTime="51025" endTime="51375" />
+        <Effect label="Drums" startTime="51375" endTime="51575" />
+        <Effect label="Drums" startTime="51575" endTime="51725" />
+        <Effect label="Drums" startTime="51725" endTime="51900" />
+        <Effect label="Drums" startTime="51900" endTime="52250" />
+        <Effect label="Drums" startTime="52250" endTime="52425" />
+        <Effect label="Drums" startTime="52425" endTime="52600" />
+        <Effect label="Drums" startTime="52600" endTime="52775" />
+        <Effect label="Drums" startTime="52775" endTime="52950" />
+        <Effect label="Drums" startTime="52950" endTime="53125" />
+        <Effect label="Drums" startTime="53125" endTime="53300" />
+        <Effect label="Drums" startTime="53300" endTime="53650" />
+        <Effect label="Drums" startTime="53650" endTime="53825" />
+        <Effect label="Drums" startTime="53825" endTime="54175" />
+        <Effect label="Drums" startTime="54175" endTime="54350" />
+        <Effect label="Drums" startTime="54350" endTime="54525" />
+        <Effect label="Drums" startTime="54525" endTime="54700" />
+        <Effect label="Drums" startTime="54700" endTime="55025" />
+        <Effect label="Drums" startTime="55025" endTime="55200" />
+        <Effect label="Drums" startTime="55200" endTime="55425" />
+        <Effect label="Drums" startTime="55425" endTime="55600" />
+        <Effect label="Drums" startTime="55600" endTime="55725" />
+        <Effect label="Drums" startTime="55725" endTime="56100" />
+        <Effect label="Drums" startTime="56100" endTime="56600" />
+        <Effect label="Drums" startTime="56600" endTime="57000" />
+        <Effect label="Drums" startTime="57000" endTime="57150" />
+        <Effect label="Drums" startTime="57150" endTime="57475" />
+        <Effect label="Drums" startTime="57475" endTime="57875" />
+        <Effect label="Drums" startTime="57875" endTime="58000" />
+        <Effect label="Drums" startTime="58000" endTime="58225" />
+        <Effect label="Drums" startTime="58225" endTime="58400" />
+        <Effect label="Drums" startTime="58400" endTime="58525" />
+        <Effect label="Drums" startTime="58525" endTime="58750" />
+        <Effect label="Drums" startTime="58750" endTime="58875" />
+        <Effect label="Drums" startTime="58875" endTime="59100" />
+        <Effect label="Drums" startTime="59100" endTime="59275" />
+        <Effect label="Drums" startTime="59275" endTime="59400" />
+        <Effect label="Drums" startTime="59400" endTime="59625" />
+        <Effect label="Drums" startTime="59625" endTime="59800" />
+        <Effect label="Drums" startTime="59800" endTime="59925" />
+        <Effect label="Drums" startTime="59925" endTime="60150" />
+        <Effect label="Drums" startTime="60150" endTime="60275" />
+        <Effect label="Drums" startTime="60275" endTime="60500" />
+        <Effect label="Drums" startTime="60500" endTime="60650" />
+        <Effect label="Drums" startTime="60650" endTime="60800" />
+        <Effect label="Drums" startTime="60800" endTime="61000" />
+        <Effect label="Drums" startTime="61000" endTime="61175" />
+        <Effect label="Drums" startTime="61175" endTime="61325" />
+        <Effect label="Drums" startTime="61325" endTime="61525" />
+        <Effect label="Drums" startTime="61525" endTime="61675" />
+        <Effect label="Drums" startTime="61675" endTime="61875" />
+        <Effect label="Drums" startTime="61875" endTime="62050" />
+        <Effect label="Drums" startTime="62050" endTime="62200" />
+        <Effect label="Drums" startTime="62200" endTime="62400" />
+        <Effect label="Drums" startTime="62400" endTime="62575" />
+        <Effect label="Drums" startTime="62575" endTime="62725" />
+        <Effect label="Drums" startTime="62725" endTime="62925" />
+        <Effect label="Drums" startTime="62925" endTime="63075" />
+        <Effect label="Drums" startTime="63075" endTime="63450" />
+        <Effect label="Drums" startTime="63450" endTime="63600" />
+        <Effect label="Drums" startTime="63600" endTime="63800" />
+        <Effect label="Drums" startTime="63800" endTime="63975" />
+        <Effect label="Drums" startTime="63975" endTime="64100" />
+        <Effect label="Drums" startTime="64100" endTime="64300" />
+        <Effect label="Drums" startTime="64300" endTime="64450" />
+        <Effect label="Drums" startTime="64450" endTime="64675" />
+        <Effect label="Drums" startTime="64675" endTime="64825" />
+        <Effect label="Drums" startTime="64825" endTime="64975" />
+        <Effect label="Drums" startTime="64975" endTime="65375" />
+        <Effect label="Drums" startTime="65375" endTime="65500" />
+        <Effect label="Drums" startTime="65500" endTime="65850" />
+        <Effect label="Drums" startTime="65850" endTime="66225" />
+        <Effect label="Drums" startTime="66225" endTime="66375" />
+        <Effect label="Drums" startTime="66375" endTime="66775" />
+        <Effect label="Drums" startTime="66775" endTime="66900" />
+        <Effect label="Drums" startTime="66900" endTime="67125" />
+        <Effect label="Drums" startTime="67125" endTime="67275" />
+        <Effect label="Drums" startTime="67275" endTime="67575" />
+        <Effect label="Drums" startTime="67575" endTime="67950" />
+        <Effect label="Drums" startTime="67950" endTime="68300" />
+        <Effect label="Drums" startTime="68300" endTime="68650" />
+        <Effect label="Drums" startTime="68650" endTime="69000" />
+        <Effect label="Drums" startTime="69000" endTime="69225" />
+        <Effect label="Drums" startTime="69225" endTime="69350" />
+        <Effect label="Drums" startTime="69350" endTime="69675" />
+        <Effect label="Drums" startTime="69675" endTime="70050" />
+        <Effect label="Drums" startTime="70050" endTime="70375" />
+        <Effect label="Drums" startTime="70375" endTime="70625" />
+        <Effect label="Drums" startTime="70625" endTime="71075" />
+        <Effect label="Drums" startTime="71075" endTime="71450" />
+        <Effect label="Drums" startTime="71450" endTime="71775" />
+        <Effect label="Drums" startTime="71775" endTime="72125" />
+        <Effect label="Drums" startTime="72125" endTime="72350" />
+        <Effect label="Drums" startTime="72350" endTime="72475" />
+        <Effect label="Drums" startTime="72475" endTime="72825" />
+        <Effect label="Drums" startTime="72825" endTime="73175" />
+        <Effect label="Drums" startTime="73175" endTime="73525" />
+        <Effect label="Drums" startTime="73525" endTime="73875" />
+        <Effect label="Drums" startTime="73875" endTime="74575" />
+        <Effect label="Drums" startTime="74575" endTime="74925" />
+        <Effect label="Drums" startTime="74925" endTime="75275" />
+        <Effect label="Drums" startTime="75275" endTime="75425" />
+        <Effect label="Drums" startTime="75425" endTime="75525" />
+        <Effect label="Drums" startTime="75525" endTime="75675" />
+        <Effect label="Drums" startTime="75675" endTime="77025" />
+        <Effect label="Drums" startTime="77025" endTime="77200" />
+        <Effect label="Drums" startTime="77200" endTime="77375" />
+        <Effect label="Drums" startTime="77375" endTime="77750" />
+        <Effect label="Drums" startTime="77750" endTime="78150" />
+        <Effect label="Drums" startTime="78150" endTime="78275" />
+        <Effect label="Drums" startTime="78275" endTime="78400" />
+        <Effect label="Drums" startTime="78400" endTime="78750" />
+        <Effect label="Drums" startTime="78750" endTime="78925" />
+        <Effect label="Drums" startTime="78925" endTime="79275" />
+        <Effect label="Drums" startTime="79275" endTime="79450" />
+        <Effect label="Drums" startTime="79450" endTime="79625" />
+        <Effect label="Drums" startTime="79625" endTime="79825" />
+        <Effect label="Drums" startTime="79825" endTime="80150" />
+        <Effect label="Drums" startTime="80150" endTime="80325" />
+        <Effect label="Drums" startTime="80325" endTime="80675" />
+        <Effect label="Drums" startTime="80675" endTime="80850" />
+        <Effect label="Drums" startTime="80850" endTime="81025" />
+        <Effect label="Drums" startTime="81025" endTime="81200" />
+        <Effect label="Drums" startTime="81200" endTime="81550" />
+        <Effect label="Drums" startTime="81550" endTime="81725" />
+        <Effect label="Drums" startTime="81725" endTime="81900" />
+        <Effect label="Drums" startTime="81900" endTime="82075" />
+        <Effect label="Drums" startTime="82075" endTime="82250" />
+        <Effect label="Drums" startTime="82250" endTime="82425" />
+        <Effect label="Drums" startTime="82425" endTime="82600" />
+        <Effect label="Drums" startTime="82600" endTime="82950" />
+        <Effect label="Drums" startTime="82950" endTime="83125" />
+        <Effect label="Drums" startTime="83125" endTime="83475" />
+        <Effect label="Drums" startTime="83475" endTime="83650" />
+        <Effect label="Drums" startTime="83650" endTime="83825" />
+        <Effect label="Drums" startTime="83825" endTime="84000" />
+        <Effect label="Drums" startTime="84000" endTime="84350" />
+        <Effect label="Drums" startTime="84350" endTime="84525" />
+        <Effect label="Drums" startTime="84525" endTime="84875" />
+        <Effect label="Drums" startTime="84875" endTime="85050" />
+        <Effect label="Drums" startTime="85050" endTime="85225" />
+        <Effect label="Drums" startTime="85225" endTime="85400" />
+        <Effect label="Drums" startTime="85400" endTime="85725" />
+        <Effect label="Drums" startTime="85725" endTime="85900" />
+        <Effect label="Drums" startTime="85900" endTime="86250" />
+        <Effect label="Drums" startTime="86250" endTime="86425" />
+        <Effect label="Drums" startTime="86425" endTime="86625" />
+        <Effect label="Drums" startTime="86625" endTime="86800" />
+        <Effect label="Drums" startTime="86800" endTime="87125" />
+        <Effect label="Drums" startTime="87125" endTime="87300" />
+        <Effect label="Drums" startTime="87300" endTime="87650" />
+        <Effect label="Drums" startTime="87650" endTime="87825" />
+        <Effect label="Drums" startTime="87825" endTime="88000" />
+        <Effect label="Drums" startTime="88000" endTime="88525" />
+        <Effect label="Drums" startTime="88525" endTime="89225" />
+        <Effect label="Drums" startTime="89225" endTime="89575" />
+        <Effect label="Drums" startTime="89575" endTime="89950" />
+        <Effect label="Drums" startTime="89950" endTime="90150" />
+        <Effect label="Drums" startTime="90150" endTime="90525" />
+        <Effect label="Drums" startTime="90525" endTime="90700" />
+        <Effect label="Drums" startTime="90700" endTime="91075" />
+        <Effect label="Drums" startTime="91075" endTime="91275" />
+        <Effect label="Drums" startTime="91275" endTime="91475" />
+        <Effect label="Drums" startTime="91475" endTime="91675" />
+        <Effect label="Drums" startTime="91675" endTime="92375" />
+        <Effect label="Drums" startTime="92375" endTime="93075" />
+        <Effect label="Drums" startTime="93075" endTime="93375" />
+        <Effect label="Drums" startTime="93375" endTime="93525" />
+        <Effect label="Drums" startTime="93525" endTime="93700" />
+        <Effect label="Drums" startTime="93700" endTime="93850" />
+        <Effect label="Drums" startTime="93850" endTime="94050" />
+        <Effect label="Drums" startTime="94050" endTime="94275" />
+        <Effect label="Drums" startTime="94275" endTime="94450" />
+        <Effect label="Drums" startTime="94450" endTime="94625" />
+        <Effect label="Drums" startTime="94625" endTime="94950" />
+        <Effect label="Drums" startTime="94950" endTime="95025" />
+        <Effect label="Drums" startTime="95025" endTime="95275" />
+        <Effect label="Drums" startTime="95275" endTime="95375" />
+        <Effect label="Drums" startTime="95375" endTime="95550" />
+        <Effect label="Drums" startTime="95550" endTime="95675" />
+        <Effect label="Drums" startTime="95675" endTime="95850" />
+        <Effect label="Drums" startTime="95850" endTime="96025" />
+        <Effect label="Drums" startTime="96025" endTime="96275" />
+        <Effect label="Drums" startTime="96275" endTime="96525" />
+        <Effect label="Drums" startTime="96525" endTime="96625" />
+      </EffectLayer>
+    </Element>
     <Element type="model" name="All-Pixles">
-      <EffectLayer />
+      <EffectLayer>
+        <Effect ref="0" name="Bars" startTime="0" endTime="3075" palette="0" />
+      </EffectLayer>
     </Element>
     <Element type="model" name="Arch-All">
-      <EffectLayer />
+      <EffectLayer>
+        <Effect ref="1" name="VU Meter" startTime="3000" endTime="11775" palette="1" />
+        <Effect ref="2" name="SingleStrand" id="1" startTime="11775" endTime="22250" palette="2" />
+      </EffectLayer>
     </Element>
     <Element type="model" name="Arch-Small">
       <EffectLayer />
@@ -420,7 +2079,9 @@
       <EffectLayer />
     </Element>
     <Element type="model" name="Frames-All">
-      <EffectLayer />
+      <EffectLayer>
+        <Effect ref="1" name="VU Meter" startTime="3000" endTime="11400" palette="1" />
+      </EffectLayer>
     </Element>
     <Element type="model" name="Frames-All-Bottom">
       <EffectLayer />
@@ -441,7 +2102,9 @@
       <EffectLayer />
     </Element>
     <Element type="model" name="RoofLines-All">
-      <EffectLayer />
+      <EffectLayer>
+        <Effect ref="3" name="VU Meter" startTime="3000" endTime="11400" palette="1" />
+      </EffectLayer>
     </Element>
     <Element type="model" name="RoofLines-Top">
       <EffectLayer />
@@ -456,6 +2119,180 @@
       <EffectLayer />
     </Element>
     <Element type="model" name="SnowFlakes-Right">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-1">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-1-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-1-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-1-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-2">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-2-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-2-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-2-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-3">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-3-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-3-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-3-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-4">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-4-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-4-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-4-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-5">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-5-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-5-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-5-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-6">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-6-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-6-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-6-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Garage-Door">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-House-Door">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Bottom-1">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Bottom-2">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Bottom-3">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Bottom-4">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Top-1">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Top-2">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Top-3">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-Windows">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Center Piece">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Center Rings">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath DiamondArms">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Outer Diamonds">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Petals">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Rings">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Spiral All">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Spiral CClockwise">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Spiral Clockwise">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Star">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Star Offset">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Roof-BottomLeft">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Roof-BottomRight">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Roof-TopLeft">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Roof-TopRight">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-L1-Diamond">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-L2- 3 prong">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-L3-Arrow">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-L4-2 prong">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-R1-Diamond">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-R2-3 prong">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-R3-Arrow">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-R4-2 prong">
       <EffectLayer />
     </Element>
   </ElementEffects>
