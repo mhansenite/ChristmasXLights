@@ -1,0 +1,794 @@
+<?xml version="1.0"?>
+<xsequence BaseChannel="0" ChanCtrlBasic="0" ChanCtrlColor="0" FixedPointTiming="1" ModelBlending="true">
+  <head>
+    <version>2026.21</version>
+    <author></author>
+    <author-email></author-email>
+    <author-website></author-website>
+    <song></song>
+    <artist></artist>
+    <album></album>
+    <MusicURL></MusicURL>
+    <comment></comment>
+    <sequenceTiming>25 ms</sequenceTiming>
+    <sequenceType>Media</sequenceType>
+    <mediaFile>/Users/mhansen/git/personal/ChristmasXLights/Audio/Christmas/Like It's Christmas (Jonas Brothers).mp3</mediaFile>
+    <sequenceDuration>105.514</sequenceDuration>
+    <imageDir></imageDir>
+  </head>
+  <ColorPalettes />
+  <EffectDB />
+  <SequenceMedia />
+  <DataLayers>
+    <DataLayer lor_params="0" channel_offset="0" num_channels="0" num_frames="0" data="&lt;rendered: erase-mode>" source="&lt;auto-generated>" name="Nutcracker" />
+  </DataLayers>
+  <DisplayElements>
+    <Element collapsed="false" type="timing" name="New Timing" visible="true" views="Master View,Wreath Groups,Denise Fav,Arches plain,Props only" active="true" />
+    <Element collapsed="false" type="timing" name="Beats - 146 BPM" visible="true" views="Master View,Wreath Groups,Denise Fav,Arches plain,Props only" active="false" />
+    <Element collapsed="false" type="timing" name="Word Starts" visible="true" views="Master View,Wreath Groups,Denise Fav,Arches plain,Props only" active="false" />
+    <Element collapsed="false" type="model" name="All-Pixles" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-1" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-1-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-1-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-1-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-2" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-2-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-2-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-2-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-3" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-3-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-3-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-3-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-4" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-4-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-4-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-4-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-5" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-5-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-5-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-5-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-6" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-6-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-6-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-6-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-All" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-Large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-Small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Garage-Door" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-House-Door" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Bottom-1" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Bottom-2" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Bottom-3" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Bottom-4" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Top-1" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Top-2" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Top-3" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-All" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-All-Bottom" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-All-Top" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-Edge-All-Bottom" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-Edge-All-Left" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-Edge-All-Right" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-Edge-All-Top" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-Windows" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Center Piece" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Center Rings" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath DiamondArms" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Outer Diamonds" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Petals" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Rings" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Spiral All" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Spiral CClockwise" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Spiral Clockwise" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Star" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Star Offset" visible="true" />
+    <Element collapsed="false" type="model" name="Roof-BottomLeft" visible="true" />
+    <Element collapsed="false" type="model" name="Roof-BottomRight" visible="true" />
+    <Element collapsed="false" type="model" name="Roof-TopLeft" visible="true" />
+    <Element collapsed="false" type="model" name="Roof-TopRight" visible="true" />
+    <Element collapsed="false" type="model" name="RoofLines-All" visible="true" />
+    <Element collapsed="false" type="model" name="RoofLines-Bottom" visible="true" />
+    <Element collapsed="false" type="model" name="RoofLines-Top" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-L1-Diamond" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-L2- 3 prong" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-L3-Arrow" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-L4-2 prong" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-R1-Diamond" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-R2-3 prong" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-R3-Arrow" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-R4-2 prong" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlakes-Left" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlakes-Right" visible="true" />
+    <Element collapsed="false" type="model" name="Snowflakes-All" visible="true" />
+    <Element collapsed="false" type="model" name="All-Pixles-No-Wreath" visible="true" />
+  </DisplayElements>
+  <ElementEffects>
+    <Element type="timing" name="New Timing">
+      <EffectLayer />
+    </Element>
+    <Element type="timing" name="Beats - 146 BPM">
+      <EffectLayer>
+        <Effect label="1" startTime="300" endTime="725" />
+        <Effect label="2" startTime="725" endTime="1125" />
+        <Effect label="3" startTime="1125" endTime="1550" />
+        <Effect label="4" startTime="1550" endTime="1950" />
+        <Effect label="1" startTime="1950" endTime="2350" />
+        <Effect label="2" startTime="2350" endTime="2775" />
+        <Effect label="3" startTime="2775" endTime="3175" />
+        <Effect label="4" startTime="3175" endTime="3600" />
+        <Effect label="1" startTime="3600" endTime="4000" />
+        <Effect label="2" startTime="4000" endTime="4425" />
+        <Effect label="3" startTime="4425" endTime="4825" />
+        <Effect label="4" startTime="4825" endTime="5225" />
+        <Effect label="1" startTime="5225" endTime="5650" />
+        <Effect label="2" startTime="5650" endTime="6050" />
+        <Effect label="3" startTime="6050" endTime="6475" />
+        <Effect label="4" startTime="6475" endTime="6875" />
+        <Effect label="1" startTime="6875" endTime="7300" />
+        <Effect label="2" startTime="7300" endTime="7700" />
+        <Effect label="3" startTime="7700" endTime="8125" />
+        <Effect label="4" startTime="8125" endTime="8525" />
+        <Effect label="1" startTime="8525" endTime="8925" />
+        <Effect label="2" startTime="8925" endTime="9350" />
+        <Effect label="3" startTime="9350" endTime="9750" />
+        <Effect label="4" startTime="9750" endTime="10175" />
+        <Effect label="1" startTime="10175" endTime="10575" />
+        <Effect label="2" startTime="10575" endTime="11000" />
+        <Effect label="3" startTime="11000" endTime="11400" />
+        <Effect label="4" startTime="11400" endTime="11800" />
+        <Effect label="1" startTime="11800" endTime="12225" />
+        <Effect label="2" startTime="12225" endTime="12625" />
+        <Effect label="3" startTime="12625" endTime="13050" />
+        <Effect label="4" startTime="13050" endTime="13450" />
+        <Effect label="1" startTime="13450" endTime="13875" />
+        <Effect label="2" startTime="13875" endTime="14275" />
+        <Effect label="3" startTime="14275" endTime="14700" />
+        <Effect label="4" startTime="14700" endTime="15100" />
+        <Effect label="1" startTime="15100" endTime="15500" />
+        <Effect label="2" startTime="15500" endTime="15925" />
+        <Effect label="3" startTime="15925" endTime="16325" />
+        <Effect label="4" startTime="16325" endTime="16750" />
+        <Effect label="1" startTime="16750" endTime="17150" />
+        <Effect label="2" startTime="17150" endTime="17575" />
+        <Effect label="3" startTime="17575" endTime="17975" />
+        <Effect label="4" startTime="17975" endTime="18375" />
+        <Effect label="1" startTime="18375" endTime="18800" />
+        <Effect label="2" startTime="18800" endTime="19200" />
+        <Effect label="3" startTime="19200" endTime="19625" />
+        <Effect label="4" startTime="19625" endTime="20025" />
+        <Effect label="1" startTime="20025" endTime="20450" />
+        <Effect label="2" startTime="20450" endTime="20850" />
+        <Effect label="3" startTime="20850" endTime="21275" />
+        <Effect label="4" startTime="21275" endTime="21675" />
+        <Effect label="1" startTime="21675" endTime="22075" />
+        <Effect label="2" startTime="22075" endTime="22500" />
+        <Effect label="3" startTime="22500" endTime="22900" />
+        <Effect label="4" startTime="22900" endTime="23325" />
+        <Effect label="1" startTime="23325" endTime="23725" />
+        <Effect label="2" startTime="23725" endTime="24150" />
+        <Effect label="3" startTime="24150" endTime="24550" />
+        <Effect label="4" startTime="24550" endTime="24975" />
+        <Effect label="1" startTime="24975" endTime="25375" />
+        <Effect label="2" startTime="25375" endTime="25775" />
+        <Effect label="3" startTime="25775" endTime="26200" />
+        <Effect label="4" startTime="26200" endTime="26600" />
+        <Effect label="1" startTime="26600" endTime="27025" />
+        <Effect label="2" startTime="27025" endTime="27425" />
+        <Effect label="3" startTime="27425" endTime="27850" />
+        <Effect label="4" startTime="27850" endTime="28250" />
+        <Effect label="1" startTime="28250" endTime="28650" />
+        <Effect label="2" startTime="28650" endTime="29075" />
+        <Effect label="3" startTime="29075" endTime="29475" />
+        <Effect label="4" startTime="29475" endTime="29900" />
+        <Effect label="1" startTime="29900" endTime="30300" />
+        <Effect label="2" startTime="30300" endTime="30725" />
+        <Effect label="3" startTime="30725" endTime="31125" />
+        <Effect label="4" startTime="31125" endTime="31550" />
+        <Effect label="1" startTime="31550" endTime="31950" />
+        <Effect label="2" startTime="31950" endTime="32350" />
+        <Effect label="3" startTime="32350" endTime="32775" />
+        <Effect label="4" startTime="32775" endTime="33175" />
+        <Effect label="1" startTime="33175" endTime="33600" />
+        <Effect label="2" startTime="33600" endTime="34000" />
+        <Effect label="3" startTime="34000" endTime="34425" />
+        <Effect label="4" startTime="34425" endTime="34825" />
+        <Effect label="1" startTime="34825" endTime="35225" />
+        <Effect label="2" startTime="35225" endTime="35650" />
+        <Effect label="3" startTime="35650" endTime="36050" />
+        <Effect label="4" startTime="36050" endTime="36475" />
+        <Effect label="1" startTime="36475" endTime="36875" />
+        <Effect label="2" startTime="36875" endTime="37300" />
+        <Effect label="3" startTime="37300" endTime="37700" />
+        <Effect label="4" startTime="37700" endTime="38125" />
+        <Effect label="1" startTime="38125" endTime="38525" />
+        <Effect label="2" startTime="38525" endTime="38925" />
+        <Effect label="3" startTime="38925" endTime="39350" />
+        <Effect label="4" startTime="39350" endTime="39750" />
+        <Effect label="1" startTime="39750" endTime="40175" />
+        <Effect label="2" startTime="40175" endTime="40575" />
+        <Effect label="3" startTime="40575" endTime="41000" />
+        <Effect label="4" startTime="41000" endTime="41400" />
+        <Effect label="1" startTime="41400" endTime="41800" />
+        <Effect label="2" startTime="41800" endTime="42225" />
+        <Effect label="3" startTime="42225" endTime="42625" />
+        <Effect label="4" startTime="42625" endTime="43050" />
+        <Effect label="1" startTime="43050" endTime="43450" />
+        <Effect label="2" startTime="43450" endTime="43875" />
+        <Effect label="3" startTime="43875" endTime="44275" />
+        <Effect label="4" startTime="44275" endTime="44700" />
+        <Effect label="1" startTime="44700" endTime="45100" />
+        <Effect label="2" startTime="45100" endTime="45500" />
+        <Effect label="3" startTime="45500" endTime="45925" />
+        <Effect label="4" startTime="45925" endTime="46325" />
+        <Effect label="1" startTime="46325" endTime="46750" />
+        <Effect label="2" startTime="46750" endTime="47150" />
+        <Effect label="3" startTime="47150" endTime="47575" />
+        <Effect label="4" startTime="47575" endTime="47975" />
+        <Effect label="1" startTime="47975" endTime="48375" />
+        <Effect label="2" startTime="48375" endTime="48800" />
+        <Effect label="3" startTime="48800" endTime="49200" />
+        <Effect label="4" startTime="49200" endTime="49625" />
+        <Effect label="1" startTime="49625" endTime="50025" />
+        <Effect label="2" startTime="50025" endTime="50450" />
+        <Effect label="3" startTime="50450" endTime="50850" />
+        <Effect label="4" startTime="50850" endTime="51275" />
+        <Effect label="1" startTime="51275" endTime="51675" />
+        <Effect label="2" startTime="51675" endTime="52075" />
+        <Effect label="3" startTime="52075" endTime="52500" />
+        <Effect label="4" startTime="52500" endTime="52900" />
+        <Effect label="1" startTime="52900" endTime="53325" />
+        <Effect label="2" startTime="53325" endTime="53725" />
+        <Effect label="3" startTime="53725" endTime="54150" />
+        <Effect label="4" startTime="54150" endTime="54550" />
+        <Effect label="1" startTime="54550" endTime="54975" />
+        <Effect label="2" startTime="54975" endTime="55375" />
+        <Effect label="3" startTime="55375" endTime="55775" />
+        <Effect label="4" startTime="55775" endTime="56200" />
+        <Effect label="1" startTime="56200" endTime="56600" />
+        <Effect label="2" startTime="56600" endTime="57025" />
+        <Effect label="3" startTime="57025" endTime="57425" />
+        <Effect label="4" startTime="57425" endTime="57850" />
+        <Effect label="1" startTime="57850" endTime="58250" />
+        <Effect label="2" startTime="58250" endTime="58650" />
+        <Effect label="3" startTime="58650" endTime="59075" />
+        <Effect label="4" startTime="59075" endTime="59475" />
+        <Effect label="1" startTime="59475" endTime="59900" />
+        <Effect label="2" startTime="59900" endTime="60300" />
+        <Effect label="3" startTime="60300" endTime="60725" />
+        <Effect label="4" startTime="60725" endTime="61125" />
+        <Effect label="1" startTime="61125" endTime="61550" />
+        <Effect label="2" startTime="61550" endTime="61950" />
+        <Effect label="3" startTime="61950" endTime="62350" />
+        <Effect label="4" startTime="62350" endTime="62775" />
+        <Effect label="1" startTime="62775" endTime="63175" />
+        <Effect label="2" startTime="63175" endTime="63600" />
+        <Effect label="3" startTime="63600" endTime="64000" />
+        <Effect label="4" startTime="64000" endTime="64425" />
+        <Effect label="1" startTime="64425" endTime="64825" />
+        <Effect label="2" startTime="64825" endTime="65225" />
+        <Effect label="3" startTime="65225" endTime="65650" />
+        <Effect label="4" startTime="65650" endTime="66050" />
+        <Effect label="1" startTime="66050" endTime="66475" />
+        <Effect label="2" startTime="66475" endTime="66875" />
+        <Effect label="3" startTime="66875" endTime="67300" />
+        <Effect label="4" startTime="67300" endTime="67700" />
+        <Effect label="1" startTime="67700" endTime="68125" />
+        <Effect label="2" startTime="68125" endTime="68525" />
+        <Effect label="3" startTime="68525" endTime="68925" />
+        <Effect label="4" startTime="68925" endTime="69350" />
+        <Effect label="1" startTime="69350" endTime="69750" />
+        <Effect label="2" startTime="69750" endTime="70175" />
+        <Effect label="3" startTime="70175" endTime="70575" />
+        <Effect label="4" startTime="70575" endTime="71000" />
+        <Effect label="1" startTime="71000" endTime="71400" />
+        <Effect label="2" startTime="71400" endTime="71800" />
+        <Effect label="3" startTime="71800" endTime="72225" />
+        <Effect label="4" startTime="72225" endTime="72625" />
+        <Effect label="1" startTime="72625" endTime="73050" />
+        <Effect label="2" startTime="73050" endTime="73450" />
+        <Effect label="3" startTime="73450" endTime="73875" />
+        <Effect label="4" startTime="73875" endTime="74275" />
+        <Effect label="1" startTime="74275" endTime="74700" />
+        <Effect label="2" startTime="74700" endTime="75100" />
+        <Effect label="3" startTime="75100" endTime="75500" />
+        <Effect label="4" startTime="75500" endTime="75925" />
+        <Effect label="1" startTime="75925" endTime="76325" />
+        <Effect label="2" startTime="76325" endTime="76750" />
+        <Effect label="3" startTime="76750" endTime="77150" />
+        <Effect label="4" startTime="77150" endTime="77575" />
+        <Effect label="1" startTime="77575" endTime="77975" />
+        <Effect label="2" startTime="77975" endTime="78375" />
+        <Effect label="3" startTime="78375" endTime="78800" />
+        <Effect label="4" startTime="78800" endTime="79200" />
+        <Effect label="1" startTime="79200" endTime="79625" />
+        <Effect label="2" startTime="79625" endTime="80025" />
+        <Effect label="3" startTime="80025" endTime="80450" />
+        <Effect label="4" startTime="80450" endTime="80850" />
+        <Effect label="1" startTime="80850" endTime="81275" />
+        <Effect label="2" startTime="81275" endTime="81675" />
+        <Effect label="3" startTime="81675" endTime="82075" />
+        <Effect label="4" startTime="82075" endTime="82500" />
+        <Effect label="1" startTime="82500" endTime="82900" />
+        <Effect label="2" startTime="82900" endTime="83325" />
+        <Effect label="3" startTime="83325" endTime="83725" />
+        <Effect label="4" startTime="83725" endTime="84150" />
+        <Effect label="1" startTime="84150" endTime="84550" />
+        <Effect label="2" startTime="84550" endTime="84975" />
+        <Effect label="3" startTime="84975" endTime="85375" />
+        <Effect label="4" startTime="85375" endTime="85775" />
+        <Effect label="1" startTime="85775" endTime="86200" />
+        <Effect label="2" startTime="86200" endTime="86600" />
+        <Effect label="3" startTime="86600" endTime="87025" />
+        <Effect label="4" startTime="87025" endTime="87425" />
+        <Effect label="1" startTime="87425" endTime="87850" />
+        <Effect label="2" startTime="87850" endTime="88250" />
+        <Effect label="3" startTime="88250" endTime="88650" />
+        <Effect label="4" startTime="88650" endTime="89075" />
+        <Effect label="1" startTime="89075" endTime="89475" />
+        <Effect label="2" startTime="89475" endTime="89900" />
+        <Effect label="3" startTime="89900" endTime="90300" />
+        <Effect label="4" startTime="90300" endTime="90725" />
+        <Effect label="1" startTime="90725" endTime="91125" />
+        <Effect label="2" startTime="91125" endTime="91550" />
+        <Effect label="3" startTime="91550" endTime="91950" />
+        <Effect label="4" startTime="91950" endTime="92350" />
+        <Effect label="1" startTime="92350" endTime="92775" />
+        <Effect label="2" startTime="92775" endTime="93175" />
+        <Effect label="3" startTime="93175" endTime="93600" />
+        <Effect label="4" startTime="93600" endTime="94000" />
+        <Effect label="1" startTime="94000" endTime="94425" />
+        <Effect label="2" startTime="94425" endTime="94825" />
+        <Effect label="3" startTime="94825" endTime="95225" />
+        <Effect label="4" startTime="95225" endTime="95650" />
+        <Effect label="1" startTime="95650" endTime="96050" />
+        <Effect label="2" startTime="96050" endTime="96475" />
+        <Effect label="3" startTime="96475" endTime="96875" />
+        <Effect label="4" startTime="96875" endTime="97300" />
+        <Effect label="1" startTime="97300" endTime="97700" />
+        <Effect label="2" startTime="97700" endTime="98125" />
+        <Effect label="3" startTime="98125" endTime="98525" />
+        <Effect label="4" startTime="98525" endTime="98925" />
+        <Effect label="1" startTime="98925" endTime="99350" />
+        <Effect label="2" startTime="99350" endTime="99750" />
+        <Effect label="3" startTime="99750" endTime="100175" />
+        <Effect label="4" startTime="100175" endTime="100575" />
+        <Effect label="1" startTime="100575" endTime="101000" />
+      </EffectLayer>
+    </Element>
+    <Element type="timing" name="Word Starts">
+      <EffectLayer>
+        <Effect label="There's" startTime="7500" endTime="7600" />
+        <Effect label="snow" startTime="7600" endTime="8025" />
+        <Effect label="on" startTime="8025" endTime="8175" />
+        <Effect label="the" startTime="8175" endTime="8325" />
+        <Effect label="ground" startTime="8325" endTime="8950" />
+        <Effect label="Love" startTime="9200" endTime="9625" />
+        <Effect label="in" startTime="9625" endTime="9750" />
+        <Effect label="the" startTime="9750" endTime="10150" />
+        <Effect label="air" startTime="10150" endTime="10500" />
+        <Effect label="Sleigh" startTime="10850" endTime="11200" />
+        <Effect label="bells" startTime="11200" endTime="11425" />
+        <Effect label="are" startTime="11425" endTime="11600" />
+        <Effect label="ringing" startTime="11600" endTime="12550" />
+        <Effect label="This" startTime="13300" endTime="13725" />
+        <Effect label="is" startTime="13725" endTime="13900" />
+        <Effect label="what" startTime="13900" endTime="14150" />
+        <Effect label="it's" startTime="14150" endTime="14400" />
+        <Effect label="all" startTime="14400" endTime="15000" />
+        <Effect label="about" startTime="15000" endTime="15475" />
+        <Effect label="The" startTime="15750" endTime="15900" />
+        <Effect label="fire" startTime="15900" endTime="16400" />
+        <Effect label="is" startTime="16400" endTime="16575" />
+        <Effect label="warm" startTime="16575" endTime="17125" />
+        <Effect label="The" startTime="17475" endTime="17600" />
+        <Effect label="angels" startTime="17600" endTime="17975" />
+        <Effect label="are" startTime="17975" endTime="18075" />
+        <Effect label="singing" startTime="18075" endTime="19250" />
+        <Effect label="And" startTime="19600" endTime="19875" />
+        <Effect label="I" startTime="19875" endTime="20150" />
+        <Effect label="don't" startTime="20150" endTime="20475" />
+        <Effect label="wanna" startTime="20475" endTime="20850" />
+        <Effect label="miss" startTime="20850" endTime="21250" />
+        <Effect label="a" startTime="21250" endTime="21625" />
+        <Effect label="single" startTime="21625" endTime="22425" />
+        <Effect label="thing" startTime="22425" endTime="22875" />
+        <Effect label="Don't" startTime="22900" endTime="23350" />
+        <Effect label="wanna" startTime="23350" endTime="24125" />
+        <Effect label="put" startTime="24125" endTime="24650" />
+        <Effect label="an" startTime="24650" endTime="24875" />
+        <Effect label="end" startTime="24875" endTime="25350" />
+        <Effect label="to" startTime="25350" endTime="25925" />
+        <Effect label="all" startTime="25925" endTime="26225" />
+        <Effect label="this" startTime="26225" endTime="26650" />
+        <Effect label="cheer" startTime="26650" endTime="27050" />
+        <Effect label="But" startTime="27675" endTime="27900" />
+        <Effect label="as" startTime="27900" endTime="28100" />
+        <Effect label="long" startTime="28100" endTime="28450" />
+        <Effect label="as" startTime="28450" endTime="28750" />
+        <Effect label="you're" startTime="28750" endTime="28950" />
+        <Effect label="with" startTime="28950" endTime="29325" />
+        <Effect label="me" startTime="29325" endTime="29525" />
+        <Effect label="It's" startTime="29625" endTime="29800" />
+        <Effect label="always" startTime="29800" endTime="30300" />
+        <Effect label="the" startTime="30300" endTime="30425" />
+        <Effect label="time" startTime="30425" endTime="31050" />
+        <Effect label="of" startTime="31050" endTime="31150" />
+        <Effect label="the" startTime="31150" endTime="31275" />
+        <Effect label="year" startTime="31275" endTime="33225" />
+        <Effect label="You" startTime="34850" endTime="35250" />
+        <Effect label="make" startTime="35250" endTime="35700" />
+        <Effect label="every" startTime="35700" endTime="36200" />
+        <Effect label="day" startTime="36200" endTime="36725" />
+        <Effect label="feel" startTime="36725" endTime="37250" />
+        <Effect label="like" startTime="37250" endTime="37600" />
+        <Effect label="it's" startTime="37600" endTime="37925" />
+        <Effect label="Christmas" startTime="37925" endTime="39250" />
+        <Effect label="Never" startTime="39250" endTime="40150" />
+        <Effect label="wanna" startTime="40150" endTime="40500" />
+        <Effect label="stop" startTime="40500" endTime="40925" />
+        <Effect label="Feeling" startTime="41300" endTime="42200" />
+        <Effect label="like" startTime="42200" endTime="42650" />
+        <Effect label="the" startTime="42650" endTime="42800" />
+        <Effect label="first" startTime="42800" endTime="43225" />
+        <Effect label="thing" startTime="43225" endTime="43700" />
+        <Effect label="on" startTime="43700" endTime="43900" />
+        <Effect label="your" startTime="43900" endTime="44525" />
+        <Effect label="wish" startTime="44525" endTime="44925" />
+        <Effect label="list" startTime="44925" endTime="45700" />
+        <Effect label="Right" startTime="46150" endTime="46675" />
+        <Effect label="up" startTime="46675" endTime="46800" />
+        <Effect label="at" startTime="46800" endTime="46975" />
+        <Effect label="the" startTime="46975" endTime="47150" />
+        <Effect label="top" startTime="47150" endTime="47500" />
+        <Effect label="I" startTime="47725" endTime="48125" />
+        <Effect label="can't" startTime="48125" endTime="48425" />
+        <Effect label="deny" startTime="48425" endTime="49050" />
+        <Effect label="what" startTime="49050" endTime="49225" />
+        <Effect label="I'm" startTime="49225" endTime="49400" />
+        <Effect label="feeling" startTime="49400" endTime="49900" />
+        <Effect label="inside" startTime="49900" endTime="50875" />
+        <Effect label="Nothing" startTime="51075" endTime="51650" />
+        <Effect label="fake" startTime="51650" endTime="51950" />
+        <Effect label="about" startTime="51950" endTime="52350" />
+        <Effect label="the" startTime="52350" endTime="52450" />
+        <Effect label="way" startTime="52450" endTime="52700" />
+        <Effect label="you" startTime="52700" endTime="52850" />
+        <Effect label="bring" startTime="52850" endTime="53150" />
+        <Effect label="me" startTime="53150" endTime="53350" />
+        <Effect label="to" startTime="53350" endTime="53425" />
+        <Effect label="life" startTime="53425" endTime="54150" />
+        <Effect label="You" startTime="54575" endTime="54900" />
+        <Effect label="make" startTime="54900" endTime="55450" />
+        <Effect label="every" startTime="55450" endTime="55950" />
+        <Effect label="day" startTime="55950" endTime="56450" />
+        <Effect label="feel" startTime="56450" endTime="56800" />
+        <Effect label="like" startTime="56800" endTime="57425" />
+        <Effect label="it's" startTime="57425" endTime="57625" />
+        <Effect label="Christmas" startTime="57625" endTime="59025" />
+        <Effect label="Every" startTime="59350" endTime="59775" />
+        <Effect label="day" startTime="59775" endTime="60100" />
+        <Effect label="that" startTime="60100" endTime="60475" />
+        <Effect label="I'm" startTime="60475" endTime="60700" />
+        <Effect label="with" startTime="60700" endTime="60950" />
+        <Effect label="you" startTime="60950" endTime="61750" />
+        <Effect label="Hey" startTime="62375" endTime="62850" />
+        <Effect label="hey" startTime="62850" endTime="63250" />
+        <Effect label="hey" startTime="63250" endTime="63675" />
+        <Effect label="hey" startTime="63675" endTime="64225" />
+        <Effect label="hey" startTime="64225" endTime="64700" />
+        <Effect label="Hey" startTime="67050" endTime="67600" />
+        <Effect label="hey" startTime="67600" endTime="67950" />
+        <Effect label="hey" startTime="67950" endTime="68250" />
+        <Effect label="No" startTime="72275" endTime="72900" />
+        <Effect label="no" startTime="72900" endTime="73425" />
+        <Effect label="no" startTime="73425" endTime="73850" />
+        <Effect label="I" startTime="74100" endTime="74425" />
+        <Effect label="can't" startTime="74425" endTime="74725" />
+        <Effect label="deny" startTime="74725" endTime="75350" />
+        <Effect label="what" startTime="75350" endTime="75575" />
+        <Effect label="I'm" startTime="75575" endTime="75700" />
+        <Effect label="feeling" startTime="75700" endTime="76200" />
+        <Effect label="inside" startTime="76200" endTime="77125" />
+        <Effect label="No" startTime="77400" endTime="77500" />
+        <Effect label="matter" startTime="77500" endTime="77800" />
+        <Effect label="the" startTime="77800" endTime="77875" />
+        <Effect label="reason" startTime="77875" endTime="78275" />
+        <Effect label="no" startTime="78275" endTime="78350" />
+        <Effect label="matter" startTime="78350" endTime="78550" />
+        <Effect label="the" startTime="78550" endTime="78675" />
+        <Effect label="season" startTime="78675" endTime="78975" />
+        <Effect label="My" startTime="78975" endTime="79200" />
+        <Effect label="heart" startTime="79200" endTime="79425" />
+        <Effect label="keeps" startTime="79425" endTime="79600" />
+        <Effect label="beating" startTime="79600" endTime="79875" />
+        <Effect label="you" startTime="79875" endTime="80000" />
+        <Effect label="better" startTime="80000" endTime="80250" />
+        <Effect label="believe" startTime="80250" endTime="80800" />
+        <Effect label="You" startTime="81125" endTime="81400" />
+        <Effect label="make" startTime="81400" endTime="81700" />
+        <Effect label="every" startTime="81700" endTime="82225" />
+        <Effect label="day" startTime="82225" endTime="82750" />
+        <Effect label="feel" startTime="82750" endTime="82950" />
+        <Effect label="like" startTime="82950" endTime="83650" />
+        <Effect label="it's" startTime="83650" endTime="84000" />
+        <Effect label="Christmas" startTime="84000" endTime="85350" />
+        <Effect label="Every" startTime="85575" endTime="86075" />
+        <Effect label="day" startTime="86075" endTime="86425" />
+        <Effect label="that" startTime="86425" endTime="86675" />
+        <Effect label="I'm" startTime="86675" endTime="87000" />
+        <Effect label="with" startTime="87000" endTime="87300" />
+        <Effect label="you" startTime="87300" endTime="87825" />
+        <Effect label="Oh" startTime="88075" endTime="88475" />
+        <Effect label="oh" startTime="88475" endTime="89750" />
+        <Effect label="oh" startTime="89750" endTime="90175" />
+        <Effect label="oh" startTime="90175" endTime="91350" />
+        <Effect label="oh" startTime="91350" endTime="91775" />
+        <Effect label="oh" startTime="91775" endTime="92125" />
+        <Effect label="Every" startTime="92150" endTime="92625" />
+        <Effect label="day" startTime="92625" endTime="92950" />
+        <Effect label="that" startTime="92950" endTime="93225" />
+        <Effect label="I'm" startTime="93225" endTime="93575" />
+        <Effect label="with" startTime="93575" endTime="93875" />
+        <Effect label="you" startTime="93875" endTime="94375" />
+        <Effect label="Oh" startTime="94700" endTime="95100" />
+        <Effect label="oh" startTime="95100" endTime="96325" />
+        <Effect label="oh" startTime="96325" endTime="96725" />
+        <Effect label="oh" startTime="96725" endTime="97950" />
+        <Effect label="oh" startTime="97950" endTime="98275" />
+        <Effect label="oh" startTime="98275" endTime="98625" />
+        <Effect label="Every" startTime="98650" endTime="99225" />
+        <Effect label="day" startTime="99225" endTime="99600" />
+        <Effect label="that" startTime="99600" endTime="99875" />
+        <Effect label="I'm" startTime="99875" endTime="100150" />
+        <Effect label="with" startTime="100150" endTime="100425" />
+        <Effect label="you" startTime="100425" endTime="101050" />
+      </EffectLayer>
+    </Element>
+    <Element type="model" name="All-Pixles">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-1">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-1-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-1-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-1-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-2">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-2-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-2-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-2-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-3">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-3-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-3-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-3-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-4">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-4-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-4-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-4-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-5">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-5-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-5-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-5-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-6">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-6-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-6-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-6-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-All">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-Large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-Small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Garage-Door">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-House-Door">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Bottom-1">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Bottom-2">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Bottom-3">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Bottom-4">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Top-1">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Top-2">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Top-3">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-All">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-All-Bottom">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-All-Top">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-Edge-All-Bottom">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-Edge-All-Left">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-Edge-All-Right">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-Edge-All-Top">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-Windows">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Center Piece">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Center Rings">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath DiamondArms">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Outer Diamonds">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Petals">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Rings">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Spiral All">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Spiral CClockwise">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Spiral Clockwise">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Star">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Star Offset">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Roof-BottomLeft">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Roof-BottomRight">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Roof-TopLeft">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Roof-TopRight">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="RoofLines-All">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="RoofLines-Bottom">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="RoofLines-Top">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-L1-Diamond">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-L2- 3 prong">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-L3-Arrow">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-L4-2 prong">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-R1-Diamond">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-R2-3 prong">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-R3-Arrow">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-R4-2 prong">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlakes-Left">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlakes-Right">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Snowflakes-All">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="All-Pixles-No-Wreath">
+      <EffectLayer />
+    </Element>
+  </ElementEffects>
+  <lastView>2</lastView>
+  <TimingTags>
+    <Tag number="0" position="-1" />
+    <Tag number="1" position="-1" />
+    <Tag number="2" position="-1" />
+    <Tag number="3" position="-1" />
+    <Tag number="4" position="-1" />
+    <Tag number="5" position="-1" />
+    <Tag number="6" position="-1" />
+    <Tag number="7" position="-1" />
+    <Tag number="8" position="-1" />
+    <Tag number="9" position="-1" />
+  </TimingTags>
+</xsequence>

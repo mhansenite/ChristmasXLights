@@ -1,0 +1,16 @@
+{
+  "appVersion": "2026.21",
+  "backup": {
+    "exists": true,
+    "hash": "1f87c3e4562bab37",
+    "size": 43310
+  },
+  "base": {
+    "exists": true,
+    "hash": "7190d90da19cd674",
+    "size": 43158
+  },
+  "device": "ip-192-168-50-221",
+  "installId": "b70f6e67-afb9-4a77-b588-15c32db7a844",
+  "savedAt": 1796243727
+}
