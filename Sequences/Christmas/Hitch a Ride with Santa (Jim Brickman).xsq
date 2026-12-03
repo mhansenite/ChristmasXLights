@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <xsequence BaseChannel="0" ChanCtrlBasic="0" ChanCtrlColor="0" FixedPointTiming="1" ModelBlending="true">
   <head>
-    <version>2026.20</version>
+    <version>2026.21</version>
     <author></author>
     <author-email></author-email>
     <author-website></author-website>
@@ -12,7 +12,7 @@
     <comment></comment>
     <sequenceTiming>25 ms</sequenceTiming>
     <sequenceType>Media</sequenceType>
-    <mediaFile>Audio/Christmas/Hitch a Ride with Santa (Jim Brickman).mp3</mediaFile>
+    <mediaFile>/Users/denisehansen/git/ChristmasXLights/Audio/Christmas/Hitch a Ride with Santa (Jim Brickman).mp3</mediaFile>
     <sequenceDuration>92.727</sequenceDuration>
     <imageDir></imageDir>
   </head>
@@ -127,7 +127,6 @@
     <Element collapsed="false" type="model" name="PPD Wreath Spiral Clockwise" visible="true" />
     <Element collapsed="false" type="model" name="PPD Wreath Star" visible="true" />
     <Element collapsed="false" type="model" name="PPD Wreath Star Offset" visible="true" />
-    <Element collapsed="false" type="model" name="PPD Wreath-All" visible="true" />
     <Element collapsed="false" type="model" name="Roof-BottomLeft" visible="true" />
     <Element collapsed="false" type="model" name="Roof-BottomRight" visible="true" />
     <Element collapsed="false" type="model" name="Roof-TopLeft" visible="true" />
@@ -145,6 +144,13 @@
     <Element collapsed="false" type="model" name="SnowFlake-R4-2 prong" visible="true" />
     <Element collapsed="false" type="model" name="SnowFlakes-Left" visible="true" />
     <Element collapsed="false" type="model" name="SnowFlakes-Right" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-1" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-2" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-3" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-4" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-5" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-6" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-Windows" visible="true" />
   </DisplayElements>
   <ElementEffects>
     <Element type="timing" name="Notes">
@@ -1405,9 +1411,6 @@
     <Element type="model" name="PPD Wreath Star Offset">
       <EffectLayer />
     </Element>
-    <Element type="model" name="PPD Wreath-All">
-      <EffectLayer />
-    </Element>
     <Element type="model" name="Roof-BottomLeft">
       <EffectLayer />
     </Element>
@@ -1694,6 +1697,27 @@
         <Effect ref="19" name="SingleStrand" id="35" startTime="84375" endTime="84675" palette="5" />
         <Effect ref="20" name="SingleStrand" id="36" startTime="84675" endTime="85050" palette="6" />
       </EffectLayer>
+    </Element>
+    <Element type="model" name="Arch-1">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-2">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-3">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-4">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-5">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-6">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-Windows">
+      <EffectLayer />
     </Element>
   </ElementEffects>
   <lastView>2</lastView>

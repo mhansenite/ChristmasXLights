@@ -1,0 +1,16 @@
+{
+  "appVersion": "2026.21",
+  "backup": {
+    "exists": true,
+    "hash": "857eaf16ff418aa3",
+    "size": 1955272
+  },
+  "base": {
+    "exists": true,
+    "hash": "def78cf15fbbcd46",
+    "size": 1955376
+  },
+  "device": "Denises-MacBook-Pro",
+  "installId": "cef76a00-6b67-4cb9-b9dd-5d48e54183ac",
+  "savedAt": 1796263563
+}
