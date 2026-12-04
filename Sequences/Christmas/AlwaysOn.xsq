@@ -1,0 +1,387 @@
+<?xml version="1.0"?>
+<xsequence BaseChannel="0" ChanCtrlBasic="0" ChanCtrlColor="0" FixedPointTiming="1" ModelBlending="true">
+  <head>
+    <version>2026.21</version>
+    <author></author>
+    <author-email></author-email>
+    <author-website></author-website>
+    <song></song>
+    <artist></artist>
+    <album></album>
+    <MusicURL></MusicURL>
+    <comment></comment>
+    <sequenceTiming>25 ms</sequenceTiming>
+    <sequenceType>Animation</sequenceType>
+    <mediaFile></mediaFile>
+    <sequenceDuration>480.000</sequenceDuration>
+    <imageDir></imageDir>
+  </head>
+  <ColorPalettes>
+    <ColorPalette>C_BUTTON_Palette1=#ff0000,C_BUTTON_Palette2=#ffffff,C_BUTTON_Palette3=#d771df,C_BUTTON_Palette4=#0be2ee,C_BUTTON_Palette5=#c0c0c0,C_BUTTON_Palette6=#ffff00,C_BUTTON_Palette7=#0080c0,C_BUTTON_Palette8=#00ff00,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=1,C_CHECKBOX_Palette2=1,C_CHECKBOX_Palette3=1,C_CHECKBOX_Palette4=1,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=1,C_CHECKBOX_Palette7=1,C_CHECKBOX_Palette8=1,C_SLIDER_SparkleFrequency=0</ColorPalette>
+    <ColorPalette>C_BUTTON_Palette1=#ff0000,C_BUTTON_Palette2=#ffffff,C_BUTTON_Palette3=#d771df,C_BUTTON_Palette4=#0be2ee,C_BUTTON_Palette5=#c0c0c0,C_BUTTON_Palette6=#ffff00,C_BUTTON_Palette7=#0080c0,C_BUTTON_Palette8=#00ff00,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=1,C_CHECKBOX_Palette2=0,C_CHECKBOX_Palette3=1,C_CHECKBOX_Palette4=1,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=1,C_CHECKBOX_Palette7=1,C_CHECKBOX_Palette8=1,C_SLIDER_SparkleFrequency=0</ColorPalette>
+    <ColorPalette>C_BUTTON_Palette1=#ff0000,C_BUTTON_Palette2=#ffffff,C_BUTTON_Palette3=#d771df,C_BUTTON_Palette4=#0be2ee,C_BUTTON_Palette5=#c0c0c0,C_BUTTON_Palette6=#ffff00,C_BUTTON_Palette7=#0080c0,C_BUTTON_Palette8=#00ff00,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=1,C_CHECKBOX_Palette2=0,C_CHECKBOX_Palette3=1,C_CHECKBOX_Palette4=1,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=1,C_CHECKBOX_Palette7=0,C_CHECKBOX_Palette8=1,C_SLIDER_SparkleFrequency=0</ColorPalette>
+    <ColorPalette>C_BUTTON_Palette1=#ff0000,C_BUTTON_Palette2=#ffffff,C_BUTTON_Palette3=#d771df,C_BUTTON_Palette4=#0be2ee,C_BUTTON_Palette5=#c0c0c0,C_BUTTON_Palette6=#ffff00,C_BUTTON_Palette7=#0080c0,C_BUTTON_Palette8=#00ff00,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=1,C_CHECKBOX_Palette2=0,C_CHECKBOX_Palette3=0,C_CHECKBOX_Palette4=0,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=0,C_CHECKBOX_Palette7=1,C_CHECKBOX_Palette8=1,C_SLIDER_SparkleFrequency=0</ColorPalette>
+    <ColorPalette>C_BUTTON_Palette1=#ff0000,C_BUTTON_Palette2=#ffffff,C_BUTTON_Palette3=#d771df,C_BUTTON_Palette4=#0be2ee,C_BUTTON_Palette5=#c0c0c0,C_BUTTON_Palette6=#ffff00,C_BUTTON_Palette7=#0080c0,C_BUTTON_Palette8=#00ff00,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=0,C_CHECKBOX_Palette2=0,C_CHECKBOX_Palette3=0,C_CHECKBOX_Palette4=1,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=0,C_CHECKBOX_Palette7=0,C_CHECKBOX_Palette8=0,C_SLIDER_SparkleFrequency=0</ColorPalette>
+    <ColorPalette>C_BUTTON_Palette1=#ff0000,C_BUTTON_Palette2=#ffffff,C_BUTTON_Palette3=#d771df,C_BUTTON_Palette4=#0be2ee,C_BUTTON_Palette5=#c0c0c0,C_BUTTON_Palette6=#ffff00,C_BUTTON_Palette7=#0080c0,C_BUTTON_Palette8=#00ff00,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=0,C_CHECKBOX_Palette2=0,C_CHECKBOX_Palette3=0,C_CHECKBOX_Palette4=1,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=0,C_CHECKBOX_Palette7=0,C_CHECKBOX_Palette8=1,C_SLIDER_SparkleFrequency=0</ColorPalette>
+    <ColorPalette>C_BUTTON_Palette1=#ff0000,C_BUTTON_Palette2=#ffffff,C_BUTTON_Palette3=#d771df,C_BUTTON_Palette4=#0be2ee,C_BUTTON_Palette5=#c0c0c0,C_BUTTON_Palette6=#ffff00,C_BUTTON_Palette7=#0080c0,C_BUTTON_Palette8=#00ff00,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=1,C_CHECKBOX_Palette2=0,C_CHECKBOX_Palette3=0,C_CHECKBOX_Palette4=0,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=0,C_CHECKBOX_Palette7=0,C_CHECKBOX_Palette8=1,C_SLIDER_SparkleFrequency=0</ColorPalette>
+    <ColorPalette>C_BUTTON_Palette1=#ff0000,C_BUTTON_Palette2=#ffffff,C_BUTTON_Palette3=#d771df,C_BUTTON_Palette4=#0be2ee,C_BUTTON_Palette5=#c0c0c0,C_BUTTON_Palette6=#ffff00,C_BUTTON_Palette7=#0080c0,C_BUTTON_Palette8=#00ff00,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=0,C_CHECKBOX_Palette2=0,C_CHECKBOX_Palette3=0,C_CHECKBOX_Palette4=0,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=1,C_CHECKBOX_Palette7=1,C_CHECKBOX_Palette8=0,C_SLIDER_SparkleFrequency=0</ColorPalette>
+    <ColorPalette>C_BUTTON_Palette1=#ff0000,C_BUTTON_Palette2=#ffffff,C_BUTTON_Palette3=#d771df,C_BUTTON_Palette4=#0be2ee,C_BUTTON_Palette5=#c0c0c0,C_BUTTON_Palette6=#ffff00,C_BUTTON_Palette7=#0080c0,C_BUTTON_Palette8=#00ff00,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=0,C_CHECKBOX_Palette2=0,C_CHECKBOX_Palette3=0,C_CHECKBOX_Palette4=0,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=0,C_CHECKBOX_Palette7=1,C_CHECKBOX_Palette8=0,C_SLIDER_SparkleFrequency=0</ColorPalette>
+    <ColorPalette>C_BUTTON_Palette1=#ff0000,C_BUTTON_Palette2=#ffffff,C_BUTTON_Palette3=#d771df,C_BUTTON_Palette4=#0be2ee,C_BUTTON_Palette5=#c0c0c0,C_BUTTON_Palette6=#ffff00,C_BUTTON_Palette7=#0080c0,C_BUTTON_Palette8=#00ff00,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=0,C_CHECKBOX_Palette2=0,C_CHECKBOX_Palette3=1,C_CHECKBOX_Palette4=0,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=0,C_CHECKBOX_Palette7=0,C_CHECKBOX_Palette8=0,C_SLIDER_SparkleFrequency=0</ColorPalette>
+  </ColorPalettes>
+  <EffectDB>
+    <Effect>E_CHECKBOX_Spirals_3D=1,E_CHECKBOX_Spirals_Blend=0,E_CHECKBOX_Spirals_Grow=1,E_CHECKBOX_Spirals_Reverse3D=1,E_CHECKBOX_Spirals_Shrink=0,E_SLIDER_Spirals_Count=1,E_SLIDER_Spirals_Rotation=37,E_SLIDER_Spirals_Thickness=100,E_TEXTCTRL_Spirals_Movement=1.0,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+    <Effect>E_CHECKBOX_Pinwheel_Rotation=1,E_CHOICE_Pinwheel_3D=3D,E_CHOICE_Pinwheel_Style=New Render Method,E_SLIDER_PinwheelXC=0,E_SLIDER_PinwheelYC=0,E_SLIDER_Pinwheel_ArmSize=100,E_SLIDER_Pinwheel_Arms=13,E_SLIDER_Pinwheel_Offset=0,E_SLIDER_Pinwheel_Speed=1,E_SLIDER_Pinwheel_Thickness=75,E_SLIDER_Pinwheel_Twist=-208,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+    <Effect>E_CHECKBOX_Circles_Bounce=1,E_CHECKBOX_Circles_Bubbles=0,E_CHECKBOX_Circles_Linear_Fade=0,E_CHECKBOX_Circles_Plasma=0,E_CHECKBOX_Circles_Radial=0,E_CHECKBOX_Circles_Radial_3D=0,E_SLIDER_Circles_Count=9,E_SLIDER_Circles_Size=13,E_SLIDER_Circles_Speed=3,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+    <Effect>B_CHOICE_BufferStyle=Horizontal Per Model/Strand,B_CHOICE_BufferTransform=Rotate CC 90,E_CHECKBOX_Chase_Group_All=0,E_CHOICE_Chase_Type1=Bounce from Left,E_CHOICE_Fade_Type=None,E_CHOICE_SingleStrand_Colors=Palette,E_CHOICE_SingleStrand_FX=Bouncing Balls,E_CHOICE_SingleStrand_FX_Palette=Atlantica,E_CHOICE_SingleStrand_TimingTrack=,E_CHOICE_Skips_Direction=Left,E_NOTEBOOK_SSEFFECT_TYPE=FX,E_SLIDER_Color_Mix1=10,E_SLIDER_FX_Intensity=116,E_SLIDER_FX_Speed=128,E_SLIDER_Number_Chases=1,E_SLIDER_Skips_Advance=0,E_SLIDER_Skips_BandSize=1,E_SLIDER_Skips_SkipSize=1,E_SLIDER_Skips_StartPos=1,E_TEXTCTRL_Chase_Offset=0.0,E_TEXTCTRL_Chase_Rotations=1.0,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+    <Effect>E_CHOICE_Falling=Falling &amp;amp; Accumulating,E_SLIDER_Snowflakes_Count=100,E_SLIDER_Snowflakes_Speed=43,E_SLIDER_Snowflakes_Type=3,E_SLIDER_Snowflakes_WarmupFrames=0,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+    <Effect>E_CHOICE_Butterfly_Colors=Palette,E_CHOICE_Butterfly_Direction=Reverse,E_SLIDER_Butterfly_Chunks=2,E_SLIDER_Butterfly_Skip=3,E_SLIDER_Butterfly_Speed=9,E_SLIDER_Butterfly_Style=1,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+    <Effect>E_CHECKBOX_Twinkle_ReRandom=1,E_CHECKBOX_Twinkle_Strobe=0,E_CHOICE_Twinkle_Style=New Render Method,E_SLIDER_Twinkle_Count=17,E_SLIDER_Twinkle_Steps=11,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+    <Effect>E_CHECKBOX_PerNode=0,E_CHECKBOX_UsePalette=1,E_TEXTCTRL_Candle_FlameAgility=2,E_TEXTCTRL_Candle_WindBaseline=30,E_TEXTCTRL_Candle_WindCalmness=2,E_TEXTCTRL_Candle_WindVariability=5,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+    <Effect>E_CHECKBOX_ColorWash_CircularPalette=0,E_CHECKBOX_ColorWash_HFade=0,E_CHECKBOX_ColorWash_ReverseFades=0,E_CHECKBOX_ColorWash_Shimmer=0,E_CHECKBOX_ColorWash_VFade=0,E_TEXTCTRL_ColorWash_Cycles=1.0,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+    <Effect>E_TEXTCTRL_On_Transparency=46,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+    <Effect>T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+  </EffectDB>
+  <SequenceMedia />
+  <DataLayers>
+    <DataLayer lor_params="0" channel_offset="0" num_channels="0" num_frames="0" data="&lt;rendered: erase-mode>" source="&lt;auto-generated>" name="Nutcracker" />
+  </DataLayers>
+  <DisplayElements>
+    <Element collapsed="false" type="timing" name="New Timing" visible="true" views="Master View,Wreath Groups,Denise Fav,Arches plain,Props only" active="true" />
+    <Element collapsed="false" type="model" name="All-Pixles" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-1" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-1-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-1-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-1-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-2" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-2-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-2-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-2-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-3" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-3-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-3-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-3-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-4" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-4-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-4-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-4-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-5" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-5-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-5-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-5-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-6" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-6-1-large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-6-2-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-6-3-small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-All" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-Large" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-Small" visible="true" />
+    <Element collapsed="false" type="model" name="Arch-medium" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Garage-Door" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-House-Door" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Bottom-1" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Bottom-2" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Bottom-3" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Bottom-4" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Top-1" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Top-2" visible="true" />
+    <Element collapsed="false" type="model" name="Frame-Window-Top-3" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-All" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-All-Bottom" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-All-Top" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-Edge-All-Bottom" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-Edge-All-Left" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-Edge-All-Right" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-Edge-All-Top" visible="true" />
+    <Element collapsed="false" type="model" name="Frames-Windows" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Center Piece" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Center Rings" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath DiamondArms" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Outer Diamonds" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Petals" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Rings" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Spiral All" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Spiral CClockwise" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Spiral Clockwise" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Star" visible="true" />
+    <Element collapsed="false" type="model" name="PPD Wreath Star Offset" visible="true" />
+    <Element collapsed="false" type="model" name="Roof-BottomLeft" visible="true" />
+    <Element collapsed="false" type="model" name="Roof-BottomRight" visible="true" />
+    <Element collapsed="false" type="model" name="Roof-TopLeft" visible="true" />
+    <Element collapsed="false" type="model" name="Roof-TopRight" visible="true" />
+    <Element collapsed="false" type="model" name="RoofLines-All" visible="true" />
+    <Element collapsed="false" type="model" name="RoofLines-Bottom" visible="true" />
+    <Element collapsed="false" type="model" name="RoofLines-Top" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-L1-Diamond" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-L2- 3 prong" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-L3-Arrow" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-L4-2 prong" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-R1-Diamond" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-R2-3 prong" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-R3-Arrow" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlake-R4-2 prong" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlakes-Left" visible="true" />
+    <Element collapsed="false" type="model" name="SnowFlakes-Right" visible="true" />
+    <Element collapsed="false" type="model" name="Snowflakes-All" visible="true" />
+  </DisplayElements>
+  <ElementEffects>
+    <Element type="timing" name="New Timing">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="All-Pixles">
+      <EffectLayer>
+        <Effect ref="0" name="Spirals" startTime="99" endTime="60000" palette="0" />
+        <Effect ref="1" name="Pinwheel" id="1" startTime="60200" endTime="120200" palette="1" />
+        <Effect ref="2" name="Circles" id="2" startTime="120200" endTime="180250" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="3" startTime="180250" endTime="240100" palette="3" />
+        <Effect ref="4" name="Snowflakes" id="4" startTime="240100" endTime="300125" palette="4" />
+        <Effect ref="5" name="Butterfly" id="5" startTime="300150" endTime="359975" palette="5" />
+        <Effect ref="6" name="Twinkle" id="6" startTime="359975" endTime="420275" palette="6" />
+        <Effect ref="7" name="Candle" id="7" startTime="420275" endTime="480075" palette="7" />
+      </EffectLayer>
+      <EffectLayer>
+        <Effect ref="8" name="Color Wash" startTime="120400" endTime="180100" palette="8" />
+        <Effect ref="9" name="On" id="1" startTime="240125" endTime="300325" palette="8" />
+        <Effect ref="10" name="On" id="2" startTime="359975" endTime="420275" palette="9" />
+      </EffectLayer>
+    </Element>
+    <Element type="model" name="Arch-1">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-1-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-1-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-1-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-2">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-2-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-2-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-2-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-3">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-3-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-3-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-3-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-4">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-4-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-4-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-4-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-5">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-5-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-5-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-5-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-6">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-6-1-large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-6-2-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-6-3-small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-All">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-Large">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-Small">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Arch-medium">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Garage-Door">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-House-Door">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Bottom-1">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Bottom-2">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Bottom-3">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Bottom-4">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Top-1">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Top-2">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frame-Window-Top-3">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-All">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-All-Bottom">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-All-Top">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-Edge-All-Bottom">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-Edge-All-Left">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-Edge-All-Right">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-Edge-All-Top">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Frames-Windows">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Center Piece">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Center Rings">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath DiamondArms">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Outer Diamonds">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Petals">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Rings">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Spiral All">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Spiral CClockwise">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Spiral Clockwise">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Star">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="PPD Wreath Star Offset">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Roof-BottomLeft">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Roof-BottomRight">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Roof-TopLeft">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Roof-TopRight">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="RoofLines-All">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="RoofLines-Bottom">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="RoofLines-Top">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-L1-Diamond">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-L2- 3 prong">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-L3-Arrow">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-L4-2 prong">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-R1-Diamond">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-R2-3 prong">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-R3-Arrow">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlake-R4-2 prong">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlakes-Left">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="SnowFlakes-Right">
+      <EffectLayer />
+    </Element>
+    <Element type="model" name="Snowflakes-All">
+      <EffectLayer />
+    </Element>
+  </ElementEffects>
+  <lastView>2</lastView>
+  <TimingTags>
+    <Tag number="0" position="-1" />
+    <Tag number="1" position="-1" />
+    <Tag number="2" position="-1" />
+    <Tag number="3" position="-1" />
+    <Tag number="4" position="-1" />
+    <Tag number="5" position="-1" />
+    <Tag number="6" position="-1" />
+    <Tag number="7" position="-1" />
+    <Tag number="8" position="-1" />
+    <Tag number="9" position="-1" />
+  </TimingTags>
+</xsequence>

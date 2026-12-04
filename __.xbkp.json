@@ -2,15 +2,15 @@
   "appVersion": "2026.21",
   "backup": {
     "exists": true,
-    "hash": "31ed551a929db18c",
-    "size": 15058
+    "hash": "091afb524d137a78",
+    "size": 24407
   },
   "base": {
     "exists": true,
     "hash": "f8bb92c812f3eb9a",
     "size": 0
   },
-  "device": "ip-192-168-50-221",
-  "installId": "b70f6e67-afb9-4a77-b588-15c32db7a844",
-  "savedAt": 1796241743
+  "device": "Mikes-Work-MacBook",
+  "installId": "c495d306-a301-4d2d-b0e5-e49129443882",
+  "savedAt": 1796365424
 }
