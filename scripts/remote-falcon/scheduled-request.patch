@@ -1,0 +1,51 @@
+--- a/lib/listener_actions.php
++++ b/lib/listener_actions.php
+@@ -455,4 +455,22 @@
+         }
+ 
++        // Remember the actual adjacent slot across inserted requests and PSAs.
++        // The viewer's "up next" label may skip non-song entries or be stale.
++        $GLOBALS['christmasResume'] = null;
++        $schedule = $fppStatus->scheduler->currentPlaylist ?? null;
++        if ($currentPlaylist === 'Christmas' && ($schedule->playlistName ?? '') === $currentPlaylist
++            && isset($schedule->actualStartTime) && !empty($fppStatus->repeat_mode)
++            && $playlistDetails !== null && empty($playlistDetails->random)
++            && empty($playlistDetails->leadIn) && empty($playlistDetails->leadOut)) {
++            $position = rf_main_playlist_position($playlistDetails, $fppStatus->current_playlist, (string) $currentlyPlaying);
++            if ($position !== null) {
++                $songs = $playlistDetails->mainPlaylist;
++                $next = $songs[($position + 1) % count($songs)];
++                if (!empty($next->enabled) && empty($next->playOnce) && isset($next->sequenceName)) {
++                    $GLOBALS['christmasResume'] = [$schedule->actualStartTime, pathinfo($next->sequenceName, PATHINFO_FILENAME)];
++                }
++            }
++        }
++
+         $nextScheduled = rf_decide_next_scheduled_update(
+             $playlistDetails,
+@@ -514,4 +532,5 @@
+             return false;
+         }
++        $GLOBALS['christmasResume'] = null;
+         // fppd reshuffles a random playlist when it next loads it.
+         rf_live_playlist_clear();
+@@ -572,7 +591,16 @@
+             $nextSequenceIndex = $nextPlaylistInQueue->playlistIndex;
+             if ($nextSequence != null) {
+-                logEntry("Queuing requested sequence " . $nextSequence . " at index " . $nextSequenceIndex);
+-                $inserted = insertPlaylistAfterCurrent(rawurlencode($remotePlaylist), $nextSequenceIndex);
+-                rf_record_insert((string) $nextSequence, $inserted);
++                $schedule = $fppStatus->scheduler->currentPlaylist ?? null;
++                $playlist = $fppStatus->current_playlist->playlist ?? '';
++                if (in_array($playlist, ['Christmas', $remotePlaylist], true)
++                    && ($schedule->playlistName ?? '') === $playlist
++                    && ($schedule->secondsRemaining ?? 0) > $secondsRemaining
++                    && ($GLOBALS['christmasResume'] ?? null) === [$schedule->actualStartTime ?? null, $nextSequence]) {
++                    logEntry("Fulfilling request with next scheduled sequence " . $nextSequence);
++                } else {
++                    logEntry("Queuing requested sequence " . $nextSequence . " at index " . $nextSequenceIndex);
++                    $inserted = insertPlaylistAfterCurrent(rawurlencode($remotePlaylist), $nextSequenceIndex);
++                    rf_record_insert((string) $nextSequence, $inserted);
++                }
+             } else {
+                 logEntry("No requests");

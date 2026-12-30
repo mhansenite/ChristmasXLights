@@ -1,0 +1,172 @@
+{
+  "voice": "Lucian - Conversational & Easygoing",
+  "voice_id": "049413e41c334753984c294d694afb5c",
+  "model": "heygen-voice-1",
+  "language": "en",
+  "spoken_text": "Welcome to Hansenites Lights! You can choose the music! Just scan the QR code on our sign, or visit Hansenites dot com to request a song. Enjoy the show!",
+  "source": "request-song-lucian-v3-original.wav",
+  "source_duration": 8.565215419501135,
+  "source_word_timings": [
+    {
+      "text": "Welcome",
+      "start_time": 0.213,
+      "end_time": 0.597
+    },
+    {
+      "text": "to",
+      "start_time": 0.64,
+      "end_time": 0.725
+    },
+    {
+      "text": "Hansenites",
+      "start_time": 0.768,
+      "end_time": 1.0667
+    },
+    {
+      "text": "Lights",
+      "start_time": 1.152,
+      "end_time": 1.365
+    },
+    {
+      "text": "You",
+      "start_time": 1.707,
+      "end_time": 1.8347
+    },
+    {
+      "text": "can",
+      "start_time": 1.877,
+      "end_time": 2.005
+    },
+    {
+      "text": "choose",
+      "start_time": 2.048,
+      "end_time": 2.176
+    },
+    {
+      "text": "the",
+      "start_time": 2.219,
+      "end_time": 2.304
+    },
+    {
+      "text": "music",
+      "start_time": 2.347,
+      "end_time": 2.475
+    },
+    {
+      "text": "Just",
+      "start_time": 2.987,
+      "end_time": 3.1147
+    },
+    {
+      "text": "scan",
+      "start_time": 3.2,
+      "end_time": 3.3707
+    },
+    {
+      "text": "the",
+      "start_time": 3.456,
+      "end_time": 3.541
+    },
+    {
+      "text": "QR",
+      "start_time": 3.584,
+      "end_time": 3.797
+    },
+    {
+      "text": "code",
+      "start_time": 3.883,
+      "end_time": 4.096
+    },
+    {
+      "text": "on",
+      "start_time": 4.139,
+      "end_time": 4.224
+    },
+    {
+      "text": "our",
+      "start_time": 4.267,
+      "end_time": 4.352
+    },
+    {
+      "text": "sign",
+      "start_time": 4.395,
+      "end_time": 4.608
+    },
+    {
+      "text": "or",
+      "start_time": 4.864,
+      "end_time": 5.077
+    },
+    {
+      "text": "visit",
+      "start_time": 5.12,
+      "end_time": 5.248
+    },
+    {
+      "text": "Hansenites",
+      "start_time": 5.419,
+      "end_time": 5.845
+    },
+    {
+      "text": "dot",
+      "start_time": 5.973,
+      "end_time": 6.101
+    },
+    {
+      "text": "com",
+      "start_time": 6.187,
+      "end_time": 6.357
+    },
+    {
+      "text": "to",
+      "start_time": 6.571,
+      "end_time": 6.656
+    },
+    {
+      "text": "request",
+      "start_time": 6.699,
+      "end_time": 6.912
+    },
+    {
+      "text": "a",
+      "start_time": 7.04,
+      "end_time": 7.0827
+    },
+    {
+      "text": "song",
+      "start_time": 7.125,
+      "end_time": 7.296
+    },
+    {
+      "text": "Enjoy",
+      "start_time": 7.68,
+      "end_time": 7.936
+    },
+    {
+      "text": "the",
+      "start_time": 8.021,
+      "end_time": 8.1067
+    },
+    {
+      "text": "show",
+      "start_time": 8.149,
+      "end_time": 8.235
+    }
+  ],
+  "edits": {
+    "added_leading_silence_seconds": 0.75,
+    "slowed_source_regions_seconds": [
+      [
+        0.75,
+        1.55
+      ],
+      [
+        5.34,
+        6.48
+      ]
+    ],
+    "region_speed": 0.8,
+    "pitch": "unchanged",
+    "gain_db": 0.5
+  }
+}
