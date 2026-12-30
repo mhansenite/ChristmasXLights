@@ -18,18 +18,25 @@
   </head>
   <ColorPalettes>
     <ColorPalette>C_BUTTON_Palette1=#ffffff,C_BUTTON_Palette2=#ff0000,C_BUTTON_Palette3=#00ff00,C_BUTTON_Palette4=#0000ff,C_BUTTON_Palette5=#ffff00,C_BUTTON_Palette6=#000000,C_BUTTON_Palette7=#00ffff,C_BUTTON_Palette8=#ff00ff,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=0,C_CHECKBOX_Palette2=1,C_CHECKBOX_Palette3=1,C_CHECKBOX_Palette4=0,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=0,C_CHECKBOX_Palette7=0,C_CHECKBOX_Palette8=0,C_SLIDER_SparkleFrequency=0</ColorPalette>
+    <ColorPalette>C_BUTTON_Palette1=#ffffff,C_BUTTON_Palette2=#ff0000,C_BUTTON_Palette3=#00ff00,C_BUTTON_Palette4=#0000ff,C_BUTTON_Palette5=#ffff00,C_BUTTON_Palette6=#000000,C_BUTTON_Palette7=#00ffff,C_BUTTON_Palette8=#ff00ff,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=0,C_CHECKBOX_Palette2=1,C_CHECKBOX_Palette3=1,C_CHECKBOX_Palette4=0,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=0,C_CHECKBOX_Palette7=0,C_CHECKBOX_Palette8=0,C_SLIDER_Brightness=345,C_SLIDER_SparkleFrequency=106</ColorPalette>
     <ColorPalette>C_BUTTON_Palette1=#ffffff,C_BUTTON_Palette2=#ff0000,C_BUTTON_Palette3=#00ff00,C_BUTTON_Palette4=#0000ff,C_BUTTON_Palette5=#ffff00,C_BUTTON_Palette6=#000000,C_BUTTON_Palette7=#00ffff,C_BUTTON_Palette8=#ff00ff,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=1,C_CHECKBOX_Palette2=0,C_CHECKBOX_Palette3=1,C_CHECKBOX_Palette4=0,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=0,C_CHECKBOX_Palette7=0,C_CHECKBOX_Palette8=0,C_SLIDER_SparkleFrequency=0</ColorPalette>
     <ColorPalette>C_BUTTON_Palette1=#ffffff,C_BUTTON_Palette2=#ff0000,C_BUTTON_Palette3=#00ff00,C_BUTTON_Palette4=#0000ff,C_BUTTON_Palette5=#ffff00,C_BUTTON_Palette6=#000000,C_BUTTON_Palette7=#00ffff,C_BUTTON_Palette8=#ff00ff,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=1,C_CHECKBOX_Palette2=1,C_CHECKBOX_Palette3=0,C_CHECKBOX_Palette4=0,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=0,C_CHECKBOX_Palette7=0,C_CHECKBOX_Palette8=0,C_SLIDER_SparkleFrequency=0</ColorPalette>
+    <ColorPalette>C_BUTTON_Palette1=#ffffff,C_BUTTON_Palette2=#ff0000,C_BUTTON_Palette3=#00ff00,C_BUTTON_Palette4=#0000ff,C_BUTTON_Palette5=#ffff00,C_BUTTON_Palette6=#000000,C_BUTTON_Palette7=#00ffff,C_BUTTON_Palette8=#ff00ff,C_CHECKBOXBRIGHTNESSLEVEL=0,C_CHECKBOX_Chroma=0,C_CHECKBOX_MusicSparkles=0,C_CHECKBOX_Palette1=1,C_CHECKBOX_Palette2=1,C_CHECKBOX_Palette3=1,C_CHECKBOX_Palette4=0,C_CHECKBOX_Palette5=0,C_CHECKBOX_Palette6=0,C_CHECKBOX_Palette7=0,C_CHECKBOX_Palette8=0,C_SLIDER_SparkleFrequency=0</ColorPalette>
   </ColorPalettes>
   <EffectDB>
+    <Effect>E_CHECKBOX_Fan_Blend_Edges=1,E_CHECKBOX_Fan_Reverse=0,E_CHECKBOX_Fan_Scale=1,E_NOTEBOOK_Fan=Position,E_SLIDER_Fan_Accel=0,E_SLIDER_Fan_Blade_Angle=90,E_SLIDER_Fan_Blade_Width=50,E_SLIDER_Fan_CenterY=50,E_SLIDER_Fan_Duration=80,E_SLIDER_Fan_Element_Width=100,E_SLIDER_Fan_Num_Blades=3,E_SLIDER_Fan_Num_Elements=1,E_SLIDER_Fan_Revolutions=720,E_SLIDER_Fan_Start_Angle=17,E_SLIDER_Fan_Start_Radius=0,E_VALUECURVE_Fan_CenterX=Active=TRUE|Id=ID_VALUECURVE_Fan_CenterX|Type=Ramp|Min=0.00|Max=100.00|P1=16.00|P2=79.00|RV=TRUE|,E_VALUECURVE_Fan_End_Radius=Active=TRUE|Id=ID_VALUECURVE_Fan_End_Radius|Type=Ramp|Min=0.00|Max=2500.00|P1=19.00|P2=2196.00|RV=TRUE|,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+    <Effect>E_CHECKBOX_Chase_Group_All=0,E_CHOICE_Chase_Type1=Static From Middle,E_CHOICE_Fade_Type=None,E_CHOICE_SingleStrand_Colors=Palette,E_CHOICE_SingleStrand_FX=Two Dots,E_CHOICE_SingleStrand_FX_Palette=* Colors 1&amp;amp;2,E_CHOICE_Skips_Direction=Left,E_NOTEBOOK_SSEFFECT_TYPE=Chase,E_SLIDER_Color_Mix1=9,E_SLIDER_FX_Intensity=127,E_SLIDER_FX_Speed=167,E_SLIDER_Number_Chases=13,E_SLIDER_Skips_Advance=0,E_SLIDER_Skips_BandSize=1,E_SLIDER_Skips_SkipSize=1,E_SLIDER_Skips_StartPos=1,E_TEXTCTRL_Chase_Offset=0.0,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
     <Effect>E_CHECKBOX_Chase_Group_All=0,E_CHOICE_Chase_Type1=Left-Right,E_CHOICE_Fade_Type=None,E_CHOICE_SingleStrand_Colors=Palette,E_CHOICE_SingleStrand_FX=Washing Machine,E_CHOICE_SingleStrand_FX_Palette=* Colors 1&amp;amp;2,E_CHOICE_SingleStrand_TimingTrack=,E_CHOICE_Skips_Direction=Left,E_NOTEBOOK_SSEFFECT_TYPE=FX,E_SLIDER_Color_Mix1=10,E_SLIDER_FX_Intensity=78,E_SLIDER_FX_Speed=33,E_SLIDER_Number_Chases=1,E_SLIDER_Skips_Advance=0,E_SLIDER_Skips_BandSize=1,E_SLIDER_Skips_SkipSize=1,E_SLIDER_Skips_StartPos=1,E_TEXTCTRL_Chase_Offset=0.0,E_TEXTCTRL_Chase_Rotations=1.0,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
     <Effect>B_CHOICE_BufferStyle=Overlay - Scaled,E_CHECKBOX_Chase_Group_All=0,E_CHOICE_Chase_Type1=Right-Left,E_CHOICE_Fade_Type=None,E_CHOICE_SingleStrand_Colors=Palette,E_CHOICE_SingleStrand_FX=Washing Machine,E_CHOICE_SingleStrand_FX_Palette=* Colors 1&amp;amp;2,E_CHOICE_SingleStrand_TimingTrack=,E_CHOICE_Skips_Direction=Left,E_NOTEBOOK_SSEFFECT_TYPE=Chase,E_SLIDER_Color_Mix1=2,E_SLIDER_FX_Intensity=78,E_SLIDER_FX_Speed=33,E_SLIDER_Number_Chases=7,E_SLIDER_Skips_Advance=0,E_SLIDER_Skips_BandSize=1,E_SLIDER_Skips_SkipSize=1,E_SLIDER_Skips_StartPos=1,E_TEXTCTRL_Chase_Offset=0.0,E_TEXTCTRL_Chase_Rotations=0.1,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
     <Effect>B_CHOICE_BufferStyle=Overlay - Scaled,E_CHECKBOX_Chase_Group_All=0,E_CHOICE_Chase_Type1=Left-Right,E_CHOICE_Fade_Type=None,E_CHOICE_SingleStrand_Colors=Palette,E_CHOICE_SingleStrand_FX=Washing Machine,E_CHOICE_SingleStrand_FX_Palette=* Colors 1&amp;amp;2,E_CHOICE_SingleStrand_TimingTrack=,E_CHOICE_Skips_Direction=Left,E_NOTEBOOK_SSEFFECT_TYPE=Chase,E_SLIDER_Color_Mix1=2,E_SLIDER_FX_Intensity=78,E_SLIDER_FX_Speed=33,E_SLIDER_Number_Chases=7,E_SLIDER_Skips_Advance=0,E_SLIDER_Skips_BandSize=1,E_SLIDER_Skips_SkipSize=1,E_SLIDER_Skips_StartPos=1,E_TEXTCTRL_Chase_Offset=0.0,E_TEXTCTRL_Chase_Rotations=0.1,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
     <Effect>E_CHECKBOX_Bars_3D=0,E_CHECKBOX_Bars_Gradient=0,E_CHECKBOX_Bars_Highlight=0,E_CHECKBOX_Bars_UseFirstColorForHighlight=0,E_CHOICE_Bars_Direction=Right,E_SLIDER_Bars_BarCount=1,E_TEXTCTRL_Bars_Cycles=0.6,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
     <Effect>E_CHECKBOX_Bars_3D=0,E_CHECKBOX_Bars_Gradient=0,E_CHECKBOX_Bars_Highlight=0,E_CHECKBOX_Bars_UseFirstColorForHighlight=0,E_CHOICE_Bars_Direction=Left,E_SLIDER_Bars_BarCount=1,E_TEXTCTRL_Bars_Cycles=0.6,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
     <Effect>E_CHECKBOX_Fan_Blend_Edges=1,E_CHECKBOX_Fan_Reverse=0,E_CHECKBOX_Fan_Scale=1,E_NOTEBOOK_Fan=Position,E_SLIDER_Fan_Accel=0,E_SLIDER_Fan_Blade_Angle=90,E_SLIDER_Fan_Blade_Width=50,E_SLIDER_Fan_CenterY=50,E_SLIDER_Fan_Duration=80,E_SLIDER_Fan_Element_Width=100,E_SLIDER_Fan_End_Radius=50,E_SLIDER_Fan_Num_Blades=3,E_SLIDER_Fan_Num_Elements=1,E_SLIDER_Fan_Revolutions=720,E_SLIDER_Fan_Start_Angle=0,E_SLIDER_Fan_Start_Radius=1,E_VALUECURVE_Fan_CenterX=Active=TRUE|Id=ID_VALUECURVE_Fan_CenterX|Type=Ramp|Min=0.00|Max=100.00|P1=67.00|P2=33.00|RV=TRUE|,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
+    <Effect>E_CHECKBOX_Chase_Group_All=0,E_CHOICE_Chase_Type1=Left-Right,E_CHOICE_Fade_Type=None,E_CHOICE_SingleStrand_Colors=Palette,E_CHOICE_SingleStrand_FX=Two Dots,E_CHOICE_SingleStrand_FX_Palette=* Colors 1&amp;amp;2,E_CHOICE_SingleStrand_TimingTrack=,E_CHOICE_Skips_Direction=Left,E_NOTEBOOK_SSEFFECT_TYPE=Chase,E_SLIDER_Color_Mix1=9,E_SLIDER_FX_Intensity=127,E_SLIDER_FX_Speed=167,E_SLIDER_Number_Chases=13,E_SLIDER_Skips_Advance=0,E_SLIDER_Skips_BandSize=1,E_SLIDER_Skips_SkipSize=1,E_SLIDER_Skips_StartPos=1,E_TEXTCTRL_Chase_Offset=0.0,E_TEXTCTRL_Chase_Rotations=0.5,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
     <Effect>E_CHOICE_Butterfly_Colors=Palette,E_CHOICE_Butterfly_Direction=Normal,E_SLIDER_Butterfly_Chunks=1,E_SLIDER_Butterfly_Skip=2,E_SLIDER_Butterfly_Speed=10,E_SLIDER_Butterfly_Style=1,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0,T_TEXTCTRL_Fadeout=0.07</Effect>
+    <Effect>E_CHECKBOX_Chase_Group_All=0,E_CHOICE_Chase_Type1=Left-Right,E_CHOICE_Fade_Type=None,E_CHOICE_SingleStrand_Colors=Palette,E_CHOICE_SingleStrand_FX=Two Dots,E_CHOICE_SingleStrand_FX_Palette=* Colors 1&amp;amp;2,E_CHOICE_SingleStrand_TimingTrack=,E_CHOICE_Skips_Direction=Left,E_NOTEBOOK_SSEFFECT_TYPE=FX,E_SLIDER_Color_Mix1=2,E_SLIDER_FX_Intensity=127,E_SLIDER_FX_Speed=167,E_SLIDER_Number_Chases=7,E_SLIDER_Skips_Advance=0,E_SLIDER_Skips_BandSize=1,E_SLIDER_Skips_SkipSize=1,E_SLIDER_Skips_StartPos=1,E_TEXTCTRL_Chase_Offset=0.0,E_TEXTCTRL_Chase_Rotations=0.1,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0</Effect>
     <Effect>B_CHOICE_BufferStyle=Overlay - Centered,E_CHECKBOX_Pinwheel_Rotation=1,E_CHOICE_Pinwheel_3D=None,E_CHOICE_Pinwheel_Style=New Render Method,E_SLIDER_PinwheelXC=0,E_SLIDER_PinwheelYC=0,E_SLIDER_Pinwheel_ArmSize=132,E_SLIDER_Pinwheel_Arms=5,E_SLIDER_Pinwheel_Offset=0,E_SLIDER_Pinwheel_Speed=3,E_SLIDER_Pinwheel_Thickness=26,E_SLIDER_Pinwheel_Twist=100,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0,T_TEXTCTRL_Fadeout=0.25</Effect>
+    <Effect>B_CHOICE_BufferStyle=Overlay - Centered,E_CHECKBOX_Fan_Blend_Edges=1,E_CHECKBOX_Fan_Reverse=0,E_CHECKBOX_Fan_Scale=1,E_NOTEBOOK_Fan=Position,E_SLIDER_Fan_Accel=0,E_SLIDER_Fan_Blade_Angle=90,E_SLIDER_Fan_Blade_Width=50,E_SLIDER_Fan_CenterY=50,E_SLIDER_Fan_Duration=80,E_SLIDER_Fan_Element_Width=100,E_SLIDER_Fan_Num_Blades=3,E_SLIDER_Fan_Num_Elements=1,E_SLIDER_Fan_Revolutions=120,E_SLIDER_Fan_Start_Angle=17,E_SLIDER_Fan_Start_Radius=0,E_VALUECURVE_Fan_CenterX=Active=TRUE|Id=ID_VALUECURVE_Fan_CenterX|Type=Ramp|Min=0.00|Max=100.00|P1=16.00|P2=79.00|RV=TRUE|,E_VALUECURVE_Fan_End_Radius=Active=TRUE|Id=ID_VALUECURVE_Fan_End_Radius|Type=Ramp|Min=0.00|Max=2500.00|P1=19.00|P2=2196.00|RV=TRUE|,T_CHECKBOX_Canvas=0,T_CHECKBOX_LayerMorph=0,T_CHOICE_LayerMethod=Normal,T_SLIDER_EffectLayerMix=0,T_TEXTCTRL_Fadeout=0.25</Effect>
   </EffectDB>
   <SequenceMedia />
   <DataLayers>
@@ -120,7 +127,6 @@
   <ElementEffects>
     <Element type="timing" name="New Timing">
       <EffectLayer>
-        <Effect label="" startTime="0" endTime="0" />
         <Effect label="Intro" startTime="0" endTime="7475" />
         <Effect label="" startTime="7475" endTime="7500" />
         <Effect label="Snow on the ground" startTime="7500" endTime="13300" />
@@ -589,26 +595,38 @@
       </EffectLayer>
     </Element>
     <Element type="model" name="All-Pixles">
-      <EffectLayer />
+      <EffectLayer>
+        <Effect ref="0" name="Fan" startTime="31550" endTime="34800" palette="0" />
+        <Effect ref="1" name="SingleStrand" id="1" startTime="38125" endTime="39350" palette="1" />
+      </EffectLayer>
     </Element>
     <Element type="model" name="Arch-1">
       <EffectLayer>
-        <Effect ref="0" name="SingleStrand" startTime="300" endTime="725" palette="0" />
-        <Effect ref="1" name="SingleStrand" id="1" startTime="21675" endTime="22075" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="2" startTime="22075" endTime="22500" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="3" startTime="22500" endTime="22900" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="4" startTime="22900" endTime="23325" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="5" startTime="23325" endTime="23725" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="6" startTime="23725" endTime="24150" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="7" startTime="24150" endTime="24550" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="8" startTime="24550" endTime="24975" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="9" startTime="24975" endTime="25375" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="10" startTime="25375" endTime="25775" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="11" startTime="25775" endTime="26200" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="12" startTime="26200" endTime="26600" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="13" startTime="26600" endTime="27025" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="14" startTime="27025" endTime="27425" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="15" startTime="27425" endTime="27850" palette="1" />
+        <Effect ref="2" name="SingleStrand" startTime="300" endTime="725" palette="0" />
+        <Effect ref="3" name="SingleStrand" id="1" startTime="21675" endTime="22075" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="2" startTime="22075" endTime="22500" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="3" startTime="22500" endTime="22900" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="4" startTime="22900" endTime="23325" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="5" startTime="23325" endTime="23725" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="6" startTime="23725" endTime="24150" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="7" startTime="24150" endTime="24550" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="8" startTime="24550" endTime="24975" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="9" startTime="24975" endTime="25375" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="10" startTime="25375" endTime="25775" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="11" startTime="25775" endTime="26200" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="12" startTime="26200" endTime="26600" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="13" startTime="26600" endTime="27025" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="14" startTime="27025" endTime="27425" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="15" startTime="27425" endTime="27850" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="16" startTime="27850" endTime="28250" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="17" startTime="28250" endTime="28675" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="18" startTime="28675" endTime="29075" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="19" startTime="29075" endTime="29475" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="20" startTime="29475" endTime="29900" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="21" startTime="29900" endTime="30300" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="22" startTime="30300" endTime="30725" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="23" startTime="30725" endTime="31125" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="24" startTime="31125" endTime="31550" palette="2" />
       </EffectLayer>
     </Element>
     <Element type="model" name="Arch-1-1-large">
@@ -622,22 +640,31 @@
     </Element>
     <Element type="model" name="Arch-2">
       <EffectLayer>
-        <Effect ref="0" name="SingleStrand" startTime="725" endTime="1150" palette="0" />
-        <Effect ref="2" name="SingleStrand" id="1" startTime="21675" endTime="22075" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="2" startTime="22075" endTime="22500" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="3" startTime="22500" endTime="22900" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="4" startTime="22900" endTime="23325" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="5" startTime="23325" endTime="23725" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="6" startTime="23725" endTime="24150" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="7" startTime="24150" endTime="24550" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="8" startTime="24550" endTime="24975" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="9" startTime="24975" endTime="25375" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="10" startTime="25375" endTime="25775" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="11" startTime="25775" endTime="26200" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="12" startTime="26200" endTime="26600" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="13" startTime="26600" endTime="27025" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="14" startTime="27025" endTime="27425" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="15" startTime="27425" endTime="27850" palette="1" />
+        <Effect ref="2" name="SingleStrand" startTime="725" endTime="1150" palette="0" />
+        <Effect ref="4" name="SingleStrand" id="1" startTime="21675" endTime="22075" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="2" startTime="22075" endTime="22500" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="3" startTime="22500" endTime="22900" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="4" startTime="22900" endTime="23325" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="5" startTime="23325" endTime="23725" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="6" startTime="23725" endTime="24150" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="7" startTime="24150" endTime="24550" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="8" startTime="24550" endTime="24975" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="9" startTime="24975" endTime="25375" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="10" startTime="25375" endTime="25775" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="11" startTime="25775" endTime="26200" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="12" startTime="26200" endTime="26600" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="13" startTime="26600" endTime="27025" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="14" startTime="27025" endTime="27425" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="15" startTime="27425" endTime="27850" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="16" startTime="27850" endTime="28250" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="17" startTime="28250" endTime="28675" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="18" startTime="28675" endTime="29075" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="19" startTime="29075" endTime="29475" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="20" startTime="29475" endTime="29900" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="21" startTime="29900" endTime="30300" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="22" startTime="30300" endTime="30725" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="23" startTime="30725" endTime="31125" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="24" startTime="31125" endTime="31550" palette="2" />
       </EffectLayer>
     </Element>
     <Element type="model" name="Arch-2-1-large">
@@ -651,22 +678,31 @@
     </Element>
     <Element type="model" name="Arch-3">
       <EffectLayer>
-        <Effect ref="0" name="SingleStrand" startTime="1125" endTime="1550" palette="0" />
-        <Effect ref="1" name="SingleStrand" id="1" startTime="21675" endTime="22075" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="2" startTime="22075" endTime="22500" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="3" startTime="22500" endTime="22900" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="4" startTime="22900" endTime="23325" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="5" startTime="23325" endTime="23725" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="6" startTime="23725" endTime="24150" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="7" startTime="24150" endTime="24550" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="8" startTime="24550" endTime="24975" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="9" startTime="24975" endTime="25375" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="10" startTime="25375" endTime="25775" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="11" startTime="25775" endTime="26200" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="12" startTime="26200" endTime="26600" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="13" startTime="26600" endTime="27025" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="14" startTime="27025" endTime="27425" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="15" startTime="27425" endTime="27850" palette="1" />
+        <Effect ref="2" name="SingleStrand" startTime="1125" endTime="1550" palette="0" />
+        <Effect ref="3" name="SingleStrand" id="1" startTime="21675" endTime="22075" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="2" startTime="22075" endTime="22500" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="3" startTime="22500" endTime="22900" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="4" startTime="22900" endTime="23325" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="5" startTime="23325" endTime="23725" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="6" startTime="23725" endTime="24150" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="7" startTime="24150" endTime="24550" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="8" startTime="24550" endTime="24975" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="9" startTime="24975" endTime="25375" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="10" startTime="25375" endTime="25775" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="11" startTime="25775" endTime="26200" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="12" startTime="26200" endTime="26600" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="13" startTime="26600" endTime="27025" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="14" startTime="27025" endTime="27425" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="15" startTime="27425" endTime="27850" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="16" startTime="27850" endTime="28250" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="17" startTime="28250" endTime="28675" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="18" startTime="28675" endTime="29075" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="19" startTime="29075" endTime="29475" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="20" startTime="29475" endTime="29900" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="21" startTime="29900" endTime="30300" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="22" startTime="30300" endTime="30725" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="23" startTime="30725" endTime="31125" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="24" startTime="31125" endTime="31550" palette="2" />
       </EffectLayer>
     </Element>
     <Element type="model" name="Arch-3-1-large">
@@ -680,22 +716,31 @@
     </Element>
     <Element type="model" name="Arch-4">
       <EffectLayer>
-        <Effect ref="0" name="SingleStrand" startTime="1550" endTime="1975" palette="0" />
-        <Effect ref="2" name="SingleStrand" id="1" startTime="21675" endTime="22075" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="2" startTime="22075" endTime="22500" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="3" startTime="22500" endTime="22900" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="4" startTime="22900" endTime="23325" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="5" startTime="23325" endTime="23725" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="6" startTime="23725" endTime="24150" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="7" startTime="24150" endTime="24550" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="8" startTime="24550" endTime="24975" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="9" startTime="24975" endTime="25375" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="10" startTime="25375" endTime="25775" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="11" startTime="25775" endTime="26200" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="12" startTime="26200" endTime="26600" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="13" startTime="26600" endTime="27025" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="14" startTime="27025" endTime="27425" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="15" startTime="27425" endTime="27850" palette="1" />
+        <Effect ref="2" name="SingleStrand" startTime="1550" endTime="1975" palette="0" />
+        <Effect ref="4" name="SingleStrand" id="1" startTime="21675" endTime="22075" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="2" startTime="22075" endTime="22500" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="3" startTime="22500" endTime="22900" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="4" startTime="22900" endTime="23325" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="5" startTime="23325" endTime="23725" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="6" startTime="23725" endTime="24150" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="7" startTime="24150" endTime="24550" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="8" startTime="24550" endTime="24975" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="9" startTime="24975" endTime="25375" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="10" startTime="25375" endTime="25775" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="11" startTime="25775" endTime="26200" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="12" startTime="26200" endTime="26600" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="13" startTime="26600" endTime="27025" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="14" startTime="27025" endTime="27425" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="15" startTime="27425" endTime="27850" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="16" startTime="27850" endTime="28250" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="17" startTime="28250" endTime="28675" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="18" startTime="28675" endTime="29075" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="19" startTime="29075" endTime="29475" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="20" startTime="29475" endTime="29900" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="21" startTime="29900" endTime="30300" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="22" startTime="30300" endTime="30725" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="23" startTime="30725" endTime="31125" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="24" startTime="31125" endTime="31550" palette="2" />
       </EffectLayer>
     </Element>
     <Element type="model" name="Arch-4-1-large">
@@ -709,22 +754,31 @@
     </Element>
     <Element type="model" name="Arch-5">
       <EffectLayer>
-        <Effect ref="0" name="SingleStrand" startTime="1950" endTime="2375" palette="0" />
-        <Effect ref="1" name="SingleStrand" id="1" startTime="21675" endTime="22075" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="2" startTime="22075" endTime="22500" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="3" startTime="22500" endTime="22900" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="4" startTime="22900" endTime="23325" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="5" startTime="23325" endTime="23725" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="6" startTime="23725" endTime="24150" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="7" startTime="24150" endTime="24550" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="8" startTime="24550" endTime="24975" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="9" startTime="24975" endTime="25375" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="10" startTime="25375" endTime="25775" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="11" startTime="25775" endTime="26200" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="12" startTime="26200" endTime="26600" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="13" startTime="26600" endTime="27025" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="14" startTime="27025" endTime="27425" palette="1" />
-        <Effect ref="1" name="SingleStrand" id="15" startTime="27425" endTime="27850" palette="1" />
+        <Effect ref="2" name="SingleStrand" startTime="1950" endTime="2375" palette="0" />
+        <Effect ref="3" name="SingleStrand" id="1" startTime="21675" endTime="22075" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="2" startTime="22075" endTime="22500" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="3" startTime="22500" endTime="22900" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="4" startTime="22900" endTime="23325" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="5" startTime="23325" endTime="23725" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="6" startTime="23725" endTime="24150" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="7" startTime="24150" endTime="24550" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="8" startTime="24550" endTime="24975" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="9" startTime="24975" endTime="25375" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="10" startTime="25375" endTime="25775" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="11" startTime="25775" endTime="26200" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="12" startTime="26200" endTime="26600" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="13" startTime="26600" endTime="27025" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="14" startTime="27025" endTime="27425" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="15" startTime="27425" endTime="27850" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="16" startTime="27850" endTime="28250" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="17" startTime="28250" endTime="28675" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="18" startTime="28675" endTime="29075" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="19" startTime="29075" endTime="29475" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="20" startTime="29475" endTime="29900" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="21" startTime="29900" endTime="30300" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="22" startTime="30300" endTime="30725" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="23" startTime="30725" endTime="31125" palette="2" />
+        <Effect ref="3" name="SingleStrand" id="24" startTime="31125" endTime="31550" palette="2" />
       </EffectLayer>
     </Element>
     <Element type="model" name="Arch-5-1-large">
@@ -738,22 +792,31 @@
     </Element>
     <Element type="model" name="Arch-6">
       <EffectLayer>
-        <Effect ref="0" name="SingleStrand" startTime="2350" endTime="2775" palette="0" />
-        <Effect ref="2" name="SingleStrand" id="1" startTime="21675" endTime="22075" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="2" startTime="22075" endTime="22500" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="3" startTime="22500" endTime="22900" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="4" startTime="22900" endTime="23325" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="5" startTime="23325" endTime="23725" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="6" startTime="23725" endTime="24150" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="7" startTime="24150" endTime="24550" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="8" startTime="24550" endTime="24975" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="9" startTime="24975" endTime="25375" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="10" startTime="25375" endTime="25775" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="11" startTime="25775" endTime="26200" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="12" startTime="26200" endTime="26600" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="13" startTime="26600" endTime="27025" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="14" startTime="27025" endTime="27425" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="15" startTime="27425" endTime="27850" palette="1" />
+        <Effect ref="2" name="SingleStrand" startTime="2350" endTime="2775" palette="0" />
+        <Effect ref="4" name="SingleStrand" id="1" startTime="21675" endTime="22075" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="2" startTime="22075" endTime="22500" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="3" startTime="22500" endTime="22900" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="4" startTime="22900" endTime="23325" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="5" startTime="23325" endTime="23725" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="6" startTime="23725" endTime="24150" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="7" startTime="24150" endTime="24550" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="8" startTime="24550" endTime="24975" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="9" startTime="24975" endTime="25375" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="10" startTime="25375" endTime="25775" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="11" startTime="25775" endTime="26200" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="12" startTime="26200" endTime="26600" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="13" startTime="26600" endTime="27025" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="14" startTime="27025" endTime="27425" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="15" startTime="27425" endTime="27850" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="16" startTime="27850" endTime="28250" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="17" startTime="28250" endTime="28675" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="18" startTime="28675" endTime="29075" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="19" startTime="29075" endTime="29475" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="20" startTime="29475" endTime="29900" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="21" startTime="29900" endTime="30300" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="22" startTime="30300" endTime="30725" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="23" startTime="30725" endTime="31125" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="24" startTime="31125" endTime="31550" palette="2" />
       </EffectLayer>
     </Element>
     <Element type="model" name="Arch-6-1-large">
@@ -767,13 +830,14 @@
     </Element>
     <Element type="model" name="Arch-All">
       <EffectLayer>
-        <Effect ref="3" name="Bars" startTime="7300" endTime="8900" palette="2" />
-        <Effect ref="4" name="Bars" id="1" startTime="8925" endTime="10550" palette="2" />
-        <Effect ref="3" name="Bars" id="2" startTime="10575" endTime="13050" palette="2" />
-        <Effect ref="5" name="Fan" id="3" startTime="13050" endTime="15925" palette="2" />
-        <Effect ref="3" name="Bars" id="4" startTime="15925" endTime="17575" palette="1" />
-        <Effect ref="4" name="Bars" id="5" startTime="17575" endTime="19625" palette="1" />
-        <Effect ref="5" name="Fan" id="6" startTime="19625" endTime="21675" palette="1" />
+        <Effect ref="5" name="Bars" startTime="7700" endTime="8900" palette="3" />
+        <Effect ref="6" name="Bars" id="1" startTime="8925" endTime="10550" palette="3" />
+        <Effect ref="5" name="Bars" id="2" startTime="10575" endTime="13050" palette="3" />
+        <Effect ref="7" name="Fan" id="3" startTime="13050" endTime="15925" palette="3" />
+        <Effect ref="5" name="Bars" id="4" startTime="15925" endTime="17575" palette="2" />
+        <Effect ref="6" name="Bars" id="5" startTime="17575" endTime="19625" palette="2" />
+        <Effect ref="7" name="Fan" id="6" startTime="19625" endTime="21675" palette="2" />
+        <Effect ref="8" name="SingleStrand" id="7" startTime="34825" endTime="38125" palette="4" />
       </EffectLayer>
     </Element>
     <Element type="model" name="Arch-Large">
@@ -786,184 +850,288 @@
       <EffectLayer />
     </Element>
     <Element type="model" name="Frame-Garage-Door">
-      <EffectLayer />
+      <EffectLayer>
+        <Effect ref="9" name="Butterfly" startTime="41400" endTime="41572" palette="0" />
+        <Effect ref="9" name="Butterfly" id="1" startTime="41572" endTime="41821" palette="0" />
+        <Effect ref="9" name="Butterfly" id="2" startTime="42225" endTime="42397" palette="0" />
+        <Effect ref="9" name="Butterfly" id="3" startTime="42625" endTime="42799" palette="0" />
+        <Effect ref="9" name="Butterfly" id="4" startTime="42799" endTime="43050" palette="0" />
+        <Effect ref="9" name="Butterfly" id="5" startTime="43450" endTime="43624" palette="0" />
+        <Effect ref="9" name="Butterfly" id="6" startTime="44275" endTime="44449" palette="0" />
+        <Effect ref="9" name="Butterfly" id="7" startTime="44449" endTime="44724" palette="0" />
+        <Effect ref="9" name="Butterfly" id="8" startTime="45100" endTime="45272" palette="0" />
+        <Effect ref="9" name="Butterfly" id="9" startTime="45925" endTime="46073" palette="0" />
+        <Effect ref="9" name="Butterfly" id="10" startTime="46073" endTime="46325" palette="0" />
+        <Effect ref="9" name="Butterfly" id="11" startTime="46750" endTime="46922" palette="0" />
+        <Effect ref="9" name="Butterfly" id="12" startTime="47575" endTime="47747" palette="0" />
+        <Effect ref="9" name="Butterfly" id="13" startTime="47747" endTime="47999" palette="0" />
+        <Effect ref="9" name="Butterfly" id="14" startTime="48375" endTime="48549" palette="0" />
+        <Effect ref="9" name="Butterfly" id="15" startTime="49200" endTime="49374" palette="0" />
+        <Effect ref="9" name="Butterfly" id="16" startTime="49374" endTime="49649" palette="0" />
+        <Effect ref="9" name="Butterfly" id="17" startTime="50025" endTime="50199" palette="0" />
+        <Effect ref="9" name="Butterfly" id="18" startTime="50850" endTime="51024" palette="0" />
+        <Effect ref="9" name="Butterfly" id="19" startTime="51024" endTime="51275" palette="0" />
+        <Effect ref="9" name="Butterfly" id="20" startTime="51675" endTime="51847" palette="0" />
+        <Effect ref="9" name="Butterfly" id="21" startTime="52500" endTime="52672" palette="0" />
+        <Effect ref="9" name="Butterfly" id="22" startTime="52672" endTime="52921" palette="0" />
+        <Effect ref="9" name="Butterfly" id="23" startTime="53325" endTime="53497" palette="0" />
+        <Effect ref="9" name="Butterfly" id="24" startTime="53725" endTime="53899" palette="0" />
+        <Effect ref="9" name="Butterfly" id="25" startTime="53899" endTime="54150" palette="0" />
+        <Effect ref="9" name="Butterfly" id="26" startTime="54550" endTime="54724" palette="0" />
+        <Effect ref="9" name="Butterfly" id="27" startTime="55375" endTime="55547" palette="0" />
+        <Effect ref="9" name="Butterfly" id="28" startTime="55547" endTime="55796" palette="0" />
+        <Effect ref="9" name="Butterfly" id="29" startTime="56200" endTime="56372" palette="0" />
+        <Effect ref="9" name="Butterfly" id="30" startTime="57025" endTime="57173" palette="0" />
+        <Effect ref="9" name="Butterfly" id="31" startTime="57173" endTime="57425" palette="0" />
+        <Effect ref="9" name="Butterfly" id="32" startTime="57850" endTime="58022" palette="0" />
+        <Effect ref="9" name="Butterfly" id="33" startTime="58650" endTime="58824" palette="0" />
+        <Effect ref="9" name="Butterfly" id="34" startTime="58824" endTime="59099" palette="0" />
+        <Effect ref="9" name="Butterfly" id="35" startTime="59475" endTime="59649" palette="0" />
+        <Effect ref="9" name="Butterfly" id="36" startTime="60300" endTime="60474" palette="0" />
+        <Effect ref="9" name="Butterfly" id="37" startTime="60474" endTime="60749" palette="0" />
+        <Effect ref="9" name="Butterfly" id="38" startTime="61125" endTime="61299" palette="0" />
+        <Effect ref="9" name="Butterfly" id="39" startTime="61950" endTime="62098" palette="0" />
+        <Effect ref="9" name="Butterfly" id="40" startTime="62098" endTime="62350" palette="0" />
+        <Effect ref="9" name="Butterfly" id="41" startTime="62775" endTime="62947" palette="0" />
+        <Effect ref="9" name="Butterfly" id="42" startTime="63600" endTime="63772" palette="0" />
+        <Effect ref="9" name="Butterfly" id="43" startTime="63772" endTime="64021" palette="0" />
+        <Effect ref="9" name="Butterfly" id="44" startTime="64425" endTime="64597" palette="0" />
+        <Effect ref="9" name="Butterfly" id="45" startTime="64825" endTime="64973" palette="0" />
+        <Effect ref="9" name="Butterfly" id="46" startTime="64973" endTime="65225" palette="0" />
+        <Effect ref="9" name="Butterfly" id="47" startTime="65650" endTime="65822" palette="0" />
+        <Effect ref="9" name="Butterfly" id="48" startTime="66475" endTime="66647" palette="0" />
+        <Effect ref="9" name="Butterfly" id="49" startTime="66647" endTime="66896" palette="0" />
+        <Effect ref="9" name="Butterfly" id="50" startTime="67300" endTime="67472" palette="0" />
+        <Effect ref="9" name="Butterfly" id="51" startTime="68125" endTime="68273" palette="0" />
+        <Effect ref="9" name="Butterfly" id="52" startTime="68273" endTime="68525" palette="0" />
+        <Effect ref="9" name="Butterfly" id="53" startTime="68925" endTime="69099" palette="0" />
+        <Effect ref="9" name="Butterfly" id="54" startTime="69750" endTime="69924" palette="0" />
+        <Effect ref="9" name="Butterfly" id="55" startTime="69924" endTime="70199" palette="0" />
+        <Effect ref="9" name="Butterfly" id="56" startTime="70575" endTime="70749" palette="0" />
+        <Effect ref="9" name="Butterfly" id="57" startTime="71400" endTime="71572" palette="0" />
+        <Effect ref="9" name="Butterfly" id="58" startTime="71572" endTime="71821" palette="0" />
+        <Effect ref="9" name="Butterfly" id="59" startTime="72225" endTime="72397" palette="0" />
+        <Effect ref="9" name="Butterfly" id="60" startTime="73050" endTime="73198" palette="0" />
+        <Effect ref="9" name="Butterfly" id="61" startTime="73198" endTime="73450" palette="0" />
+        <Effect ref="9" name="Butterfly" id="62" startTime="73875" endTime="74047" palette="0" />
+        <Effect ref="9" name="Butterfly" id="63" startTime="74700" endTime="74872" palette="0" />
+        <Effect ref="9" name="Butterfly" id="64" startTime="74872" endTime="75124" palette="0" />
+        <Effect ref="9" name="Butterfly" id="65" startTime="75500" endTime="75674" palette="0" />
+        <Effect ref="9" name="Butterfly" id="66" startTime="75925" endTime="76073" palette="0" />
+        <Effect ref="9" name="Butterfly" id="67" startTime="76073" endTime="76325" palette="0" />
+        <Effect ref="9" name="Butterfly" id="68" startTime="76750" endTime="76922" palette="0" />
+        <Effect ref="9" name="Butterfly" id="69" startTime="77575" endTime="77747" palette="0" />
+        <Effect ref="9" name="Butterfly" id="70" startTime="77747" endTime="77999" palette="0" />
+        <Effect ref="9" name="Butterfly" id="71" startTime="78375" endTime="78549" palette="0" />
+        <Effect ref="9" name="Butterfly" id="72" startTime="79200" endTime="79374" palette="0" />
+        <Effect ref="9" name="Butterfly" id="73" startTime="79374" endTime="79625" palette="0" />
+        <Effect ref="9" name="Butterfly" id="74" startTime="80025" endTime="80199" palette="0" />
+        <Effect ref="9" name="Butterfly" id="75" startTime="80850" endTime="81024" palette="0" />
+        <Effect ref="9" name="Butterfly" id="76" startTime="81024" endTime="81299" palette="0" />
+        <Effect ref="9" name="Butterfly" id="77" startTime="81675" endTime="81847" palette="0" />
+      </EffectLayer>
     </Element>
     <Element type="model" name="Frame-House-Door">
-      <EffectLayer />
+      <EffectLayer>
+        <Effect ref="9" name="Butterfly" startTime="41400" endTime="41572" palette="0" />
+        <Effect ref="9" name="Butterfly" id="1" startTime="41572" endTime="41821" palette="0" />
+        <Effect ref="9" name="Butterfly" id="2" startTime="42225" endTime="42397" palette="0" />
+        <Effect ref="9" name="Butterfly" id="3" startTime="42625" endTime="42799" palette="0" />
+        <Effect ref="9" name="Butterfly" id="4" startTime="42799" endTime="43050" palette="0" />
+        <Effect ref="9" name="Butterfly" id="5" startTime="43450" endTime="43624" palette="0" />
+        <Effect ref="9" name="Butterfly" id="6" startTime="44275" endTime="44449" palette="0" />
+        <Effect ref="9" name="Butterfly" id="7" startTime="44449" endTime="44724" palette="0" />
+        <Effect ref="9" name="Butterfly" id="8" startTime="45100" endTime="45272" palette="0" />
+        <Effect ref="9" name="Butterfly" id="9" startTime="45925" endTime="46073" palette="0" />
+        <Effect ref="9" name="Butterfly" id="10" startTime="46073" endTime="46325" palette="0" />
+        <Effect ref="9" name="Butterfly" id="11" startTime="46750" endTime="46922" palette="0" />
+        <Effect ref="9" name="Butterfly" id="12" startTime="47575" endTime="47747" palette="0" />
+        <Effect ref="9" name="Butterfly" id="13" startTime="47747" endTime="47999" palette="0" />
+        <Effect ref="9" name="Butterfly" id="14" startTime="48375" endTime="48549" palette="0" />
+        <Effect ref="9" name="Butterfly" id="15" startTime="49200" endTime="49374" palette="0" />
+        <Effect ref="9" name="Butterfly" id="16" startTime="49374" endTime="49649" palette="0" />
+        <Effect ref="9" name="Butterfly" id="17" startTime="50025" endTime="50199" palette="0" />
+        <Effect ref="9" name="Butterfly" id="18" startTime="50850" endTime="51024" palette="0" />
+        <Effect ref="9" name="Butterfly" id="19" startTime="51024" endTime="51275" palette="0" />
+        <Effect ref="9" name="Butterfly" id="20" startTime="51675" endTime="51847" palette="0" />
+        <Effect ref="9" name="Butterfly" id="21" startTime="52500" endTime="52672" palette="0" />
+        <Effect ref="9" name="Butterfly" id="22" startTime="52672" endTime="52921" palette="0" />
+        <Effect ref="9" name="Butterfly" id="23" startTime="53325" endTime="53497" palette="0" />
+        <Effect ref="9" name="Butterfly" id="24" startTime="53725" endTime="53899" palette="0" />
+        <Effect ref="9" name="Butterfly" id="25" startTime="53899" endTime="54150" palette="0" />
+        <Effect ref="9" name="Butterfly" id="26" startTime="54550" endTime="54724" palette="0" />
+        <Effect ref="9" name="Butterfly" id="27" startTime="55375" endTime="55547" palette="0" />
+        <Effect ref="9" name="Butterfly" id="28" startTime="55547" endTime="55796" palette="0" />
+        <Effect ref="9" name="Butterfly" id="29" startTime="56200" endTime="56372" palette="0" />
+        <Effect ref="9" name="Butterfly" id="30" startTime="57025" endTime="57173" palette="0" />
+        <Effect ref="9" name="Butterfly" id="31" startTime="57173" endTime="57425" palette="0" />
+        <Effect ref="9" name="Butterfly" id="32" startTime="57850" endTime="58022" palette="0" />
+        <Effect ref="9" name="Butterfly" id="33" startTime="58650" endTime="58824" palette="0" />
+        <Effect ref="9" name="Butterfly" id="34" startTime="58824" endTime="59099" palette="0" />
+        <Effect ref="9" name="Butterfly" id="35" startTime="59475" endTime="59649" palette="0" />
+        <Effect ref="9" name="Butterfly" id="36" startTime="60300" endTime="60474" palette="0" />
+        <Effect ref="9" name="Butterfly" id="37" startTime="60474" endTime="60749" palette="0" />
+        <Effect ref="9" name="Butterfly" id="38" startTime="61125" endTime="61299" palette="0" />
+        <Effect ref="9" name="Butterfly" id="39" startTime="61950" endTime="62098" palette="0" />
+        <Effect ref="9" name="Butterfly" id="40" startTime="62098" endTime="62350" palette="0" />
+        <Effect ref="9" name="Butterfly" id="41" startTime="62775" endTime="62947" palette="0" />
+        <Effect ref="9" name="Butterfly" id="42" startTime="63600" endTime="63772" palette="0" />
+        <Effect ref="9" name="Butterfly" id="43" startTime="63772" endTime="64021" palette="0" />
+        <Effect ref="9" name="Butterfly" id="44" startTime="64425" endTime="64597" palette="0" />
+        <Effect ref="9" name="Butterfly" id="45" startTime="64825" endTime="64973" palette="0" />
+        <Effect ref="9" name="Butterfly" id="46" startTime="64973" endTime="65225" palette="0" />
+        <Effect ref="9" name="Butterfly" id="47" startTime="65650" endTime="65822" palette="0" />
+        <Effect ref="9" name="Butterfly" id="48" startTime="66475" endTime="66647" palette="0" />
+        <Effect ref="9" name="Butterfly" id="49" startTime="66647" endTime="66896" palette="0" />
+        <Effect ref="9" name="Butterfly" id="50" startTime="67300" endTime="67472" palette="0" />
+        <Effect ref="9" name="Butterfly" id="51" startTime="68125" endTime="68273" palette="0" />
+        <Effect ref="9" name="Butterfly" id="52" startTime="68273" endTime="68525" palette="0" />
+        <Effect ref="9" name="Butterfly" id="53" startTime="68925" endTime="69099" palette="0" />
+        <Effect ref="9" name="Butterfly" id="54" startTime="69750" endTime="69924" palette="0" />
+        <Effect ref="9" name="Butterfly" id="55" startTime="69924" endTime="70199" palette="0" />
+        <Effect ref="9" name="Butterfly" id="56" startTime="70575" endTime="70749" palette="0" />
+        <Effect ref="9" name="Butterfly" id="57" startTime="71400" endTime="71572" palette="0" />
+        <Effect ref="9" name="Butterfly" id="58" startTime="71572" endTime="71821" palette="0" />
+        <Effect ref="9" name="Butterfly" id="59" startTime="72225" endTime="72397" palette="0" />
+        <Effect ref="9" name="Butterfly" id="60" startTime="73050" endTime="73198" palette="0" />
+        <Effect ref="9" name="Butterfly" id="61" startTime="73198" endTime="73450" palette="0" />
+        <Effect ref="9" name="Butterfly" id="62" startTime="73875" endTime="74047" palette="0" />
+        <Effect ref="9" name="Butterfly" id="63" startTime="74700" endTime="74872" palette="0" />
+        <Effect ref="9" name="Butterfly" id="64" startTime="74872" endTime="75124" palette="0" />
+        <Effect ref="9" name="Butterfly" id="65" startTime="75500" endTime="75674" palette="0" />
+        <Effect ref="9" name="Butterfly" id="66" startTime="75925" endTime="76073" palette="0" />
+        <Effect ref="9" name="Butterfly" id="67" startTime="76073" endTime="76325" palette="0" />
+        <Effect ref="9" name="Butterfly" id="68" startTime="76750" endTime="76922" palette="0" />
+        <Effect ref="9" name="Butterfly" id="69" startTime="77575" endTime="77747" palette="0" />
+        <Effect ref="9" name="Butterfly" id="70" startTime="77747" endTime="77999" palette="0" />
+        <Effect ref="9" name="Butterfly" id="71" startTime="78375" endTime="78549" palette="0" />
+        <Effect ref="9" name="Butterfly" id="72" startTime="79200" endTime="79374" palette="0" />
+        <Effect ref="9" name="Butterfly" id="73" startTime="79374" endTime="79625" palette="0" />
+        <Effect ref="9" name="Butterfly" id="74" startTime="80025" endTime="80199" palette="0" />
+        <Effect ref="9" name="Butterfly" id="75" startTime="80850" endTime="81024" palette="0" />
+        <Effect ref="9" name="Butterfly" id="76" startTime="81024" endTime="81299" palette="0" />
+        <Effect ref="9" name="Butterfly" id="77" startTime="81675" endTime="81847" palette="0" />
+      </EffectLayer>
     </Element>
     <Element type="model" name="Frame-Window-Bottom-1">
       <EffectLayer />
+      <SubModelEffectLayer name="RightSide">
+        <Effect ref="10" name="SingleStrand" startTime="34825" endTime="38125" palette="0" />
+      </SubModelEffectLayer>
+      <SubModelEffectLayer name="LeftSide">
+        <Effect ref="10" name="SingleStrand" startTime="34825" endTime="38125" palette="0" />
+      </SubModelEffectLayer>
     </Element>
     <Element type="model" name="Frame-Window-Bottom-2">
       <EffectLayer />
+      <SubModelEffectLayer name="RightSide">
+        <Effect ref="10" name="SingleStrand" startTime="34825" endTime="38125" palette="0" />
+      </SubModelEffectLayer>
+      <SubModelEffectLayer name="LeftSide">
+        <Effect ref="10" name="SingleStrand" startTime="34825" endTime="38125" palette="0" />
+      </SubModelEffectLayer>
     </Element>
     <Element type="model" name="Frame-Window-Bottom-3">
       <EffectLayer />
+      <SubModelEffectLayer name="RightSide">
+        <Effect ref="10" name="SingleStrand" startTime="34825" endTime="38125" palette="0" />
+      </SubModelEffectLayer>
+      <SubModelEffectLayer name="LeftSide">
+        <Effect ref="10" name="SingleStrand" startTime="34825" endTime="38125" palette="0" />
+      </SubModelEffectLayer>
     </Element>
     <Element type="model" name="Frame-Window-Bottom-4">
       <EffectLayer />
+      <SubModelEffectLayer name="RightSide">
+        <Effect ref="10" name="SingleStrand" startTime="34825" endTime="38125" palette="0" />
+      </SubModelEffectLayer>
+      <SubModelEffectLayer name="LeftSide">
+        <Effect ref="10" name="SingleStrand" startTime="34825" endTime="38125" palette="0" />
+      </SubModelEffectLayer>
     </Element>
     <Element type="model" name="Frame-Window-Top-1">
       <EffectLayer />
+      <SubModelEffectLayer name="RightSide">
+        <Effect ref="10" name="SingleStrand" startTime="34825" endTime="38125" palette="0" />
+      </SubModelEffectLayer>
+      <SubModelEffectLayer name="LeftSide">
+        <Effect ref="10" name="SingleStrand" startTime="34825" endTime="38125" palette="0" />
+      </SubModelEffectLayer>
     </Element>
     <Element type="model" name="Frame-Window-Top-2">
       <EffectLayer />
+      <SubModelEffectLayer name="RightSide">
+        <Effect ref="10" name="SingleStrand" startTime="34825" endTime="38125" palette="0" />
+      </SubModelEffectLayer>
+      <SubModelEffectLayer name="LeftSide">
+        <Effect ref="10" name="SingleStrand" startTime="34825" endTime="38125" palette="0" />
+      </SubModelEffectLayer>
     </Element>
     <Element type="model" name="Frame-Window-Top-3">
       <EffectLayer />
+      <SubModelEffectLayer name="RightSide">
+        <Effect ref="10" name="SingleStrand" startTime="34825" endTime="38125" palette="0" />
+      </SubModelEffectLayer>
+      <SubModelEffectLayer name="LeftSide">
+        <Effect ref="10" name="SingleStrand" startTime="34825" endTime="38125" palette="0" />
+      </SubModelEffectLayer>
     </Element>
     <Element type="model" name="Frames-All">
       <EffectLayer>
-        <Effect ref="6" name="Butterfly" startTime="2350" endTime="2525" palette="0" />
-        <Effect ref="6" name="Butterfly" id="1" startTime="2525" endTime="2775" palette="0" />
-        <Effect ref="6" name="Butterfly" id="2" startTime="3175" endTime="3350" palette="0" />
-        <Effect ref="6" name="Butterfly" id="3" startTime="4000" endTime="4175" palette="0" />
-        <Effect ref="6" name="Butterfly" id="4" startTime="4175" endTime="4425" palette="0" />
-        <Effect ref="6" name="Butterfly" id="5" startTime="4825" endTime="5000" palette="0" />
-        <Effect ref="6" name="Butterfly" id="6" startTime="5650" endTime="5825" palette="0" />
-        <Effect ref="6" name="Butterfly" id="7" startTime="5825" endTime="6075" palette="0" />
-        <Effect ref="6" name="Butterfly" id="8" startTime="6475" endTime="6650" palette="0" />
-        <Effect ref="6" name="Butterfly" id="9" startTime="7300" endTime="7475" palette="0" />
-        <Effect ref="6" name="Butterfly" id="10" startTime="7475" endTime="7725" palette="0" />
-        <Effect ref="6" name="Butterfly" id="11" startTime="8125" endTime="8300" palette="0" />
-        <Effect ref="6" name="Butterfly" id="12" startTime="8925" endTime="9100" palette="0" />
-        <Effect ref="6" name="Butterfly" id="13" startTime="9100" endTime="9350" palette="0" />
-        <Effect ref="6" name="Butterfly" id="14" startTime="9750" endTime="9925" palette="0" />
-        <Effect ref="6" name="Butterfly" id="15" startTime="10575" endTime="10750" palette="0" />
-        <Effect ref="6" name="Butterfly" id="16" startTime="10750" endTime="11000" palette="0" />
-        <Effect ref="6" name="Butterfly" id="17" startTime="11400" endTime="11575" palette="0" />
-        <Effect ref="6" name="Butterfly" id="18" startTime="12225" endTime="12400" palette="0" />
-        <Effect ref="6" name="Butterfly" id="19" startTime="12400" endTime="12650" palette="0" />
-        <Effect ref="6" name="Butterfly" id="20" startTime="13050" endTime="13225" palette="0" />
-        <Effect ref="6" name="Butterfly" id="21" startTime="13875" endTime="14039" palette="0" />
-        <Effect ref="6" name="Butterfly" id="22" startTime="14039" endTime="14275" palette="0" />
-        <Effect ref="6" name="Butterfly" id="23" startTime="14700" endTime="14864" palette="0" />
-        <Effect ref="6" name="Butterfly" id="24" startTime="15500" endTime="15674" palette="0" />
-        <Effect ref="6" name="Butterfly" id="25" startTime="15674" endTime="15925" palette="0" />
-        <Effect ref="6" name="Butterfly" id="26" startTime="16325" endTime="16507" palette="0" />
-        <Effect ref="6" name="Butterfly" id="27" startTime="17150" endTime="17332" palette="0" />
-        <Effect ref="6" name="Butterfly" id="28" startTime="17332" endTime="17595" palette="0" />
-        <Effect ref="6" name="Butterfly" id="29" startTime="17975" endTime="18147" palette="0" />
-        <Effect ref="6" name="Butterfly" id="30" startTime="18800" endTime="18972" palette="0" />
-        <Effect ref="6" name="Butterfly" id="31" startTime="18972" endTime="19221" palette="0" />
-        <Effect ref="6" name="Butterfly" id="32" startTime="19625" endTime="19797" palette="0" />
-        <Effect ref="6" name="Butterfly" id="33" startTime="20450" endTime="20614" palette="0" />
-        <Effect ref="6" name="Butterfly" id="34" startTime="20614" endTime="20850" palette="0" />
-        <Effect ref="6" name="Butterfly" id="35" startTime="21275" endTime="21439" palette="0" />
-        <Effect ref="6" name="Butterfly" id="36" startTime="22075" endTime="22249" palette="0" />
-        <Effect ref="6" name="Butterfly" id="37" startTime="22249" endTime="22500" palette="0" />
-        <Effect ref="6" name="Butterfly" id="38" startTime="22900" endTime="23082" palette="0" />
-        <Effect ref="6" name="Butterfly" id="39" startTime="23725" endTime="23907" palette="0" />
-        <Effect ref="6" name="Butterfly" id="40" startTime="23907" endTime="24170" palette="0" />
-        <Effect ref="6" name="Butterfly" id="41" startTime="24550" endTime="24732" palette="0" />
-        <Effect ref="6" name="Butterfly" id="42" startTime="25375" endTime="25535" palette="0" />
-        <Effect ref="6" name="Butterfly" id="43" startTime="25535" endTime="25775" palette="0" />
-        <Effect ref="6" name="Butterfly" id="44" startTime="26200" endTime="26368" palette="0" />
-        <Effect ref="6" name="Butterfly" id="45" startTime="27025" endTime="27193" palette="0" />
-        <Effect ref="6" name="Butterfly" id="46" startTime="27193" endTime="27446" palette="0" />
-        <Effect ref="6" name="Butterfly" id="47" startTime="27850" endTime="28018" palette="0" />
-        <Effect ref="6" name="Butterfly" id="48" startTime="28650" endTime="28820" palette="0" />
-        <Effect ref="6" name="Butterfly" id="49" startTime="28820" endTime="29075" palette="0" />
-        <Effect ref="6" name="Butterfly" id="50" startTime="29475" endTime="29653" palette="0" />
-        <Effect ref="6" name="Butterfly" id="51" startTime="30300" endTime="30478" palette="0" />
-        <Effect ref="6" name="Butterfly" id="52" startTime="30478" endTime="30745" palette="0" />
-        <Effect ref="6" name="Butterfly" id="53" startTime="31125" endTime="31303" palette="0" />
-        <Effect ref="6" name="Butterfly" id="54" startTime="31550" endTime="31710" palette="0" />
-        <Effect ref="6" name="Butterfly" id="55" startTime="31710" endTime="31950" palette="0" />
-        <Effect ref="6" name="Butterfly" id="56" startTime="32350" endTime="32528" palette="0" />
-        <Effect ref="6" name="Butterfly" id="57" startTime="33175" endTime="33353" palette="0" />
-        <Effect ref="6" name="Butterfly" id="58" startTime="33353" endTime="33620" palette="0" />
-        <Effect ref="6" name="Butterfly" id="59" startTime="34000" endTime="34178" palette="0" />
-        <Effect ref="6" name="Butterfly" id="60" startTime="34825" endTime="34985" palette="0" />
-        <Effect ref="6" name="Butterfly" id="61" startTime="34985" endTime="35225" palette="0" />
-        <Effect ref="6" name="Butterfly" id="62" startTime="35650" endTime="35818" palette="0" />
-        <Effect ref="6" name="Butterfly" id="63" startTime="36475" endTime="36643" palette="0" />
-        <Effect ref="6" name="Butterfly" id="64" startTime="36643" endTime="36896" palette="0" />
-        <Effect ref="6" name="Butterfly" id="65" startTime="37300" endTime="37468" palette="0" />
-        <Effect ref="6" name="Butterfly" id="66" startTime="38125" endTime="38293" palette="0" />
-        <Effect ref="6" name="Butterfly" id="67" startTime="38293" endTime="38541" palette="0" />
-        <Effect ref="6" name="Butterfly" id="68" startTime="38925" endTime="39103" palette="0" />
-        <Effect ref="6" name="Butterfly" id="69" startTime="39750" endTime="39920" palette="0" />
-        <Effect ref="6" name="Butterfly" id="70" startTime="39920" endTime="40175" palette="0" />
-        <Effect ref="6" name="Butterfly" id="71" startTime="40575" endTime="40749" palette="0" />
-        <Effect ref="6" name="Butterfly" id="72" startTime="41400" endTime="41564" palette="0" />
-        <Effect ref="6" name="Butterfly" id="73" startTime="41564" endTime="41821" palette="0" />
-        <Effect ref="6" name="Butterfly" id="74" startTime="42225" endTime="42389" palette="0" />
-        <Effect ref="6" name="Butterfly" id="75" startTime="42625" endTime="42795" palette="0" />
-        <Effect ref="6" name="Butterfly" id="76" startTime="42795" endTime="43050" palette="0" />
-        <Effect ref="6" name="Butterfly" id="77" startTime="43450" endTime="43624" palette="0" />
-        <Effect ref="6" name="Butterfly" id="78" startTime="44275" endTime="44449" palette="0" />
-        <Effect ref="6" name="Butterfly" id="79" startTime="44449" endTime="44720" palette="0" />
-        <Effect ref="6" name="Butterfly" id="80" startTime="45100" endTime="45264" palette="0" />
-        <Effect ref="6" name="Butterfly" id="81" startTime="45925" endTime="46085" palette="0" />
-        <Effect ref="6" name="Butterfly" id="82" startTime="46085" endTime="46325" palette="0" />
-        <Effect ref="6" name="Butterfly" id="83" startTime="46750" endTime="46918" palette="0" />
-        <Effect ref="6" name="Butterfly" id="84" startTime="47575" endTime="47743" palette="0" />
-        <Effect ref="6" name="Butterfly" id="85" startTime="47743" endTime="47991" palette="0" />
-        <Effect ref="6" name="Butterfly" id="86" startTime="48375" endTime="48553" palette="0" />
-        <Effect ref="6" name="Butterfly" id="87" startTime="49200" endTime="49378" palette="0" />
-        <Effect ref="6" name="Butterfly" id="88" startTime="49378" endTime="49641" palette="0" />
-        <Effect ref="6" name="Butterfly" id="89" startTime="50025" endTime="50203" palette="0" />
-        <Effect ref="6" name="Butterfly" id="90" startTime="50850" endTime="51020" palette="0" />
-        <Effect ref="6" name="Butterfly" id="91" startTime="51020" endTime="51275" palette="0" />
-        <Effect ref="6" name="Butterfly" id="92" startTime="51675" endTime="51839" palette="0" />
-        <Effect ref="6" name="Butterfly" id="93" startTime="52500" endTime="52664" palette="0" />
-        <Effect ref="6" name="Butterfly" id="94" startTime="52664" endTime="52921" palette="0" />
-        <Effect ref="6" name="Butterfly" id="95" startTime="53325" endTime="53489" palette="0" />
-        <Effect ref="6" name="Butterfly" id="96" startTime="53725" endTime="53895" palette="0" />
-        <Effect ref="6" name="Butterfly" id="97" startTime="53895" endTime="54150" palette="0" />
-        <Effect ref="6" name="Butterfly" id="98" startTime="54550" endTime="54724" palette="0" />
-        <Effect ref="6" name="Butterfly" id="99" startTime="55375" endTime="55539" palette="0" />
-        <Effect ref="6" name="Butterfly" id="100" startTime="55539" endTime="55796" palette="0" />
-        <Effect ref="6" name="Butterfly" id="101" startTime="56200" endTime="56364" palette="0" />
-        <Effect ref="6" name="Butterfly" id="102" startTime="57025" endTime="57185" palette="0" />
-        <Effect ref="6" name="Butterfly" id="103" startTime="57185" endTime="57425" palette="0" />
-        <Effect ref="6" name="Butterfly" id="104" startTime="57850" endTime="58018" palette="0" />
-        <Effect ref="6" name="Butterfly" id="105" startTime="58650" endTime="58828" palette="0" />
-        <Effect ref="6" name="Butterfly" id="106" startTime="58828" endTime="59091" palette="0" />
-        <Effect ref="6" name="Butterfly" id="107" startTime="59475" endTime="59653" palette="0" />
-        <Effect ref="6" name="Butterfly" id="108" startTime="60300" endTime="60478" palette="0" />
-        <Effect ref="6" name="Butterfly" id="109" startTime="60478" endTime="60741" palette="0" />
-        <Effect ref="6" name="Butterfly" id="110" startTime="61125" endTime="61303" palette="0" />
-        <Effect ref="6" name="Butterfly" id="111" startTime="61950" endTime="62110" palette="0" />
-        <Effect ref="6" name="Butterfly" id="112" startTime="62110" endTime="62350" palette="0" />
-        <Effect ref="6" name="Butterfly" id="113" startTime="62775" endTime="62939" palette="0" />
-        <Effect ref="6" name="Butterfly" id="114" startTime="63600" endTime="63764" palette="0" />
-        <Effect ref="6" name="Butterfly" id="115" startTime="63764" endTime="64021" palette="0" />
-        <Effect ref="6" name="Butterfly" id="116" startTime="64425" endTime="64589" palette="0" />
-        <Effect ref="6" name="Butterfly" id="117" startTime="64825" endTime="64985" palette="0" />
-        <Effect ref="6" name="Butterfly" id="118" startTime="64985" endTime="65225" palette="0" />
-        <Effect ref="6" name="Butterfly" id="119" startTime="65650" endTime="65814" palette="0" />
-        <Effect ref="6" name="Butterfly" id="120" startTime="66475" endTime="66639" palette="0" />
-        <Effect ref="6" name="Butterfly" id="121" startTime="66639" endTime="66896" palette="0" />
-        <Effect ref="6" name="Butterfly" id="122" startTime="67300" endTime="67464" palette="0" />
-        <Effect ref="6" name="Butterfly" id="123" startTime="68125" endTime="68285" palette="0" />
-        <Effect ref="6" name="Butterfly" id="124" startTime="68285" endTime="68525" palette="0" />
-        <Effect ref="6" name="Butterfly" id="125" startTime="68925" endTime="69103" palette="0" />
-        <Effect ref="6" name="Butterfly" id="126" startTime="69750" endTime="69928" palette="0" />
-        <Effect ref="6" name="Butterfly" id="127" startTime="69928" endTime="70191" palette="0" />
-        <Effect ref="6" name="Butterfly" id="128" startTime="70575" endTime="70753" palette="0" />
-        <Effect ref="6" name="Butterfly" id="129" startTime="71400" endTime="71568" palette="0" />
-        <Effect ref="6" name="Butterfly" id="130" startTime="71568" endTime="71817" palette="0" />
-        <Effect ref="6" name="Butterfly" id="131" startTime="72225" endTime="72393" palette="0" />
-        <Effect ref="6" name="Butterfly" id="132" startTime="73050" endTime="73210" palette="0" />
-        <Effect ref="6" name="Butterfly" id="133" startTime="73210" endTime="73450" palette="0" />
-        <Effect ref="6" name="Butterfly" id="134" startTime="73875" endTime="74039" palette="0" />
-        <Effect ref="6" name="Butterfly" id="135" startTime="74700" endTime="74864" palette="0" />
-        <Effect ref="6" name="Butterfly" id="136" startTime="74864" endTime="75120" palette="0" />
-        <Effect ref="6" name="Butterfly" id="137" startTime="75500" endTime="75674" palette="0" />
-        <Effect ref="6" name="Butterfly" id="138" startTime="75925" endTime="76085" palette="0" />
-        <Effect ref="6" name="Butterfly" id="139" startTime="76085" endTime="76325" palette="0" />
-        <Effect ref="6" name="Butterfly" id="140" startTime="76750" endTime="76914" palette="0" />
-        <Effect ref="6" name="Butterfly" id="141" startTime="77575" endTime="77739" palette="0" />
-        <Effect ref="6" name="Butterfly" id="142" startTime="77739" endTime="77995" palette="0" />
-        <Effect ref="6" name="Butterfly" id="143" startTime="78375" endTime="78549" palette="0" />
-        <Effect ref="6" name="Butterfly" id="144" startTime="79200" endTime="79370" palette="0" />
-        <Effect ref="6" name="Butterfly" id="145" startTime="79370" endTime="79625" palette="0" />
-        <Effect ref="6" name="Butterfly" id="146" startTime="80025" endTime="80203" palette="0" />
-        <Effect ref="6" name="Butterfly" id="147" startTime="80850" endTime="81028" palette="0" />
-        <Effect ref="6" name="Butterfly" id="148" startTime="81028" endTime="81291" palette="0" />
-        <Effect ref="6" name="Butterfly" id="149" startTime="81675" endTime="81843" palette="0" />
+        <Effect ref="9" name="Butterfly" startTime="2350" endTime="2525" palette="0" />
+        <Effect ref="9" name="Butterfly" id="1" startTime="2525" endTime="2775" palette="0" />
+        <Effect ref="9" name="Butterfly" id="2" startTime="3175" endTime="3350" palette="0" />
+        <Effect ref="9" name="Butterfly" id="3" startTime="4000" endTime="4175" palette="0" />
+        <Effect ref="9" name="Butterfly" id="4" startTime="4175" endTime="4425" palette="0" />
+        <Effect ref="9" name="Butterfly" id="5" startTime="4825" endTime="5000" palette="0" />
+        <Effect ref="9" name="Butterfly" id="6" startTime="5650" endTime="5825" palette="0" />
+        <Effect ref="9" name="Butterfly" id="7" startTime="5825" endTime="6075" palette="0" />
+        <Effect ref="9" name="Butterfly" id="8" startTime="6475" endTime="6650" palette="0" />
+        <Effect ref="9" name="Butterfly" id="9" startTime="7300" endTime="7475" palette="0" />
+        <Effect ref="9" name="Butterfly" id="10" startTime="7475" endTime="7725" palette="0" />
+        <Effect ref="9" name="Butterfly" id="11" startTime="8125" endTime="8300" palette="0" />
+        <Effect ref="9" name="Butterfly" id="12" startTime="8925" endTime="9100" palette="0" />
+        <Effect ref="9" name="Butterfly" id="13" startTime="9100" endTime="9350" palette="0" />
+        <Effect ref="9" name="Butterfly" id="14" startTime="9750" endTime="9925" palette="0" />
+        <Effect ref="9" name="Butterfly" id="15" startTime="10575" endTime="10750" palette="0" />
+        <Effect ref="9" name="Butterfly" id="16" startTime="10750" endTime="11000" palette="0" />
+        <Effect ref="9" name="Butterfly" id="17" startTime="11400" endTime="11575" palette="0" />
+        <Effect ref="9" name="Butterfly" id="18" startTime="12225" endTime="12400" palette="0" />
+        <Effect ref="9" name="Butterfly" id="19" startTime="12400" endTime="12650" palette="0" />
+        <Effect ref="9" name="Butterfly" id="20" startTime="13050" endTime="13225" palette="0" />
+        <Effect ref="9" name="Butterfly" id="21" startTime="13875" endTime="14050" palette="0" />
+        <Effect ref="9" name="Butterfly" id="22" startTime="14050" endTime="14275" palette="0" />
+        <Effect ref="9" name="Butterfly" id="23" startTime="14700" endTime="14875" palette="0" />
+        <Effect ref="9" name="Butterfly" id="24" startTime="15500" endTime="15675" palette="0" />
+        <Effect ref="9" name="Butterfly" id="25" startTime="15675" endTime="15925" palette="0" />
+        <Effect ref="9" name="Butterfly" id="26" startTime="16325" endTime="16500" palette="0" />
+        <Effect ref="9" name="Butterfly" id="27" startTime="17150" endTime="17325" palette="0" />
+        <Effect ref="9" name="Butterfly" id="28" startTime="17325" endTime="17600" palette="0" />
+        <Effect ref="9" name="Butterfly" id="29" startTime="17975" endTime="18150" palette="0" />
+        <Effect ref="9" name="Butterfly" id="30" startTime="18800" endTime="18975" palette="0" />
+        <Effect ref="9" name="Butterfly" id="31" startTime="18975" endTime="19225" palette="0" />
+        <Effect ref="9" name="Butterfly" id="32" startTime="19625" endTime="19800" palette="0" />
+        <Effect ref="9" name="Butterfly" id="33" startTime="20450" endTime="20625" palette="0" />
+        <Effect ref="9" name="Butterfly" id="34" startTime="20625" endTime="20850" palette="0" />
+        <Effect ref="9" name="Butterfly" id="35" startTime="21275" endTime="21450" palette="0" />
+        <Effect ref="9" name="Butterfly" id="36" startTime="22075" endTime="22250" palette="0" />
+        <Effect ref="9" name="Butterfly" id="37" startTime="22250" endTime="22500" palette="0" />
+        <Effect ref="9" name="Butterfly" id="38" startTime="22900" endTime="23075" palette="0" />
+        <Effect ref="9" name="Butterfly" id="39" startTime="23725" endTime="23900" palette="0" />
+        <Effect ref="9" name="Butterfly" id="40" startTime="23900" endTime="24175" palette="0" />
+        <Effect ref="9" name="Butterfly" id="41" startTime="24550" endTime="24725" palette="0" />
+        <Effect ref="9" name="Butterfly" id="42" startTime="25375" endTime="25525" palette="0" />
+        <Effect ref="9" name="Butterfly" id="43" startTime="25525" endTime="25775" palette="0" />
+        <Effect ref="9" name="Butterfly" id="44" startTime="26200" endTime="26375" palette="0" />
+        <Effect ref="9" name="Butterfly" id="45" startTime="27025" endTime="27200" palette="0" />
+        <Effect ref="9" name="Butterfly" id="46" startTime="27200" endTime="27450" palette="0" />
+        <Effect ref="9" name="Butterfly" id="47" startTime="27850" endTime="28025" palette="0" />
+        <Effect ref="9" name="Butterfly" id="48" startTime="28650" endTime="28825" palette="0" />
+        <Effect ref="9" name="Butterfly" id="49" startTime="28825" endTime="29075" palette="0" />
+        <Effect ref="9" name="Butterfly" id="50" startTime="29475" endTime="29650" palette="0" />
+        <Effect ref="9" name="Butterfly" id="51" startTime="30300" endTime="30475" palette="0" />
+        <Effect ref="9" name="Butterfly" id="52" startTime="30475" endTime="30750" palette="0" />
+        <Effect ref="9" name="Butterfly" id="53" startTime="31125" endTime="31300" palette="0" />
       </EffectLayer>
     </Element>
     <Element type="model" name="Frames-All-Bottom">
@@ -1037,28 +1205,38 @@
     </Element>
     <Element type="model" name="RoofLines-All">
       <EffectLayer>
-        <Effect ref="3" name="Bars" startTime="7300" endTime="8900" palette="2" />
-        <Effect ref="4" name="Bars" id="1" startTime="8925" endTime="10550" palette="2" />
-        <Effect ref="3" name="Bars" id="2" startTime="10575" endTime="13050" palette="2" />
-        <Effect ref="4" name="Bars" id="3" startTime="13050" endTime="15500" palette="2" />
-        <Effect ref="3" name="Bars" id="4" startTime="15925" endTime="17541" palette="1" />
-        <Effect ref="4" name="Bars" id="5" startTime="17575" endTime="19172" palette="1" />
-        <Effect ref="3" name="Bars" id="6" startTime="19200" endTime="21675" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="7" startTime="21675" endTime="22075" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="8" startTime="22075" endTime="22500" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="9" startTime="22500" endTime="22900" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="10" startTime="22900" endTime="23325" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="11" startTime="23325" endTime="23725" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="12" startTime="23725" endTime="24150" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="13" startTime="24150" endTime="24550" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="14" startTime="24550" endTime="24975" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="15" startTime="24975" endTime="25375" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="16" startTime="25375" endTime="25775" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="17" startTime="25775" endTime="26200" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="18" startTime="26200" endTime="26600" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="19" startTime="26600" endTime="27025" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="20" startTime="27025" endTime="27425" palette="1" />
-        <Effect ref="2" name="SingleStrand" id="21" startTime="27425" endTime="27850" palette="1" />
+        <Effect ref="5" name="Bars" startTime="7750" endTime="8900" palette="3" />
+        <Effect ref="6" name="Bars" id="1" startTime="8925" endTime="10550" palette="3" />
+        <Effect ref="5" name="Bars" id="2" startTime="10575" endTime="13050" palette="3" />
+        <Effect ref="6" name="Bars" id="3" startTime="13050" endTime="15500" palette="3" />
+        <Effect ref="5" name="Bars" id="4" startTime="15925" endTime="17550" palette="2" />
+        <Effect ref="6" name="Bars" id="5" startTime="17575" endTime="19175" palette="2" />
+        <Effect ref="5" name="Bars" id="6" startTime="19200" endTime="21675" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="7" startTime="21675" endTime="22075" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="8" startTime="22075" endTime="22500" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="9" startTime="22500" endTime="22900" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="10" startTime="22900" endTime="23325" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="11" startTime="23325" endTime="23725" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="12" startTime="23725" endTime="24150" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="13" startTime="24150" endTime="24550" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="14" startTime="24550" endTime="24975" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="15" startTime="24975" endTime="25375" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="16" startTime="25375" endTime="25775" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="17" startTime="25775" endTime="26200" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="18" startTime="26200" endTime="26600" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="19" startTime="26600" endTime="27025" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="20" startTime="27025" endTime="27425" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="21" startTime="27425" endTime="27850" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="22" startTime="27850" endTime="28250" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="23" startTime="28250" endTime="28650" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="24" startTime="28650" endTime="29075" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="25" startTime="29075" endTime="29475" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="26" startTime="29475" endTime="29900" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="27" startTime="29900" endTime="30300" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="28" startTime="30300" endTime="30725" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="29" startTime="30725" endTime="31125" palette="2" />
+        <Effect ref="4" name="SingleStrand" id="30" startTime="31125" endTime="31550" palette="2" />
+        <Effect ref="8" name="SingleStrand" id="31" startTime="34825" endTime="38125" palette="4" />
       </EffectLayer>
     </Element>
     <Element type="model" name="RoofLines-Bottom">
@@ -1099,33 +1277,38 @@
     </Element>
     <Element type="model" name="Snowflakes-All">
       <EffectLayer>
-        <Effect ref="7" name="Pinwheel" startTime="1950" endTime="2550" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="1" startTime="3600" endTime="4200" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="2" startTime="5225" endTime="5825" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="3" startTime="6875" endTime="7475" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="4" startTime="8525" endTime="9125" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="5" startTime="10175" endTime="10775" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="6" startTime="11800" endTime="12400" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="7" startTime="13450" endTime="14050" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="8" startTime="15100" endTime="15700" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="9" startTime="16750" endTime="17350" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="10" startTime="18400" endTime="19000" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="11" startTime="20025" endTime="20625" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="12" startTime="21675" endTime="22275" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="13" startTime="23325" endTime="23925" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="14" startTime="24975" endTime="25575" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="15" startTime="26600" endTime="27200" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="16" startTime="28250" endTime="28850" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="17" startTime="29900" endTime="30500" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="18" startTime="31550" endTime="32150" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="19" startTime="33200" endTime="33800" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="20" startTime="34825" endTime="35425" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="21" startTime="36475" endTime="37075" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="22" startTime="38125" endTime="38725" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="23" startTime="39775" endTime="40375" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="24" startTime="41400" endTime="42000" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="25" startTime="43050" endTime="43650" palette="0" />
-        <Effect ref="7" name="Pinwheel" id="26" startTime="44700" endTime="45300" palette="0" />
+        <Effect ref="11" name="Pinwheel" startTime="1950" endTime="2550" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="1" startTime="3600" endTime="4200" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="2" startTime="5225" endTime="5825" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="3" startTime="6875" endTime="7475" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="4" startTime="8525" endTime="9125" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="5" startTime="10175" endTime="10775" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="6" startTime="11800" endTime="12400" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="7" startTime="13450" endTime="14050" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="8" startTime="15100" endTime="15700" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="9" startTime="16750" endTime="17350" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="10" startTime="18400" endTime="19000" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="11" startTime="20025" endTime="20625" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="12" startTime="21675" endTime="22275" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="13" startTime="23325" endTime="23925" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="14" startTime="24975" endTime="25575" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="15" startTime="26600" endTime="27200" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="16" startTime="28250" endTime="28850" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="17" startTime="29900" endTime="30500" palette="0" />
+        <Effect ref="12" name="Fan" id="18" startTime="34825" endTime="35225" palette="2" />
+        <Effect ref="12" name="Fan" id="19" startTime="35225" endTime="35650" palette="2" />
+        <Effect ref="12" name="Fan" id="20" startTime="35650" endTime="36050" palette="2" />
+        <Effect ref="12" name="Fan" id="21" startTime="36050" endTime="36475" palette="2" />
+        <Effect ref="12" name="Fan" id="22" startTime="36475" endTime="36875" palette="3" />
+        <Effect ref="12" name="Fan" id="23" startTime="36875" endTime="37300" palette="3" />
+        <Effect ref="12" name="Fan" id="24" startTime="37300" endTime="37700" palette="3" />
+        <Effect ref="12" name="Fan" id="25" startTime="37700" endTime="38125" palette="3" />
+        <Effect ref="12" name="Fan" id="26" startTime="39750" endTime="40175" palette="3" />
+        <Effect ref="12" name="Fan" id="27" startTime="40175" endTime="40575" palette="3" />
+        <Effect ref="12" name="Fan" id="28" startTime="40575" endTime="41000" palette="3" />
+        <Effect ref="12" name="Fan" id="29" startTime="41000" endTime="41400" palette="3" />
+        <Effect ref="11" name="Pinwheel" id="30" startTime="43050" endTime="43650" palette="0" />
+        <Effect ref="11" name="Pinwheel" id="31" startTime="44700" endTime="45300" palette="0" />
       </EffectLayer>
     </Element>
     <Element type="model" name="All-Pixles-No-Wreath">
